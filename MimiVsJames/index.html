@@ -563,7 +563,7 @@ body {
   <div class="drawer-title">目錄</div>
   <a class="drawer-item" href="#section-buy" onclick="closeDrawer()">
     個股建議
-    <span class="drawer-badge">86 檔</span>
+    <span class="drawer-badge">90 檔</span>
   </a>
   <a class="drawer-item" href="#section-research" onclick="closeDrawer()">
     產業研究
@@ -590,7 +590,7 @@ body {
     </svg>
     <input id="stock-search" class="search-input" type="text" placeholder="搜尋 ABBV / 設備 / HBM">
   </div>
-  <span class="updated-chip mono">2026-01-18 – 2026-12-06 · 更新 2026-12-06 16:05</span>
+  <span class="updated-chip mono">2026-01-18 – 2026-12-07 · 更新 2026-12-07 16:07</span>
   <a href="../" class="back-link">← 回總覽</a>
 </header>
 
@@ -598,26 +598,51 @@ body {
 
 <section class="section">
     <div class="section-title">板塊訊號</div>
-    <div class="signals-row"><div class="sig-chip sig-bear">
-        <div class="sig-etf mono">SOXX</div>
-        <div class="sig-name">費城半導體指數</div>
+    <div class="signals-row"><div class="sig-chip sig-neutral">
+        <div class="sig-etf mono">SPY</div>
+        <div class="sig-name">標普500大盤</div>
+        <div class="sig-dir">→ 中性</div>
+        <div class="sig-related"><span class="rel-tick mono">LNG</span><span class="rel-tick mono">LLY</span><span class="rel-tick mono">MU</span></div>
+      </div><div class="sig-chip sig-bear">
+        <div class="sig-etf mono">QQQ</div>
+        <div class="sig-name">那斯達克100科技股</div>
         <div class="sig-dir">↓ 弱勢</div>
-        <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">AMD</span><span class="rel-tick mono">AVGO</span><span class="rel-tick mono">ALAB</span></div>
+        <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">ANT</span></div>
+      </div><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">XLE</div>
+        <div class="sig-name">能源板塊</div>
+        <div class="sig-dir">↑ 強勢</div>
+        <div class="sig-related"><span class="rel-tick mono">LNG</span></div>
+      </div><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">XLP</div>
+        <div class="sig-name">必需消費板塊</div>
+        <div class="sig-dir">↑ 強勢</div>
+        
+      </div><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">XLU</div>
+        <div class="sig-name">公用事業板塊</div>
+        <div class="sig-dir">↑ 強勢</div>
+        
+      </div><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">XLF</div>
+        <div class="sig-name">金融板塊</div>
+        <div class="sig-dir">↑ 強勢</div>
+        <div class="sig-related"><span class="rel-tick mono">BRK.B</span></div>
+      </div><div class="sig-chip sig-bear">
+        <div class="sig-etf mono">SOXX</div>
+        <div class="sig-name">費城半導體</div>
+        <div class="sig-dir">↓ 弱勢</div>
+        <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">MU</span><span class="rel-tick mono">NXPI</span><span class="rel-tick mono">TXN</span></div>
+      </div><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">IWB</div>
+        <div class="sig-name">羅素1000</div>
+        <div class="sig-dir">↑ 強勢</div>
+        <div class="sig-related"><span class="rel-tick mono">NXPI</span><span class="rel-tick mono">SHOP</span><span class="rel-tick mono">ANT</span></div>
       </div><div class="sig-chip sig-bull">
         <div class="sig-etf mono">IGV</div>
         <div class="sig-name">軟體科技</div>
         <div class="sig-dir">↑ 強勢</div>
         <div class="sig-related"><span class="rel-tick mono">CRWD</span><span class="rel-tick mono">WDAY</span><span class="rel-tick mono">OKTA</span><span class="rel-tick mono">CRM</span></div>
-      </div><div class="sig-chip sig-neutral">
-        <div class="sig-etf mono">QQQ</div>
-        <div class="sig-name">那斯達克100</div>
-        <div class="sig-dir">→ 中性</div>
-        
-      </div><div class="sig-chip sig-bear">
-        <div class="sig-etf mono">SPY</div>
-        <div class="sig-name">標普500指數</div>
-        <div class="sig-dir">↓ 弱勢</div>
-        
       </div><div class="sig-chip sig-neutral">
         <div class="sig-etf mono">VOO</div>
         <div class="sig-name">Vanguard標普500指數ETF</div>
@@ -648,11 +673,6 @@ body {
         <div class="sig-name">高收益債</div>
         <div class="sig-dir">↓ 弱勢</div>
         
-      </div><div class="sig-chip sig-neutral">
-        <div class="sig-etf mono">XLE</div>
-        <div class="sig-name">能源</div>
-        <div class="sig-dir">→ 中性</div>
-        
       </div><div class="sig-chip sig-bear">
         <div class="sig-etf mono">MU</div>
         <div class="sig-name">記憶體/AI硬體供應鏈</div>
@@ -678,11 +698,6 @@ body {
         <div class="sig-name">小型股</div>
         <div class="sig-dir">↑ 強勢</div>
         <div class="sig-related"><span class="rel-tick mono">WOLF</span><span class="rel-tick mono">VUZI</span><span class="rel-tick mono">OUST</span></div>
-      </div><div class="sig-chip sig-bull">
-        <div class="sig-etf mono">XLF</div>
-        <div class="sig-name">金融股</div>
-        <div class="sig-dir">↑ 強勢</div>
-        <div class="sig-related"><span class="rel-tick mono">JPM</span><span class="rel-tick mono">BAC</span><span class="rel-tick mono">GS</span></div>
       </div><div class="sig-chip sig-bull">
         <div class="sig-etf mono">HACK</div>
         <div class="sig-name">網路資安</div>
@@ -733,11 +748,6 @@ body {
         <div class="sig-name">科技/AI硬體</div>
         <div class="sig-dir">→ 中性</div>
         <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">AAPL</span></div>
-      </div><div class="sig-chip sig-bear">
-        <div class="sig-etf mono">XLU</div>
-        <div class="sig-name">公用事業</div>
-        <div class="sig-dir">↓ 弱勢</div>
-        
       </div><div class="sig-chip sig-bear">
         <div class="sig-etf mono">XLRE</div>
         <div class="sig-name">房地產</div>
@@ -803,11 +813,6 @@ body {
         <div class="sig-name">新股IPO市場</div>
         <div class="sig-dir">↓ 弱勢</div>
         
-      </div><div class="sig-chip sig-bull">
-        <div class="sig-etf mono">XLP</div>
-        <div class="sig-name">必需消費</div>
-        <div class="sig-dir">↑ 強勢</div>
-        <div class="sig-related"><span class="rel-tick mono">PG</span><span class="rel-tick mono">KO</span><span class="rel-tick mono">WMT</span><span class="rel-tick mono">COST</span></div>
       </div><div class="sig-chip sig-bull">
         <div class="sig-etf mono">GRID</div>
         <div class="sig-name">電網基礎建設</div>
@@ -911,8 +916,394 @@ body {
       </div></div>
   </section>
 <section class="section" id="section-buy">
-    <div class="section-title">建議買入（86 檔）</div>
-    <details class="stock-group" data-label="AI代理人收費站：金流身分執行層軟體股財報催化佈局" data-themes="AI代理人（AI Agent）收費站佈局 軟體股優於半導體股搶反彈 身分驗證與存取管理（IAM） AI金流支付基礎設施 按用量計價取代按人頭訂閱 輕資產定價權公司優先 國會聽證壓制AI硬體短線操作 2027~2028 AI代理購物二次網路革命">
+    <div class="section-title">建議買入（90 檔）</div>
+    <details class="stock-group" data-label="年底籌碼大換手：非AI傳產股回購護盤＋被動資金強制入場套利" data-themes="非AI傳產股庫藏股回購資金輪動 年底被動資金強制換手事件套利 CTA籌碼不對稱向上軋空 類比半導體取代AI硬體 減肥藥LLY真印鈔機 天然氣LNG入標普500 羅素38年首見12月大重組 四巫日籌碼事件交易">
+      <summary class="group-header">
+        <div class="group-summary-left">
+          <span class="group-label">年底籌碼大換手：非AI傳產股回購護盤＋被動資金強制入場套利</span>
+          <div class="group-tickers"><span class="grp-tick mono">LNG</span><span class="grp-tick mono">ROIV</span><span class="grp-tick mono">NXPI</span><span class="grp-tick mono">SHOP</span><span class="grp-tick mono">ANT</span><span class="grp-tick-more">+3</span></div>
+        </div>
+        <div class="group-meta">
+          <span class="group-date mono">2026-12-07</span>
+          <span class="group-count">8 檔</span>
+          <span class="source-badge source-vocus">Vocus</span>
+        </div>
+      </summary>
+      <div class="group-body"><div class="sub-group-single-hd">第一順位</div><div class="card buy" data-ticker="LNG" data-name="Cheniere Energy">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">LNG</span>
+          <span class="stock-name">Cheniere Energy</span>
+          <span class="pri-chip">第一順位</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict correct">✅ 提前布局完全應驗，週一起逢高分批獲利了結</div>
+      <p class="stock-logic">12/21開盤前正式納入標普500，合計市值超1000億；同時享有能源板塊庫藏股回購年增480%雙重利多；10月底已因內褲線（機構提前知情）推薦，盤後跳空大漲4.2%至338.29元；供需缺口支撐基本面。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>已入場者週一開高分批賣；新投資者不追，等回調觀察</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（LNG）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NYSE:LNG","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">12/21開盤前正式納入標普500，合計市值超1000億；同時享有能源板塊庫藏股回購年增480%雙重利多；10月底已因內褲線（機構提前知情）推薦，盤後跳空大漲4.2%至338.29元；供需缺口支撐基本面。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">已入場者週一開高分批賣；新投資者不追，等回調觀察</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">週一納入標普後開始逢高分批賣，最遲一月底前全部清倉；搭配技術面操作；出國旅費可靠LNG支付</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">✅ 提前布局完全應驗，週一起逢高分批獲利了結</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="sub-group-single-hd">第二順位</div><div class="card buy" data-ticker="ROIV" data-name="Roivant Sciences">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">ROIV</span>
+          <span class="stock-name">Roivant Sciences</span>
+          <span class="pri-chip">第二順位</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict waiting">⏳ 等待週一開盤確認未過度跳空再進場</div>
+      <p class="stock-logic">12/21納入標普500，從標普中盤400升級可豁免獲利審查；追蹤標普500的被動資金池遠大於標普中盤400數倍，淨強制買盤差額龐大；盤後未充分定價（僅微跌-0.3%）。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>週一開盤若未跳空暴漲超過5%可小倉位進場；建議用ATM或微幅OTM的Call，到期日選12/18前的週；不建議買正股</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（ROIV）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:ROIV","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">12/21納入標普500，從標普中盤400升級可豁免獲利審查；追蹤標普500的被動資金池遠大於標普中盤400數倍，淨強制買盤差額龐大；盤後未充分定價（僅微跌-0.3%）。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">週一開盤若未跳空暴漲超過5%可小倉位進場；建議用ATM或微幅OTM的Call，到期日選12/18前的週；不建議買正股</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">財報仍在虧損，純籌碼事件交易；短線吃被動買盤豆腐</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待週一開盤確認未過度跳空再進場</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="sub-group-single-hd">第三順位</div><div class="card buy" data-ticker="NXPI" data-name="NXP Semiconductors">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">NXPI</span>
+          <span class="stock-name">NXP Semiconductors</span>
+          <span class="pri-chip">第三順位</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict waiting">⏳ 等待12/11羅素換股被動買盤觸發</div>
+      <p class="stock-logic">12/11正式納入羅素1000價值指數；近一個月放空餘額逆勢暴增9.5%，高達682萬股空單；資金從AI硬體撤出轉進類比半導體；被動買盤加上空頭回補點火，不對稱向上。</p>
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（NXPI）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:NXPI","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（4 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第三順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">12/11正式納入羅素1000價值指數；近一個月放空餘額逆勢暴增9.5%，高達682萬股空單；資金從AI硬體撤出轉進類比半導體；被動買盤加上空頭回補點火，不對稱向上。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線事件交易，12/11尾盤羅素換股完成後注意獲利了結；波段更看好TXN</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待12/11羅素換股被動買盤觸發</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-03</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6ae93469fd8978000113222c" target="_blank" class="art-link">美國期中大選結果將揭曉，市場都在怕、都在猜，買這幾檔股票，不管結果如何都能賺到錢 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">半導體車用工業板塊落後補漲標的，以TXN為主之後配置NXPI做落後補漲。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">以TXN為主，NXPI為輔做落後補漲配置</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 落後補漲等TXN先動再跟進</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-19</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/6ad5820afd897800012dd819" target="_blank" class="art-link">個股推薦：2027美股產業景氣循環大洗牌，五大觸底產業將迎來波段投資機會，部分產業進入獲利高原區，建 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">車用半導體觸底復甦，車廠客戶端晶片庫存雖已見底，但終端車市觀望，預估訂單反轉落在2027上半年。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待2027上半年訂單反轉訊號</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-16</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6ad1adeafd897800011317b1" target="_blank" class="art-link">費半連跌後反彈機會浮現，台積電財報後，五檔半導體股搶反彈名單 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">車用、工業半導體子板塊相對強勢，屬於短線超賣後反彈名單，費半連跌後反彈機會浮現。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線搶反彈，設立停損停利點，出現大漲噴出逢高減碼</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 車用工業半導體反彈名單</td></tr></table>
+        </div></div>
+      </details>
+    </div><details class="sub-fold">
+        <summary class="sub-fold-header">
+          <span class="sub-fold-label">其他</span>
+          <div class="sub-fold-ticks"><span class="grp-tick mono">SHOP</span><span class="grp-tick mono">ANT</span><span class="grp-tick mono">MU</span><span class="grp-tick mono">LLY</span><span class="grp-tick mono">SPCX</span></div>
+          <span class="sub-count">5 檔</span>
+        </summary>
+        <div class="sub-fold-body"><div class="card buy" data-ticker="SHOP" data-name="Shopify">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">SHOP</span>
+          <span class="stock-name">Shopify</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict waiting">⏳ 等待羅素換股被動買盤觸發</div>
+      <p class="stock-logic">新納入羅素1000成長指數，12/11尾盤換股；資金從硬體晶片向軟體應用端跑，成長型被動基金建倉對象。</p>
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（SHOP）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NYSE:SHOP","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">新納入羅素1000成長指數，12/11尾盤換股；資金從硬體晶片向軟體應用端跑，成長型被動基金建倉對象。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線事件交易，12/11尾盤前注意時間軸</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待羅素換股被動買盤觸發</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card buy" data-ticker="ANT" data-name="Anduril（ANT）">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">ANT</span>
+          <span class="stock-name">Anduril（ANT）</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict waiting">⏳ 等待FOMC震盪回測115~120買點</div>
+      <p class="stock-logic">多重籌碼催化劑疊加：12/11盤後納入羅素1000與Top200；12/18四巫日＋掛牌後第一個標準月選擇權到期；12/21正式納入納指100，QQQ預計12/18尾盤掃進127億倉位；逢震盪回測115~120區間為買點。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>12/7~12/10若隨FOMC震盪回測115~120美元區間進場</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（ANT）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:ANT","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">多重籌碼催化劑疊加：12/11盤後納入羅素1000與Top200；12/18四巫日＋掛牌後第一個標準月選擇權到期；12/21正式納入納指100，QQQ預計12/18尾盤掃進127億倉位；逢震盪回測115~120區間為買點。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">12/7~12/10若隨FOMC震盪回測115~120美元區間進場</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">12/18（週五）四巫日尾盤前務必分批獲利了結；被動基金是讓華爾街套利盤倒貨的接盤俠，不可持有過12/18</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待FOMC震盪回測115~120買點</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card buy" data-ticker="MU" data-name="Micron Technology">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">MU</span>
+          <span class="stock-name">Micron Technology</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict waiting">⏳ 等待12/9 FOMC震盪低接機會</div>
+      <p class="stock-logic">費半唯一庫藏股異類：351.6億庫藏股回購12月初正式執行，財報前真金白銀護盤；12/17財報，現在股價位階低為最大利多；記憶體賺到盆滿鉢滿，回購資金充足。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>12/9聯準會震盪時低接</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（MU）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:MU","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（4 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">費半唯一庫藏股異類：351.6億庫藏股回購12月初正式執行，財報前真金白銀護盤；12/17財報，現在股價位階低為最大利多；記憶體賺到盆滿鉢滿，回購資金充足。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">12/9聯準會震盪時低接</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">12/17財報前全部出清，不賭財報結果</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待12/9 FOMC震盪低接機會</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-19</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://vocus.cc/article/6ad5820afd897800012dd819" target="_blank" class="art-link">個股推薦：2027美股產業景氣循環大洗牌，五大觸底產業將迎來波段投資機會，部分產業進入獲利高原區，建 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">DRAM合約價Q4見頂，摩根士丹利認為記憶體漲價力道這一季到頂點，進入獲利還在創高但股價不太漲的高原階段。2027 H2 DRAM加HBM供給+27%，記憶體價格將開始承壓，2028年記憶體過剩風險。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">HBM高頻寬記憶體股價較高峰漲幅+121%，已在高估值位置，成長加速度轉負。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⚠️ 景氣高原區逢高減碼</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-31</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6a94c5e4fd897800015f6ff0" target="_blank" class="art-link">個股推薦：MSFT上漲完美驗證！美股震盪下的「下一棒巨頭」浮現，這檔低檔將接棒成為九月主攻手 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">晶片關稅政策下受政策保護的美國本土半導體，三爺保護自己人，有政策紅利題材或預期。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">防守與受惠政策紅利的科技股次要考慮，其次考慮買MU。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-05-07</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/69fc2cacfd89780001c212ae" target="_blank" class="art-link">個股分析：下一個 AEHR？這檔「AI 設備股」上修資本支出，十年一遇的半導體強週期剛啟動 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">記憶體大廠，HBM 關鍵客戶，TCB 設備已獲其 HBM 擴產訂單。傳導時序 T+2 季 HBM 開始出貨</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card buy" data-ticker="LLY" data-name="Eli Lilly">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">LLY</span>
+          <span class="stock-name">Eli Lilly</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict waiting">⏳ 等待週一法說會結束後確認進場</div>
+      <p class="stock-logic">週五大盤跌1.5%時逆勢上漲2.38%；美國銀行評為「全美最重要股票」第一名，長線複利得分100分；2027年預估本益比僅28倍、2028年24.5倍，遠低於歷史平均40倍；Q3營收244億(+39%)、前九個月營業現金流翻倍274億；口服減肥藥orforglipron中國＋加拿大上市；UBS目標價1720、BMO 1650、Guggenheim 1553；GQG Partners單季新建倉8.78億；12/7 Innovation Day法說會催化劑；機構第一季資金撤離科技股首選龍頭。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>週一法說會結束後再考慮買進</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（LLY）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NYSE:LLY","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（4 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">週五大盤跌1.5%時逆勢上漲2.38%；美國銀行評為「全美最重要股票」第一名，長線複利得分100分；2027年預估本益比僅28倍、2028年24.5倍，遠低於歷史平均40倍；Q3營收244億(+39%)、前九個月營業現金流翻倍274億；口服減肥藥orforglipron中國＋加拿大上市；UBS目標價1720、BMO 1650、Guggenheim 1553；GQG Partners單季新建倉8.78億；12/7 Innovation Day法說會催化劑；機構第一季資金撤離科技股首選龍頭。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">週一法說會結束後再考慮買進</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">順勢拉回偏多操作；短線不要糾結本益比；關注法說會後重點再評估</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待週一法說會結束後確認進場</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-12</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/6acc1666fd89780001cb0a61" target="_blank" class="art-link">個股推薦：錯過能源板塊大多頭，下一個板塊的機會出現，三檔潛力股推薦 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">XLV前幾大持股之一，LLY、JNJ、ABBV合計占XLV約1/3權重。GLP-1減重藥持續高成長，機構買XLV被動帶動。文章提及LLY為醫療板塊資金方向重要指標股，未給具體操作建議但多次提及其重要性。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 板塊指標股，跟蹤走勢判斷資金是否持續流入</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6a41a14afd89780001d368b3" target="_blank" class="art-link">機構策略教學：AI 修正後，醫療股是否成為短線避風港？「短線」判斷「資金輪動戰法」與推薦的個股 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第三順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">看醫療裡面的成長題材，搭配 LLY 日線與 LLY/XLV 相對強弱圖判斷板塊內的相對強度。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線最怕的不是買錯股票，而是買對股票但踏錯節奏</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 觀察相對強弱與 K 線型態</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6a24b01bfd897800012902d3" target="_blank" class="art-link">美股大跌後，「短線」有利的第三種選擇：從降息交易到升息預期：費半暴跌後，資金輪動的方向 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位／進攻</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">成長性動能最強，Mounjaro 與 Zepbound 兩台減肥藥印鈔機。上修最猛（2026 EPS 指引 35.5-37 元、中位 36.25，營收+EPS 雙上修），但前瞻本益比 31.2 倍、容錯空間最小，走垂直整合 AI 路線。風險為藥品集中度高。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">分批、不一次買滿</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">資金配置建議 LLY 四成，負責進攻</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card buy" data-ticker="SPCX" data-name="SpaceX（SPCX）">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">SPCX</span>
+          <span class="stock-name">SpaceX（SPCX）</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-green">買入</span>
+        </div>
+      </div>
+      <div class="verdict waiting">⏳ 12/8前禁止進場，等爆量站回135元訊號</div>
+      <p class="stock-logic">12/8最後一波180天解禁7.976億股壓力宣洩後，剩下馬斯克64億股鎖至2027年6月，未來半年無下一波解禁壓力；合併題材（預計12/25耶誕前公布與TSLA合併協議）；解禁後空頭回補＋均值回歸潛力。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>12/8賣壓宣洩後，觀察是否爆量站回135元IPO發行價再進場</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（SPCX）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:SPCX","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（2 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">12/8最後一波180天解禁7.976億股壓力宣洩後，剩下馬斯克64億股鎖至2027年6月，未來半年無下一波解禁壓力；合併題材（預計12/25耶誕前公布與TSLA合併協議）；解禁後空頭回補＋均值回歸潛力。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">12/8賣壓宣洩後，觀察是否爆量站回135元IPO發行價再進場</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">12/8前絕對不能買；停損守12/9當日最低點，跌破就出場不留戀；短線TSLA可能更強，SPCX適合等公布後均值回歸行情</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 12/8前禁止進場，等爆量站回135元訊號</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-24</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/6a8b7707fd89780001b19bf7" target="_blank" class="art-link">個股分析：TSLA股價大漲，從「虎蘭」到買「實現」和過去最大的差別 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">長線TAM可能大於TSLA，但短線籌碼解禁壓力持續至12月。第二輪解禁後跌破135 IPO價，短線相對強度弱於TSLA。需等籌碼被市場完全吸收，135 IPO價穩定守住，重新站回145~150並用大成交量突破前高，才考慮重新進場。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">145~150站穩後再評估</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 籌碼解禁壓力未消化完，暫時觀望</td></tr></table>
+        </div></div>
+      </details>
+    </div></div>
+      </details></div>
+    </details><details class="stock-group" data-label="AI代理人收費站：金流身分執行層軟體股財報催化佈局" data-themes="AI代理人（AI Agent）收費站佈局 軟體股優於半導體股搶反彈 身分驗證與存取管理（IAM） AI金流支付基礎設施 按用量計價取代按人頭訂閱 輕資產定價權公司優先 國會聽證壓制AI硬體短線操作 2027~2028 AI代理購物二次網路革命">
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">AI代理人收費站：金流身分執行層軟體股財報催化佈局</span>
@@ -1135,11 +1526,11 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">費半2027長線建倉：TSM+TXN攻守兼備抵禦信用風險</span>
-          <div class="group-tickers"><span class="grp-tick mono">TSM</span><span class="grp-tick mono">TXN</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">TSM</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-11-29</span>
-          <span class="group-count">2 檔</span>
+          <span class="group-count">1 檔</span>
           <span class="source-badge source-substack">Substack</span>
         </div>
       </summary>
@@ -1248,64 +1639,6 @@ body {
             <a href="https://mimivsjames.substack.com/p/ai20268-b42" target="_blank" class="art-link">AI撞上物理極限，2026年「銅與電」超級循環的長線8檔股票與投資組合 ↗</a>
           </div>
           <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">矽光子與先進製程龍頭，具備定價權與壟斷地位，受惠AI硬體超級循環</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="card buy" data-ticker="TXN" data-name="德州儀器">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">TXN</span>
-          <span class="stock-name">德州儀器</span>
-          <span class="pri-chip">第一順位</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-11-29</span>
-          <span class="badge badge-green">買入</span>
-        </div>
-      </div>
-      
-      <p class="stock-logic">下行Beta僅0.72低於SOXX，終端需求涵蓋工業、車用、消費電子，可降低AI基建單一景氣依賴。過去12個月自由現金流成長251.8%，資本支出週期觸底復甦，信用緊縮環境下財務結構優於ADI。今年7月至10月費半重挫期間TXN維持正報酬。</p>
-      <div class="price-row"></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（TXN）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:TXN","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（4 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://mimivsjames.substack.com/p/2027-9d3" target="_blank" class="art-link">費半長線建倉策略：用華爾街計量模型，挑選2027 年攻守兼備的半導體股 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">下行Beta僅0.72低於SOXX，終端需求涵蓋工業、車用、消費電子，可降低AI基建單一景氣依賴。過去12個月自由現金流成長251.8%，資本支出週期觸底復甦，信用緊縮環境下財務結構優於ADI。今年7月至10月費半重挫期間TXN維持正報酬。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">建議搭配Sell Put策略分階段建倉，優先於ADI配置，2027年Q1前不急於投入全部資金。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-03</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6ae93469fd8978000113222c" target="_blank" class="art-link">美國期中大選結果將揭曉，市場都在怕、都在猜，買這幾檔股票，不管結果如何都能賺到錢 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">半導體車用與工業細分板塊主軸。2027年景氣週期復甦，韭菜少買籌碼乾淨，屬於落後補漲核心持股。景氣週期復甦到成長的主要受惠者。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">拉回都可以買進</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">波段操作者選後再慢慢找進場點，手上科技股倉位低於30%者現在要開始小買</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 選後再分批承接，拉回即為買點</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-19</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://vocus.cc/article/6ad5820afd897800012dd819" target="_blank" class="art-link">個股推薦：2027美股產業景氣循環大洗牌，五大觸底產業將迎來波段投資機會，部分產業進入獲利高原區，建 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">工業類比半導體補庫存週期，歷經9個季度去庫存後工業客戶庫存降至過低水位，2026下半年已開始進入補庫存週期，預估2027將出現兩位數營收成長。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待訂單反轉確認後布局</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-06</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://mimivsjames.substack.com/p/ai-a56" target="_blank" class="art-link">個股推薦：AI科技股降溫，拋棄長久期估值泡沫，長線推薦頂級三家現金流優質的公司 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">工業半導體板塊相關標的，文中提及作為2026工業半導體板塊個股清單參考。</td></tr></table>
         </div></div>
       </details>
     </div></div>
@@ -1941,11 +2274,11 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">半導體剛需耗材與環保合規：選舉不確定下的雙向受惠避風港</span>
-          <div class="group-tickers"><span class="grp-tick mono">ENTG</span><span class="grp-tick mono">ECL</span><span class="grp-tick mono">APD</span><span class="grp-tick mono">NXPI</span><span class="grp-tick mono">STM</span><span class="grp-tick-more">+5</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">ENTG</span><span class="grp-tick mono">ECL</span><span class="grp-tick mono">APD</span><span class="grp-tick mono">STM</span><span class="grp-tick mono">WM</span><span class="grp-tick-more">+4</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-11-03</span>
-          <span class="group-count">10 檔</span>
+          <span class="group-count">9 檔</span>
           <span class="source-badge source-vocus">Vocus</span>
         </div>
       </summary>
@@ -2088,58 +2421,7 @@ body {
         </div></div>
       </details>
     </div></div>
-      </details><div class="sub-group-single-hd">第二順位</div><div class="card buy" data-ticker="NXPI" data-name="NXP Semiconductors">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">NXPI</span>
-          <span class="stock-name">NXP Semiconductors</span>
-          <span class="pri-chip">第二順位</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-11-03</span>
-          <span class="badge badge-green">買入</span>
-        </div>
-      </div>
-      <div class="verdict waiting">⏳ 落後補漲等TXN先動再跟進</div>
-      <p class="stock-logic">半導體車用工業板塊落後補漲標的，以TXN為主之後配置NXPI做落後補漲。</p>
-      <div class="price-row"></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（NXPI）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:NXPI","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（3 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-03</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6ae93469fd8978000113222c" target="_blank" class="art-link">美國期中大選結果將揭曉，市場都在怕、都在猜，買這幾檔股票，不管結果如何都能賺到錢 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">半導體車用工業板塊落後補漲標的，以TXN為主之後配置NXPI做落後補漲。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">以TXN為主，NXPI為輔做落後補漲配置</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 落後補漲等TXN先動再跟進</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-19</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://vocus.cc/article/6ad5820afd897800012dd819" target="_blank" class="art-link">個股推薦：2027美股產業景氣循環大洗牌，五大觸底產業將迎來波段投資機會，部分產業進入獲利高原區，建 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">車用半導體觸底復甦，車廠客戶端晶片庫存雖已見底，但終端車市觀望，預估訂單反轉落在2027上半年。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待2027上半年訂單反轉訊號</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-16</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6ad1adeafd897800011317b1" target="_blank" class="art-link">費半連跌後反彈機會浮現，台積電財報後，五檔半導體股搶反彈名單 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">車用、工業半導體子板塊相對強勢，屬於短線超賣後反彈名單，費半連跌後反彈機會浮現。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線搶反彈，設立停損停利點，出現大漲噴出逢高減碼</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 車用工業半導體反彈名單</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="sub-group-single-hd">第三順位</div><div class="card buy" data-ticker="STM" data-name="STMicroelectronics">
+      </details><div class="sub-group-single-hd">第三順位</div><div class="card buy" data-ticker="STM" data-name="STMicroelectronics">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">STM</span>
@@ -2711,59 +2993,15 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">醫療防禦成長股：獲利拐點確立＋期中大選政策催化</span>
-          <div class="group-tickers"><span class="grp-tick mono">ABBV</span><span class="grp-tick mono">MOH</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">MOH</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-10-12</span>
-          <span class="group-count">2 檔</span>
+          <span class="group-count">1 檔</span>
           <span class="source-badge source-vocus">Vocus</span>
         </div>
       </summary>
-      <div class="group-body"><div class="sub-group-single-hd">第一順位</div><div class="card buy" data-ticker="ABBV" data-name="AbbVie">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">ABBV</span>
-          <span class="stock-name">AbbVie</span>
-          <span class="pri-chip">第一順位</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-10-12</span>
-          <span class="badge badge-green">買入</span>
-        </div>
-      </div>
-      <div class="verdict waiting">⏳ 歷史新高暫緩追高，等除息後拉回進場</div>
-      <p class="stock-logic">XLV第三大持股，機構買ETF被動帶動買盤。Humira專利到期後Skyrizi（Q1賣44.8億）與Rinvoq（Q1賣21.2億）成功接班，Q2營收成長10.2%至169.9億，EPS成長22.9%。新藥題材接力：帕金森新藥Juvmo 9月底FDA核准上市，抗癌新藥Temab-A獲FDA兩項突破性療法認定（大腸直腸癌+非小細胞肺癌）。Beta值僅0.03，選前大盤震盪時的避險首選。Sell-Side已上調目標價，股價創歷史新高。LLY、JNJ、ABBV合計占XLV約1/3權重，方向具指標性。</p>
-      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>10/15除息後等拉回分批進，財報前不要一次滿倉；台積電財報後AI股短線炒完若ABBV回調亦是進場點</span></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（ABBV）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NYSE:ABBV","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（2 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-12</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6acc1666fd89780001cb0a61" target="_blank" class="art-link">個股推薦：錯過能源板塊大多頭，下一個板塊的機會出現，三檔潛力股推薦 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">XLV第三大持股，機構買ETF被動帶動買盤。Humira專利到期後Skyrizi（Q1賣44.8億）與Rinvoq（Q1賣21.2億）成功接班，Q2營收成長10.2%至169.9億，EPS成長22.9%。新藥題材接力：帕金森新藥Juvmo 9月底FDA核准上市，抗癌新藥Temab-A獲FDA兩項突破性療法認定（大腸直腸癌+非小細胞肺癌）。Beta值僅0.03，選前大盤震盪時的避險首選。Sell-Side已上調目標價，股價創歷史新高。LLY、JNJ、ABBV合計占XLV約1/3權重，方向具指標性。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">10/15除息後等拉回分批進，財報前不要一次滿倉；台積電財報後AI股短線炒完若ABBV回調亦是進場點</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">現在短線創新高不要追高；10/15除息每股1.73美元，領息資金退場常帶來一波拉回，拉回再分批買；波段佈局，不適合短線幾天操作</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 歷史新高暫緩追高，等除息後拉回進場</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-07</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6a24b01bfd897800012902d3" target="_blank" class="art-link">美股大跌後，「短線」有利的第三種選擇：從降息交易到升息預期：費半暴跌後，資金輪動的方向 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位／核心</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">乾淨的低久期＋現金流，估值較低（前瞻本益比 16 倍，2026 EPS 指引 14.08-14.28 元、EPS 小幅上修），估值保護跟成長同時存在，靠業績後面的成長。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">等回踩，不要連漲後追，分批不一次買滿</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">資金配置建議 ABBV 六成，記得留資金買低點的AI硬體股</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="sub-group-single-hd">第三順位</div><div class="card buy" data-ticker="MOH" data-name="Molina Healthcare">
+      <div class="group-body"><div class="card buy" data-ticker="MOH" data-name="Molina Healthcare">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">MOH</span>
@@ -3950,70 +4188,6 @@ body {
             <a href="https://mimivsjames.substack.com/p/ai-3-5-6f5" target="_blank" class="art-link">AI 霸主爭奪戰：未來 3 到 5 年，誰才是下一輪超額報酬長線贏家？ ↗</a>
           </div>
           <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">作為 AI 生態造物者，透過 TPU 多供應商分包策略降低成本，結合雲端服務與 API 定價形成強大護城河，看好其長線生態潛力。</td></tr></table>
-        </div></div>
-      </details>
-    </div></div>
-    </details><details class="stock-group" data-label="TSLA Robotaxi首次商業落地，監管鬆綁驅動估值重定價" data-themes="Robotaxi監管落地實現 TSLA估值框架從製造業轉向MaaS平台 政治資本與監管鬆綁連動股價 短線催化劑驅動 買消息賣事實 SPCX籌碼解禁壓力">
-      <summary class="group-header">
-        <div class="group-summary-left">
-          <span class="group-label">TSLA Robotaxi首次商業落地，監管鬆綁驅動估值重定價</span>
-          <div class="group-tickers"><span class="grp-tick mono">TSLA</span></div>
-        </div>
-        <div class="group-meta">
-          <span class="group-date mono">2026-08-24</span>
-          <span class="group-count">1 檔</span>
-          <span class="source-badge source-vocus">Vocus</span>
-        </div>
-      </summary>
-      <div class="group-body"><div class="card buy" data-ticker="TSLA" data-name="Tesla">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">TSLA</span>
-          <span class="stock-name">Tesla</span>
-          <span class="pri-chip">第一順位</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-08-24</span>
-          <span class="badge badge-green">買入</span>
-        </div>
-      </div>
-      <div class="verdict rising">📈 日線多頭動能啟動，等拉回342再進場</div>
-      <p class="stock-logic">內華達州核准Robotaxi商業營運最高5000輛（含Cybercab 2500輛+Model系列2500輛），為首次真實落地實現；日線多頭結構啟動（Higher Low、短均線回升、MACD金叉、放量突破）；市場估值邏輯從汽車製造轉向MaaS平台，Robotaxi成功機率重新定價可帶動數百至千億級估值增加；政治資本與監管鬆綁邏輯支撐後續催化劑；成交量5850萬股較三個月均量高出近40%，機構資金進場訊號明確。短線波段操作，非長線持有。</p>
-      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>拉回至342（日線10MA附近）為短線理想進場點，先建立1/3部位；重新突破380（半年線站穩）再加碼第二部分；365~372為第一壓力區，不建議在此追進</span></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（TSLA）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:TSLA","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（3 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-24</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6a8b7707fd89780001b19bf7" target="_blank" class="art-link">個股分析：TSLA股價大漲，從「虎蘭」到買「實現」和過去最大的差別 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">內華達州核准Robotaxi商業營運最高5000輛（含Cybercab 2500輛+Model系列2500輛），為首次真實落地實現；日線多頭結構啟動（Higher Low、短均線回升、MACD金叉、放量突破）；市場估值邏輯從汽車製造轉向MaaS平台，Robotaxi成功機率重新定價可帶動數百至千億級估值增加；政治資本與監管鬆綁邏輯支撐後續催化劑；成交量5850萬股較三個月均量高出近40%，機構資金進場訊號明確。短線波段操作，非長線持有。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">拉回至342（日線10MA附近）為短線理想進場點，先建立1/3部位；重新突破380（半年線站穩）再加碼第二部分；365~372為第一壓力區，不建議在此追進</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線操作，財報或重大數據公布前至少先出一半以上，屬於「買消息賣事實」型個股。RSI已進入過熱區，375~380以上先不追。最終目標價觀察398~407（第二大壓力）與420~421（套牢區）。不要把短線當長線持有。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 日線多頭動能啟動，等拉回342再進場</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-04</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6a70f427fd897800011cf9e9" target="_blank" class="art-link">機構大人今天回補哪些重要個股？哪些個股現在還可以進場搶反彈或做波段？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">今日出現第一根上漲陽K並站上5MA，有止跌訊號跡象；週線年線283附近有強支撐，上次打到週線年線後反彈。下半年擎天柱3.0發表為事件催化劑，現在分批佈局盈虧比佳。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">分兩到三批進場；若跌至週線年線283附近可勇敢加碼一次；停損設在295（7/29前低297以下）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線止跌訊號需明日繼續上漲確認；量能不足是唯一缺點</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 止跌訊號出現，分批佈局</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-05-12</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://vocus.cc/article/6a02b331fd89780001162408" target="_blank" class="art-link">個股分析：特斯拉為何兩天股價大漲？背後的邏輯在哪邊？現在還可以追嗎？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">首度突破半年線後放量大漲，SOTP 合理價約 400（Piper Sandler DCF 17 條產線），目前交易價約 428，未計入 Optimus 價值；Optimus Gen 3 預計 2027 量產為真正長線催化劑。周線亦突破但 20MA 仍下彎，可能拉扯。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">$500（Piper Sandler）</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 突破半年線後放量上攻，周線突破但20MA下彎可能拉扯</td></tr></table>
         </div></div>
       </details>
     </div></div>
@@ -5309,7 +5483,143 @@ body {
     </details>
   </section><section class="section" id="section-watch">
     <div class="section-title">觀察名單（74 檔）</div>
-    <details class="stock-group" data-label="AI代理人收費站：金流身分執行層軟體股財報催化佈局" data-themes="AI代理人（AI Agent）收費站佈局 軟體股優於半導體股搶反彈 身分驗證與存取管理（IAM） AI金流支付基礎設施 按用量計價取代按人頭訂閱 輕資產定價權公司優先 國會聽證壓制AI硬體短線操作 2027~2028 AI代理購物二次網路革命">
+    <details class="stock-group" data-label="年底籌碼大換手：非AI傳產股回購護盤＋被動資金強制入場套利" data-themes="非AI傳產股庫藏股回購資金輪動 年底被動資金強制換手事件套利 CTA籌碼不對稱向上軋空 類比半導體取代AI硬體 減肥藥LLY真印鈔機 天然氣LNG入標普500 羅素38年首見12月大重組 四巫日籌碼事件交易">
+      <summary class="group-header">
+        <div class="group-summary-left">
+          <span class="group-label">年底籌碼大換手：非AI傳產股回購護盤＋被動資金強制入場套利</span>
+          <div class="group-tickers"><span class="grp-tick mono">TXN</span><span class="grp-tick mono">TSLA</span></div>
+        </div>
+        <div class="group-meta">
+          <span class="group-date mono">2026-12-07</span>
+          <span class="group-count">2 檔</span>
+          <span class="source-badge source-vocus">Vocus</span>
+        </div>
+      </summary>
+      <div class="group-body"><div class="card watch" data-ticker="TXN" data-name="Texas Instruments">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">TXN</span>
+          <span class="stock-name">Texas Instruments</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      <div class="verdict rising">📈 類比半導體資金輪入，波段持有觀察</div>
+      <p class="stock-logic">類比半導體資金輪入，股價已是費半中算強的，資金從AI硬體撤出轉進類比半導體板塊趨勢，波段更看好TXN勝過NXPI。</p>
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（TXN）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:TXN","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（5 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">類比半導體資金輪入，股價已是費半中算強的，資金從AI硬體撤出轉進類比半導體板塊趨勢，波段更看好TXN勝過NXPI。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 類比半導體資金輪入，波段持有觀察</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://mimivsjames.substack.com/p/2027-9d3" target="_blank" class="art-link">費半長線建倉策略：用華爾街計量模型，挑選2027 年攻守兼備的半導體股 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">下行Beta僅0.72低於SOXX，終端需求涵蓋工業、車用、消費電子，可降低AI基建單一景氣依賴。過去12個月自由現金流成長251.8%，資本支出週期觸底復甦，信用緊縮環境下財務結構優於ADI。今年7月至10月費半重挫期間TXN維持正報酬。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">建議搭配Sell Put策略分階段建倉，優先於ADI配置，2027年Q1前不急於投入全部資金。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-03</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6ae93469fd8978000113222c" target="_blank" class="art-link">美國期中大選結果將揭曉，市場都在怕、都在猜，買這幾檔股票，不管結果如何都能賺到錢 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">半導體車用與工業細分板塊主軸。2027年景氣週期復甦，韭菜少買籌碼乾淨，屬於落後補漲核心持股。景氣週期復甦到成長的主要受惠者。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">拉回都可以買進</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">波段操作者選後再慢慢找進場點，手上科技股倉位低於30%者現在要開始小買</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 選後再分批承接，拉回即為買點</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-19</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/6ad5820afd897800012dd819" target="_blank" class="art-link">個股推薦：2027美股產業景氣循環大洗牌，五大觸底產業將迎來波段投資機會，部分產業進入獲利高原區，建 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">工業類比半導體補庫存週期，歷經9個季度去庫存後工業客戶庫存降至過低水位，2026下半年已開始進入補庫存週期，預估2027將出現兩位數營收成長。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 等待訂單反轉確認後布局</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-06</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://mimivsjames.substack.com/p/ai-a56" target="_blank" class="art-link">個股推薦：AI科技股降溫，拋棄長久期估值泡沫，長線推薦頂級三家現金流優質的公司 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">工業半導體板塊相關標的，文中提及作為2026工業半導體板塊個股清單參考。</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card watch" data-ticker="TSLA" data-name="Tesla">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">TSLA</span>
+          <span class="stock-name">Tesla</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      <div class="verdict rising">📈 短期強勢，合併題材催化，合併公布後注意了結</div>
+      <p class="stock-logic">市場做多TSLA做空SPCX，12/25耶誕前若公布與SPCX合併協議，做多TSLA部位結束；短期比SPCX強勢，適合追強勢股操作者。</p>
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（TSLA）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:TSLA","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（4 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">市場做多TSLA做空SPCX，12/25耶誕前若公布與SPCX合併協議，做多TSLA部位結束；短期比SPCX強勢，適合追強勢股操作者。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 短期強勢，合併題材催化，合併公布後注意了結</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-24</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6a8b7707fd89780001b19bf7" target="_blank" class="art-link">個股分析：TSLA股價大漲，從「虎蘭」到買「實現」和過去最大的差別 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">內華達州核准Robotaxi商業營運最高5000輛（含Cybercab 2500輛+Model系列2500輛），為首次真實落地實現；日線多頭結構啟動（Higher Low、短均線回升、MACD金叉、放量突破）；市場估值邏輯從汽車製造轉向MaaS平台，Robotaxi成功機率重新定價可帶動數百至千億級估值增加；政治資本與監管鬆綁邏輯支撐後續催化劑；成交量5850萬股較三個月均量高出近40%，機構資金進場訊號明確。短線波段操作，非長線持有。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">拉回至342（日線10MA附近）為短線理想進場點，先建立1/3部位；重新突破380（半年線站穩）再加碼第二部分；365~372為第一壓力區，不建議在此追進</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線操作，財報或重大數據公布前至少先出一半以上，屬於「買消息賣事實」型個股。RSI已進入過熱區，375~380以上先不追。最終目標價觀察398~407（第二大壓力）與420~421（套牢區）。不要把短線當長線持有。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 日線多頭動能啟動，等拉回342再進場</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-04</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6a70f427fd897800011cf9e9" target="_blank" class="art-link">機構大人今天回補哪些重要個股？哪些個股現在還可以進場搶反彈或做波段？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">今日出現第一根上漲陽K並站上5MA，有止跌訊號跡象；週線年線283附近有強支撐，上次打到週線年線後反彈。下半年擎天柱3.0發表為事件催化劑，現在分批佈局盈虧比佳。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">分兩到三批進場；若跌至週線年線283附近可勇敢加碼一次；停損設在295（7/29前低297以下）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線止跌訊號需明日繼續上漲確認；量能不足是唯一缺點</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 止跌訊號出現，分批佈局</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-05-12</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://vocus.cc/article/6a02b331fd89780001162408" target="_blank" class="art-link">個股分析：特斯拉為何兩天股價大漲？背後的邏輯在哪邊？現在還可以追嗎？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">首度突破半年線後放量大漲，SOTP 合理價約 400（Piper Sandler DCF 17 條產線），目前交易價約 428，未計入 Optimus 價值；Optimus Gen 3 預計 2027 量產為真正長線催化劑。周線亦突破但 20MA 仍下彎，可能拉扯。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">$500（Piper Sandler）</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 突破半年線後放量上攻，周線突破但20MA下彎可能拉扯</td></tr></table>
+        </div></div>
+      </details>
+    </div></div>
+    </details><details class="stock-group" data-label="AI代理人收費站：金流身分執行層軟體股財報催化佈局" data-themes="AI代理人（AI Agent）收費站佈局 軟體股優於半導體股搶反彈 身分驗證與存取管理（IAM） AI金流支付基礎設施 按用量計價取代按人頭訂閱 輕資產定價權公司優先 國會聽證壓制AI硬體短線操作 2027~2028 AI代理購物二次網路革命">
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">AI代理人收費站：金流身分執行層軟體股財報催化佈局</span>
@@ -6377,66 +6687,15 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">醫療防禦成長股：獲利拐點確立＋期中大選政策催化</span>
-          <div class="group-tickers"><span class="grp-tick mono">LLY</span><span class="grp-tick mono">JNJ</span><span class="grp-tick mono">MRNA</span><span class="grp-tick mono">PCVX</span><span class="grp-tick mono">CLOV</span><span class="grp-tick-more">+3</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">JNJ</span><span class="grp-tick mono">MRNA</span><span class="grp-tick mono">PCVX</span><span class="grp-tick mono">CLOV</span><span class="grp-tick mono">HCA</span><span class="grp-tick-more">+2</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-10-12</span>
-          <span class="group-count">8 檔</span>
+          <span class="group-count">7 檔</span>
           <span class="source-badge source-vocus">Vocus</span>
         </div>
       </summary>
-      <div class="group-body"><div class="card watch" data-ticker="LLY" data-name="Eli Lilly">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">LLY</span>
-          <span class="stock-name">Eli Lilly</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-10-12</span>
-          <span class="badge badge-yellow">觀察</span>
-        </div>
-      </div>
-      <div class="verdict rising">📈 板塊指標股，跟蹤走勢判斷資金是否持續流入</div>
-      <p class="stock-logic">XLV前幾大持股之一，LLY、JNJ、ABBV合計占XLV約1/3權重。GLP-1減重藥持續高成長，機構買XLV被動帶動。文章提及LLY為醫療板塊資金方向重要指標股，未給具體操作建議但多次提及其重要性。</p>
-      <div class="price-row"></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（LLY）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NYSE:LLY","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（3 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-12</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://vocus.cc/article/6acc1666fd89780001cb0a61" target="_blank" class="art-link">個股推薦：錯過能源板塊大多頭，下一個板塊的機會出現，三檔潛力股推薦 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">XLV前幾大持股之一，LLY、JNJ、ABBV合計占XLV約1/3權重。GLP-1減重藥持續高成長，機構買XLV被動帶動。文章提及LLY為醫療板塊資金方向重要指標股，未給具體操作建議但多次提及其重要性。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">📈 板塊指標股，跟蹤走勢判斷資金是否持續流入</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6a41a14afd89780001d368b3" target="_blank" class="art-link">機構策略教學：AI 修正後，醫療股是否成為短線避風港？「短線」判斷「資金輪動戰法」與推薦的個股 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第三順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">看醫療裡面的成長題材，搭配 LLY 日線與 LLY/XLV 相對強弱圖判斷板塊內的相對強度。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">短線最怕的不是買錯股票，而是買對股票但踏錯節奏</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 觀察相對強弱與 K 線型態</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-07</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6a24b01bfd897800012902d3" target="_blank" class="art-link">美股大跌後，「短線」有利的第三種選擇：從降息交易到升息預期：費半暴跌後，資金輪動的方向 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位／進攻</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">成長性動能最強，Mounjaro 與 Zepbound 兩台減肥藥印鈔機。上修最猛（2026 EPS 指引 35.5-37 元、中位 36.25，營收+EPS 雙上修），但前瞻本益比 31.2 倍、容錯空間最小，走垂直整合 AI 路線。風險為藥品集中度高。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">分批、不一次買滿</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">資金配置建議 LLY 四成，負責進攻</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="card watch" data-ticker="JNJ" data-name="Johnson &amp; Johnson">
+      <div class="group-body"><div class="card watch" data-ticker="JNJ" data-name="Johnson &amp; Johnson">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">JNJ</span>
@@ -7169,56 +7428,6 @@ body {
             <a href="https://vocus.cc/article/6a911a8dfd897800019e8913" target="_blank" class="art-link">個股分析：資安財報季，CRWD暴漲但RBRK下跌，重點股PANW會怎麼走，現在進場還來得及嗎？ ↗</a>
           </div>
           <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">訂閱ARR年增33%至16.6億，淨新增訂閱ARR成長35%，全年指引上調，但財報後盤後一度大跌9%~10%，收斂至下跌6%多。估值偏高，市場預期已拉很高，業績本身不差但不夠驚艷。</td></tr></table>
-        </div></div>
-      </details>
-    </div></div>
-    </details><details class="stock-group" data-label="TSLA Robotaxi首次商業落地，監管鬆綁驅動估值重定價" data-themes="Robotaxi監管落地實現 TSLA估值框架從製造業轉向MaaS平台 政治資本與監管鬆綁連動股價 短線催化劑驅動 買消息賣事實 SPCX籌碼解禁壓力">
-      <summary class="group-header">
-        <div class="group-summary-left">
-          <span class="group-label">TSLA Robotaxi首次商業落地，監管鬆綁驅動估值重定價</span>
-          <div class="group-tickers"><span class="grp-tick mono">SPCX</span></div>
-        </div>
-        <div class="group-meta">
-          <span class="group-date mono">2026-08-24</span>
-          <span class="group-count">1 檔</span>
-          <span class="source-badge source-vocus">Vocus</span>
-        </div>
-      </summary>
-      <div class="group-body"><div class="card watch" data-ticker="SPCX" data-name="SpaceX（私募ETF）">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">SPCX</span>
-          <span class="stock-name">SpaceX（私募ETF）</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-08-24</span>
-          <span class="badge badge-yellow">觀察</span>
-        </div>
-      </div>
-      <div class="verdict waiting">⏳ 籌碼解禁壓力未消化完，暫時觀望</div>
-      <p class="stock-logic">長線TAM可能大於TSLA，但短線籌碼解禁壓力持續至12月。第二輪解禁後跌破135 IPO價，短線相對強度弱於TSLA。需等籌碼被市場完全吸收，135 IPO價穩定守住，重新站回145~150並用大成交量突破前高，才考慮重新進場。</p>
-      <div class="price-row"><span class="price-chip"><span class="chip-label">目標</span>145~150站穩後再評估</span></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（SPCX）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:SPCX","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-24</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://vocus.cc/article/6a8b7707fd89780001b19bf7" target="_blank" class="art-link">個股分析：TSLA股價大漲，從「虎蘭」到買「實現」和過去最大的差別 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">長線TAM可能大於TSLA，但短線籌碼解禁壓力持續至12月。第二輪解禁後跌破135 IPO價，短線相對強度弱於TSLA。需等籌碼被市場完全吸收，135 IPO價穩定守住，重新站回145~150並用大成交量突破前高，才考慮重新進場。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">145~150站穩後再評估</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 籌碼解禁壓力未消化完，暫時觀望</td></tr></table>
         </div></div>
       </details>
     </div></div>
@@ -8822,16 +9031,16 @@ body {
     </div></div>
     </details>
   </section><section class="section" id="section-reduce">
-    <div class="section-title">保護獲利 / 警示（18 檔）</div>
-    <details class="stock-group" data-label="AI算力信貸泡沫爆破前夕的防禦與做空布局" data-themes="AI算力信貸緊縮 2008次貸危機借屍還魂 CRWV流動性斷鏈風險 資料中心ABS/CMBS次級市場流標 跛腳政府無紓困護盤 聯準會升息週期疊加AI泡沫 熊市反彈陷阱 SPX技術性熊市修正-20%至-28%">
+    <div class="section-title">保護獲利 / 警示（20 檔）</div>
+    <details class="stock-group" data-label="年底籌碼大換手：非AI傳產股回購護盤＋被動資金強制入場套利" data-themes="非AI傳產股庫藏股回購資金輪動 年底被動資金強制換手事件套利 CTA籌碼不對稱向上軋空 類比半導體取代AI硬體 減肥藥LLY真印鈔機 天然氣LNG入標普500 羅素38年首見12月大重組 四巫日籌碼事件交易">
       <summary class="group-header">
         <div class="group-summary-left">
-          <span class="group-label">AI算力信貸泡沫爆破前夕的防禦與做空布局</span>
-          <div class="group-tickers"><span class="grp-tick mono">NVDA</span></div>
+          <span class="group-label">年底籌碼大換手：非AI傳產股回購護盤＋被動資金強制入場套利</span>
+          <div class="group-tickers"><span class="grp-tick mono">NVDA</span><span class="grp-tick mono">ARE</span><span class="grp-tick mono">MOS</span><span class="grp-tick mono">ABBV</span></div>
         </div>
         <div class="group-meta">
-          <span class="group-date mono">2026-11-23</span>
-          <span class="group-count">1 檔</span>
+          <span class="group-date mono">2026-12-07</span>
+          <span class="group-count">4 檔</span>
           <span class="source-badge source-vocus">Vocus</span>
         </div>
       </summary>
@@ -8843,11 +9052,11 @@ body {
           
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-11-23</span>
+          <span class="latest-date mono">2026-12-07</span>
           <span class="badge badge-red">警示</span>
         </div>
       </div>
-      <div class="verdict alert">⚠️ 反彈減碼，等待AI產業鏈去槓桿完成</div>
+      <div class="verdict correct">✅ 看空方向正確，繼續迴避或持空</div>
       
       <div class="price-row"></div>
       <details class="chart-fold">
@@ -8862,8 +9071,15 @@ body {
       </div>
       </details>
       <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（17 篇文章提及）</summary>
+        <summary class="context-toggle">▸ 文章脈絡（18 篇文章提及）</summary>
         <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">上週五暴跌7.81%；老黃聽證會負面新聞不斷、政治風險高；科技業庫藏股回購減40%無護盤；機構倉位極低，反彈力道弱；背後洗錢疑雲與政治糾纏未解；一檔就貢獻標普下跌33點。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">機構看空到12/31，即使有反彈也難回多頭趨勢；邊際利空遞減但上方解套籌碼沉重；不要逢低攤平</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">✅ 看空方向正確，繼續迴避或持空</td></tr></table>
+        </div><div class="mention-item">
           <div class="mention-meta">
             <span class="mono date-chip">2026-11-23</span>
             <span class="badge badge-red">警示</span>
@@ -8982,6 +9198,131 @@ body {
             <a href="https://mimivsjames.substack.com/p/6500" target="_blank" class="art-link">6500點是恐懼的底部還是噩夢的起點？美股下跌後的長線布局策略 ↗</a>
           </div>
           <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI龍頭但文中強調總體經濟與利率主宰市場，再好的基本面在升息環境下也會大跌，需以總經為優先觀察</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card caution" data-ticker="ARE" data-name="Alexandria Real Estate">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">ARE</span>
+          <span class="stock-name">Alexandria Real Estate</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-red">警示</span>
+        </div>
+      </div>
+      <div class="verdict alert">⚠️ 強制被動賣壓來臨，不要接盤</div>
+      
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（ARE）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NYSE:ARE","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">被踢出標普500、降級到小盤600，接下來兩週有被動基金強制砍單賣壓，標普500倒出的強制賣壓是小盤600接盤力的數十倍。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">千萬別去摸底，等賣壓宣洩完畢再觀察</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⚠️ 強制被動賣壓來臨，不要接盤</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card caution" data-ticker="MOS" data-name="Mosaic Company">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">MOS</span>
+          <span class="stock-name">Mosaic Company</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-red">警示</span>
+        </div>
+      </div>
+      <div class="verdict alert">⚠️ 強制被動賣壓來臨，不要接盤</div>
+      
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（MOS）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NYSE:MOS","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">被踢出標普500、降級到小盤600，同ARE，接下來兩週有被動基金強制砍單賣壓。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">千萬別去摸底，等賣壓宣洩完畢再觀察</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⚠️ 強制被動賣壓來臨，不要接盤</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card caution" data-ticker="ABBV" data-name="AbbVie">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">ABBV</span>
+          <span class="stock-name">AbbVie</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-07</span>
+          <span class="badge badge-red">警示</span>
+        </div>
+      </div>
+      <div class="verdict alert">⚠️ 機構大幅減碼，短線迴避</div>
+      
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（ABBV）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NYSE:ABBV","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（3 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-07</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://vocus.cc/article/6b15fc87fd89780001bf26d0" target="_blank" class="art-link">機構籌碼大解析！CTA與大單看機構的動向，百億美元被動資金將進場，6檔股票吃豆腐、4檔別接盤 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">GQG Partners單季砍掉ABBV達99%，即使本益比19倍比LLY便宜，機構仍選擇棄ABBV換LLY，說明便宜本益比不是短線操作理由。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章作為反例說明，非明確放空建議，但機構大規模減碼值得警惕</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⚠️ 機構大幅減碼，短線迴避</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-12</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6acc1666fd89780001cb0a61" target="_blank" class="art-link">個股推薦：錯過能源板塊大多頭，下一個板塊的機會出現，三檔潛力股推薦 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">XLV第三大持股，機構買ETF被動帶動買盤。Humira專利到期後Skyrizi（Q1賣44.8億）與Rinvoq（Q1賣21.2億）成功接班，Q2營收成長10.2%至169.9億，EPS成長22.9%。新藥題材接力：帕金森新藥Juvmo 9月底FDA核准上市，抗癌新藥Temab-A獲FDA兩項突破性療法認定（大腸直腸癌+非小細胞肺癌）。Beta值僅0.03，選前大盤震盪時的避險首選。Sell-Side已上調目標價，股價創歷史新高。LLY、JNJ、ABBV合計占XLV約1/3權重，方向具指標性。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">10/15除息後等拉回分批進，財報前不要一次滿倉；台積電財報後AI股短線炒完若ABBV回調亦是進場點</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">現在短線創新高不要追高；10/15除息每股1.73美元，領息資金退場常帶來一波拉回，拉回再分批買；波段佈局，不適合短線幾天操作</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⏳ 歷史新高暫緩追高，等除息後拉回進場</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-07</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://vocus.cc/article/6a24b01bfd897800012902d3" target="_blank" class="art-link">美股大跌後，「短線」有利的第三種選擇：從降息交易到升息預期：費半暴跌後，資金輪動的方向 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位／核心</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">乾淨的低久期＋現金流，估值較低（前瞻本益比 16 倍，2026 EPS 指引 14.08-14.28 元、EPS 小幅上修），估值保護跟成長同時存在，靠業績後面的成長。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">等回踩，不要連漲後追，分批不一次買滿</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">資金配置建議 ABBV 六成，記得留資金買低點的AI硬體股</td></tr></table>
         </div></div>
       </details>
     </div></div>
@@ -9534,70 +9875,6 @@ body {
             <a href="https://mimivsjames.substack.com/p/ai-d1b" target="_blank" class="art-link">蘋果沒有站在 AI 聚光燈下，華爾街為什麼又開始回頭看它？蘋果股價長線還看好嗎？ ↗</a>
           </div>
           <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">缺乏基本面支撐但股價不斷被拉，背後另有目的，媒體一吹易鬆懈，須警惕無基本面支撐的拉抬。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">股價拉到三位數的終極目的須留意</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">無基本面支撐的炒作須警惕</td></tr></table>
-        </div></div>
-      </details>
-    </div></div>
-    </details><details class="stock-group" data-label="AI硬體高原減碼＋非AI觸底板塊逢低布局波段機會" data-themes="AI硬體景氣高原區逢高減碼 非AI板塊景氣觸底逢低布局 2027政策風波年政治風險防範 期中選舉前後資產配置轉向 醫療保險生命科學工具復甦波段 工業類比半導體車用晶片補庫存 貨運物流地產供給出清漲價週期 防禦為主大型科技M4加美債長線配置 產業景氣循環定位決定買賣方向">
-      <summary class="group-header">
-        <div class="group-summary-left">
-          <span class="group-label">AI硬體高原減碼＋非AI觸底板塊逢低布局波段機會</span>
-          <div class="group-tickers"><span class="grp-tick mono">MU</span></div>
-        </div>
-        <div class="group-meta">
-          <span class="group-date mono">2026-10-19</span>
-          <span class="group-count">1 檔</span>
-          <span class="source-badge source-vocus">Vocus</span>
-        </div>
-      </summary>
-      <div class="group-body"><div class="card caution" data-ticker="MU" data-name="Micron Technology">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">MU</span>
-          <span class="stock-name">Micron Technology</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-10-19</span>
-          <span class="badge badge-red">警示</span>
-        </div>
-      </div>
-      <div class="verdict alert">⚠️ 景氣高原區逢高減碼</div>
-      
-      <div class="price-row"></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（MU）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:MU","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（3 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-19</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://vocus.cc/article/6ad5820afd897800012dd819" target="_blank" class="art-link">個股推薦：2027美股產業景氣循環大洗牌，五大觸底產業將迎來波段投資機會，部分產業進入獲利高原區，建 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">DRAM合約價Q4見頂，摩根士丹利認為記憶體漲價力道這一季到頂點，進入獲利還在創高但股價不太漲的高原階段。2027 H2 DRAM加HBM供給+27%，記憶體價格將開始承壓，2028年記憶體過剩風險。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">HBM高頻寬記憶體股價較高峰漲幅+121%，已在高估值位置，成長加速度轉負。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">⚠️ 景氣高原區逢高減碼</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-31</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://vocus.cc/article/6a94c5e4fd897800015f6ff0" target="_blank" class="art-link">個股推薦：MSFT上漲完美驗證！美股震盪下的「下一棒巨頭」浮現，這檔低檔將接棒成為九月主攻手 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">晶片關稅政策下受政策保護的美國本土半導體，三爺保護自己人，有政策紅利題材或預期。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">防守與受惠政策紅利的科技股次要考慮，其次考慮買MU。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-05-07</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://vocus.cc/article/69fc2cacfd89780001c212ae" target="_blank" class="art-link">個股分析：下一個 AEHR？這檔「AI 設備股」上修資本支出，十年一遇的半導體強週期剛啟動 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">記憶體大廠，HBM 關鍵客戶，TCB 設備已獲其 HBM 擴產訂單。傳導時序 T+2 季 HBM 開始出貨</td></tr></table>
         </div></div>
       </details>
     </div></div>
