@@ -560,7 +560,7 @@ body {
   <div class="drawer-title">目錄</div>
   <a class="drawer-item" href="#section-buy" onclick="closeDrawer()">
     個股建議
-    <span class="drawer-badge">51 檔</span>
+    <span class="drawer-badge">50 檔</span>
   </a>
   <a class="drawer-item" href="#section-research" onclick="closeDrawer()">
     產業研究
@@ -587,7 +587,7 @@ body {
     </svg>
     <input id="stock-search" class="search-input" type="text" placeholder="搜尋 ABBV / 設備 / HBM">
   </div>
-  <span class="updated-chip mono">2026-05-28 – 2026-12-09 · 更新 2026-12-09 16:01</span>
+  <span class="updated-chip mono">2026-05-28 – 2026-12-10 · 更新 2026-12-10 16:01</span>
   <a href="../" class="back-link">← 回總覽</a>
 </header>
 
@@ -595,7 +595,17 @@ body {
 
 <section class="section">
     <div class="section-title">板塊訊號</div>
-    <div class="signals-row"><div class="sig-chip sig-neutral">
+    <div class="signals-row"><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">SOXX</div>
+        <div class="sig-name">費城半導體ETF</div>
+        <div class="sig-dir">↑ 強勢</div>
+        <div class="sig-related"><span class="rel-tick mono">AVGO</span></div>
+      </div><div class="sig-chip sig-neutral">
+        <div class="sig-etf mono">QQQ</div>
+        <div class="sig-name">那斯達克100 ETF</div>
+        <div class="sig-dir">→ 中性</div>
+        <div class="sig-related"><span class="rel-tick mono">AVGO</span></div>
+      </div><div class="sig-chip sig-neutral">
         <div class="sig-etf mono">TLT</div>
         <div class="sig-name">美國長天期公債</div>
         <div class="sig-dir">→ 中性</div>
@@ -620,11 +630,6 @@ body {
         <div class="sig-name">新興市場本地貨幣債</div>
         <div class="sig-dir">↑ 強勢</div>
         
-      </div><div class="sig-chip sig-bear">
-        <div class="sig-etf mono">QQQ</div>
-        <div class="sig-name">那斯達克100</div>
-        <div class="sig-dir">↓ 弱勢</div>
-        <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">MSFT</span><span class="rel-tick mono">AAPL</span><span class="rel-tick mono">META</span></div>
       </div><div class="sig-chip sig-neutral">
         <div class="sig-etf mono">SPY</div>
         <div class="sig-name">S&amp;P 500</div>
@@ -675,11 +680,6 @@ body {
         <div class="sig-name">工業股</div>
         <div class="sig-dir">↑ 強勢</div>
         
-      </div><div class="sig-chip sig-neutral">
-        <div class="sig-etf mono">SOXX</div>
-        <div class="sig-name">費城半導體</div>
-        <div class="sig-dir">→ 中性</div>
-        <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">AMD</span></div>
       </div><div class="sig-chip sig-neutral">
         <div class="sig-etf mono">XLP</div>
         <div class="sig-name">必需消費品ETF</div>
@@ -903,7 +903,7 @@ body {
       </div></div>
   </section>
 <section class="section" id="section-buy">
-    <div class="section-title">建議買入（51 檔）</div>
+    <div class="section-title">建議買入（50 檔）</div>
     <details class="stock-group" data-label="2027美股換引擎：AI降速、輪動擴散選時機" data-themes="AI獲利引擎降速，2027年成長從36%降至11-16% 選股勝於選指數：區域、產業、因子三層次分散 漲勢擴散上半年難、下半年等油價與聯準會轉向 等權重策略對抗S&amp;P 500高度集中於AI的風險 醫療保健是跨情境最穩健的防禦性配置 台韓面臨二階導數風險，核心持有不高點加碼 小型股上半年逆風、下半年若降息可雙順風 波動率有上升空間，選擇權保護成本低時應建立">
       <summary class="group-header">
         <div class="group-summary-left">
@@ -1523,11 +1523,11 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">Broadcom財報驗證AI客製晶片與網通需求</span>
-          <div class="group-tickers"><span class="grp-tick mono">AMD</span><span class="grp-tick mono">AVGO</span><span class="grp-tick mono">MU</span><span class="grp-tick mono">NOW</span><span class="grp-tick mono">COHR</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">AMD</span><span class="grp-tick mono">MU</span><span class="grp-tick mono">NOW</span><span class="grp-tick mono">COHR</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-12-06</span>
-          <span class="group-count">5 檔</span>
+          <span class="group-count">4 檔</span>
         </div>
       </summary>
       <div class="group-body"><div class="card buy" data-ticker="AMD" data-name="超微半導體">
@@ -1684,225 +1684,6 @@ body {
             <a href="https://unclestocknotes.substack.com/p/2026fpga" target="_blank" class="art-link">2026年全球FPGA缺料危機 ↗</a>
           </div>
           <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Xilinx母公司，FPGA交期承壓但AI戰略氣勢如虹。蘇姿丰目標35%營收CAGR與20美元EPS，MI350放量、MI450/Venice 2026下半年問世。推出Versal混血平台融合FPGA+ASIC+AI加速器。</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="card buy" data-ticker="AVGO" data-name="博通">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">AVGO</span>
-          <span class="stock-name">博通</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-12-06</span>
-          <span class="badge badge-green">買入</span>
-        </div>
-      </div>
-      
-      <p class="stock-logic">大叔看好的標的之一。Broadcom FY2027已鎖定供應、AI營收預計翻倍至1,150億美元，FY2028有能見度再翻倍。Morgan Stanley已列為首選。週五跌7.82%後為觀察進場機會。</p>
-      <div class="price-row"></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（AVGO）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:AVGO","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（27 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-06</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔看好的標的之一。Broadcom FY2027已鎖定供應、AI營收預計翻倍至1,150億美元，FY2028有能見度再翻倍。Morgan Stanley已列為首選。週五跌7.82%後為觀察進場機會。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">12/9盤後財報為關鍵驗證，需確認鎖定供應能否轉成訂單、客製晶片新客戶說法。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-03</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/marvell-mrvl-fy27-q3" target="_blank" class="art-link">Marvell $MRVL FY27 Q3 財務分析 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Custom XPU市場最大競爭對手。規模優勢明顯，MRVL的實際優勢在於互連＋Custom組合能力與彈性股權激勵換專案。兩家在AI客製化晶片市場長期競爭格局值得持續追蹤。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔表示相信AVGO，列為光通訊與AI ASIC優先選擇之一，自定義客製晶片龍頭。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">優先研究名單中，可DD介入。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-24</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">FY27 AI營收可達約1,150億美元（已鎖定供應），FY28有能見度再翻倍；反向DCF要求約16.5-19%的5年EPS複合成長，要求較輝達高但仍在優先研究名單。11/23漲幅僅2.95%，相對強勢表現偏弱。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">博通漲幅小部分反映其為「去輝達化」受惠者，回任後受益較小。FY27供應安排與FY28能見度性質不同，不能視為訂單。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-18</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-nvda-fy2027-q3" target="_blank" class="art-link">NVIDIA $NVDA FY2027 Q3 財報研究 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI 網通與光通訊用量確定成長，但需評估 NVIDIA 自家網路單季已逾 210 億美元且 CPO 量產後，每座叢集網通價值量有多少留給第三方。為本季供應鏈研究中唯一需要「選邊」的環節。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-16</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai-2cb" target="_blank" class="art-link">後黃仁勳時代的 AI 權力重組 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">握有 OpenAI 10GW 客製晶片專案，AI 受惠明確，但 Rothschild 降評指出 AI 成長高度依賴 OpenAI/Anthropic，且替客戶機櫃租約提供融資支持，同樣面臨「客戶付得起錢嗎」的質疑。四天漲逾兩成後需消化。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">受惠方向確立但客戶融資風險需觀察</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週漲18.16%，受ASIC與替代晶片買盤帶動。週五跌4.76%。同AMD邏輯，訂單轉移需財報數據驗證，反彈尚未站穩。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-12</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">客製化晶片與網通業務使其成為輝達競爭對手中的潛在受惠者，但同樣屬情緒性上漲，需等實際訂單轉移數字驗證，勿追高。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-10</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/ad0" target="_blank" class="art-link">延遲，不是減少—但這對「經濟」和「股價」是兩回事 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Compute端最高信心標的之一，AI ASIC客製化晶片需求持續，選後錯殺提供機會。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">MS semis/hardware高信心名單</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-09</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261108" target="_blank" class="art-link">週報導讀：20261108 下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">與NVDA並列核心研究，11/2已執行加倉，AI ASIC與網路晶片需求支撐，現金流能見度較高。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">第四份資金已加倉，第五份觀察中，最後三份留待轉折。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-08</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">故事已變營收，營收又變現金。FY26 Q3營收296億美元、年增86%；AI半導體167億美元、年增221%；自由現金流137億美元佔營收46%；給出FY27約1,150億美元AI營收展望。確定性高，價格已修正進研究區（預估本益比約16.9倍）。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">預估本益比20倍以下，約當350美元以下（目前293.69美元已在研究區內）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">最大風險：XPU比重上升壓低毛利率，Q4指引約73%；客戶集中度高。失效條件：毛利率續降且FCF未補償；主要客戶自研或轉單；FY27 AI營收展望下修。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-03</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/261103-mrvllite" target="_blank" class="art-link">✨快訊 261102 晚上 MRVL併購LITE 大叔重點 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第三順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">光通訊/AI 基礎設施布局方向明確，大叔建議持倉搬家可考慮 AVGO，作為相信光領域的替代標的。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">搬家選項之一，非本文主要分析對象。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-03</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/marvell-lumentum-2be" target="_blank" class="art-link">Marvell 吞下 Lumentum，誰在付錢？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章提及若 Marvell 原 DSP 客戶（光模組廠）因通路衝突轉單，Broadcom 是最可能受益的 DSP 替代供應商，尤其在 1.6T/3.2T 下一代設計導入窗口。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-11" target="_blank" class="art-link"> ✨個股快速掃描 2026-11 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">光通訊核心龍頭，scale across標的，2027表現被高度看好，作者認為「挺香」，與COHR、MRVL並列等待機會布局清單。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">可等待機會，投資報酬確定性較高；屬於scale across最強標的之一</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-27</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/anthropic-s-1-nasdaq-ant" target="_blank" class="art-link">Anthropic 的 S-1 出來了（Nasdaq，代號 ANT） ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Anthropic S-1 揭露 Broadcom 持有約1610億算力租約及420億可轉債額度，既是最大供應商也是潛在股東，Anthropic IPO 及後續用量成長對 AVGO 訂單能見度高，屬 take-or-pay 結構，但需關注 Anthropic 需求波動風險。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-03</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261003" target="_blank" class="art-link">週報導讀：20261003本週市場結論 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AVGO全週上漲0.66%，大叔看好博通，對Anthropic相關AI基建最高420億美元融資安排突顯其大型客製晶片與網路供應商地位，將持續關注。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">最高金額不是已撥款或當期收入，後續須分別檢查融資條款、合約交付、信用風險與現金回收。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-30</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/stock-watchlist-snapshot-october" target="_blank" class="art-link">✨Stock Watchlist Snapshot— October 2026 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">ASIC/CPO領導者，大叔列為「錯殺美股」，認為現價相當具吸引力。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">列於Fallen Beauties清單，大叔認為現價吸引。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/netlist-mu-itc" target="_blank" class="art-link">Netlist 把 $MU 告進 ITC ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">同被列為下游被申訴方，目的在拉高美光談判壓力，財務影響可忽略，關注 ITC 案發展是否影響 AI 加速器供應鏈規劃。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察 ITC 立案結果</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-10" target="_blank" class="art-link">✨個股快速掃描 2026-10 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">ASIC/CPO龍頭，落難美女清單，大叔認為挺香</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">屬六大主線之一，光通訊+ASIC雙主線</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-03</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/broadcom-inc-avgo-fy2026" target="_blank" class="art-link">Broadcom Inc. $AVGO FY2026 第三季財報分析 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI 半導體 YoY +221%，管理層首度給出 FY2027/28 長期 AI 營收展望，XPU 多客戶平台化（Google、Anthropic、OpenAI、Meta）加上 Tomahawk switching 雙引擎驅動；VMware 軟體分部提供 94% 毛利率穩定現金流；Operating leverage 持續擴張，Non-GAAP 營業利益率 67.9% 歷史新高。大叔繼續看多，逢低承接。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢低承接區間 340～360 美元，分批布局</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">減碼／獲利了結參考區間 480～510 美元。需持續追蹤 XPV 或有負債揭露、每 GW 內容金額維持與否、Q4 AI 營收兌現情況、VMware ARR 成長率。XPV 融資風險為最大不確定因素。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-26</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI Networking核心，未來重點追蹤方向之一，資料中心網通需求持續擴張。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">列於 Networking 環節，AI 產業鏈資金地圖中連結 GPU 與 Data Center 的關鍵節點，機構 AI 基建佈局涵蓋標的。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-10</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章建議研究AMD時應同步追蹤Broadcom，作為AI晶片與高速互連生態的交叉驗證標的。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-23</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/4f0" target="_blank" class="art-link">散戶作戰手冊「套牢部位的應對之策」 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大型龍頭類，套牢處理原則同NVDA，先修正倉位再判斷邏輯。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-20</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">與NVIDIA同樣明顯比多數AI股抗跌，市場願給現金流最可驗證的龍頭更高估值容忍度。表示2027-2028前短距離連接不太可能全面轉光學。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體進場價</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">龍頭抗跌、競爭優勢明確</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-04</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/broadcom-avgo-2026" target="_blank" class="art-link">Broadcom #AVGO 2026 財年第二季財報 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Q2營收221.9億年增48%創新高，AI半導體108億年增143%。Book-to-Bill 2.8倍、能見度延伸到2028、2027 AI營收有望破千億。XPU平台聯手Apollo/Blackstone想當AI生態系協調者。最大風險是市場預期極高、客戶集中度（六大客戶）、毛利率組合變化與前所未見的循環融資架構。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">本業強勁但AI略低於最樂觀預期，長線護城河深、短線波動風險高</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-03</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/marvell-mrvl" target="_blank" class="art-link">黃仁勳「Marvell 是下一家萬億公司」#MRVL ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Bailly CPO交換機從2023年就出貨給超大規模客戶，節奏比Marvell更早，宣稱約30%功耗節省與40%更低每位元光學成本，是CPO賽道領跑者。</td></tr></table>
         </div></div>
       </details>
     </div><div class="card buy" data-ticker="MU" data-name="美光科技">
@@ -4768,8 +4549,612 @@ body {
     </div></div>
     </details>
   </section><section class="section" id="section-watch">
-    <div class="section-title">觀察名單（147 檔）</div>
-    <details class="stock-group" data-label="AVAV 訂單創高但現金流為負，併購價值待驗證" data-themes="無人機與反無人機系統需求爆發，LOCUST 定向能武器進入量產週期 BlueHalo 併購 SCDE 事業部單季由虧轉盈，但 ROIC 僅 3.6%，資本回收期待 FY2030 EPS 上修主要來自折舊時點遞延，營運槓桿貢獻不到三成 自由現金流持續為負：存貨備料 + 未開票應收款 + 高資本支出三重壓力 全年 100% 營收能見度，但政府 CR / 關門是第四季交付的核心風險 Golden Dome 與 FE-1 反無人機為潛在上行選項，尚未納入基準估值 Switchblade 600 構型轉換造成 1,700 萬美元一次性存貨準備費用 FY2030 管理層目標若實現，當前 EV 僅對應 8-9 倍調整後 EBITDA">
+    <div class="section-title">觀察名單（148 檔）</div>
+    <details class="stock-group" data-label="輝達 10-Q 治理風險揭露與 AI 需求分化" data-themes="輝達 10-Q 補交：財報數字無誤，治理風險首次正式揭露 內控重大缺失：FY2026 年報、PwC 意見、Q1-Q2 揭露控制結論均被收回 台灣交付受管制產品合規風險：唯一被定性為可能重大的或有損失 Neocloud 籌資延後：FY2028 成長 75% 目標的最大下行風險 AI 需求分化：Hyperscaler 加速 vs Neocloud 籌資受壓 Broadcom AI 半導體年增 245%，客製晶片需求持續加速 Fed 升息加重 Neocloud 資金成本，算力舉債層承壓 董事會公信力受損：五天改口、復職決策遭告遭查 八起訴訟 + 四組政府調查：法律尾部風險無法量化入模型 黃仁勳復職薪酬：年薪降至 1 美元，四位高層共獲 8,000 萬留任股票">
+      <summary class="group-header">
+        <div class="group-summary-left">
+          <span class="group-label">輝達 10-Q 治理風險揭露與 AI 需求分化</span>
+          <div class="group-tickers"><span class="grp-tick mono">NVDA</span><span class="grp-tick mono">AVGO</span></div>
+        </div>
+        <div class="group-meta">
+          <span class="group-date mono">2026-12-10</span>
+          <span class="group-count">2 檔</span>
+        </div>
+      </summary>
+      <div class="group-body"><div class="card watch" data-ticker="NVDA" data-name="NVIDIA">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">NVDA</span>
+          <span class="stock-name">NVIDIA</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-10</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      <div class="verdict alert">黃燈亮了，暫不加碼</div>
+      <p class="stock-logic">10-Q 數字與原財報一致、無重編，短期財務影響幾乎為零。但內控缺失回溯去年、台灣交付罰款風險無法估計、八起訴訟與四組政府調查、董事會公信力受損，治理折價取代接班折價。作者明確表示調查結論出來前不加碼，持有觀察。四個離場條件中第四條（治理問題擴大至出口合規/重大罰款）尚未成立但已進入揭露階段。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">目標</span>關注：台灣交付案自我申報進展、獨立調查結論、Neocloud 籌資進度、明年 2 月 Q4 財報內控意見</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（NVDA）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:NVDA","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（47 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/nvda-10-q" target="_blank" class="art-link">$NVDA 輝達補交 10-Q ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">10-Q 數字與原財報一致、無重編，短期財務影響幾乎為零。但內控缺失回溯去年、台灣交付罰款風險無法估計、八起訴訟與四組政府調查、董事會公信力受損，治理折價取代接班折價。作者明確表示調查結論出來前不加碼，持有觀察。四個離場條件中第四條（治理問題擴大至出口合規/重大罰款）尚未成立但已進入揭露階段。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">關注：台灣交付案自我申報進展、獨立調查結論、Neocloud 籌資進度、明年 2 月 Q4 財報內控意見</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">黃燈亮了，暫不加碼</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-06</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-4f0" target="_blank" class="art-link">NVIDIA 交不出季報：帳沒有錯，錯的是信任 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">業績強勁（Q3 營收年增 103%），但高層內控失效、揭露控制失靈，今年三份內控聲明遭收回。法律（SEC 民事調查、股東集體訴訟）、出口管制（Megaspeed、台灣線）、國會監督三線並行。S&amp;P 列入負向信用觀察，可能於 90 天內從 AA 降至 AA−。作者明確表示先清倉觀望，等 12 月 9 日 10-Q 落地後再重新評估。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">待 12 月 9 日 10-Q 提交後、台灣出貨會計影響明確後重新評估</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">帳沒有錯，錯的是信任</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-06</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-4f0" target="_blank" class="art-link">NVIDIA 交不出季報：帳沒有錯，錯的是信任 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">作者明確表示「會先自己清倉走人，因為局外不知道內情，先讓文件說話，再讓價格說話」。高層內控重大缺失、三份內控聲明遭收回、尾部風險（出口管制罰款、SEC 調查、國會監督）尚未量化，賭錯尾部風險代價高於先行離場。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">僅針對已持有者；12 月 9 日 10-Q 落地、台灣出貨審查結論明確後可重新評估是否回補</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">對已持有者，這份文件是重新檢視的理由</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-06</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">10-Q延遲申報觸發大叔預設紅線，大叔已賣出一半並預計週一清倉剩餘持股。補交10-Q後需觀察有無後續法律行動、調查是否影響出貨與客戶採購，再決定是否重新評估買回。補交前任何上漲均視為反彈。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">10-Q補交且揭露內容不擴大至出貨訂單調整後重新評估</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-06</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">10-Q延遲申報觸發大叔預設紅線。12/4盤後已表示週一可交易時預計清倉剩餘持股（先前已賣出一半）。補交10-Q並確認無後續法律行動、出貨不受影響後才考慮重新評估。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">補交前任何上漲均視為反彈，不加碼；清倉後觀察調查進展再決定是否重建倉位。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔已少量買回並循序漸進，留著觀察等GTC表現，黃仁勳回歸解決執行力問題。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">可參考基礎價格打八折</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">12/4前需確認10Q交出且數字與8K一致，否則立即出倉。分批進場，不追高。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261128-564" target="_blank" class="art-link">週報導讀：20261128本週資金板塊 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週漲19.88%，週一大漲31.48%後連兩日回吐，週五僅漲0.80%。科技族群首要關注，但中期XLK仍累跌14.66%，短線動能需觀察是否持續。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-28</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/2027" target="_blank" class="art-link">2027 年的機櫃訂滿了，但買單的人換了 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">2027年NVL72機櫃上修至7.5萬個，但新增需求高度集中於SpaceX（約占28%）與neocloud。2028年機櫃台數僅增3%，但每機櫃算力與單價提升，營收成長可能明顯高於機櫃台數。最大風險是IPO窗口關閉或信用利差擴大衝擊neocloud訂單，以及SpaceX電力建設進度延誤。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-28</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai-97a" target="_blank" class="art-link">AI 的債務警報響了？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">黃仁勳復職解決治理問題但救不了信用利差。NVIDIA CDS 從約 35 升至約 129 bps，部分因替較弱付款方提供擔保所致。GPU 是整個 AI 融資鏈抵押品，若 GPU 價值跌逾三成，LTV 超過 100% 將觸發追加擔保。同時受益於算力需求長期成長，但循環融資鏈風險需持續追蹤。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-24</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">反向DCF顯示以11/23價格僅要求未來5年EPS年複合成長約8%，估值安全邊際高；FY2028共識EPS $16.24，管理層上調FY2028營收成長至約75%；黃仁勳回任修復關鍵人溢價，Q4營收指引1,300億美元。晶圓代工與先進封裝評分第一。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">SEC、FBI、國會調查與10-Q申報（期限12/04）仍為短期風險，12月第一週為關鍵事件窗口。單一個股不超過組合10%，「輝達生態系」合計不超過35%。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-23</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/2027-outlook-1-ai" target="_blank" class="art-link">2027 Outlook 系列｜第 1 篇｜AI 從建設走向驗證  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">第三季營收1158億美元年增103%，資料中心年增110%，供應承諾從2790億增至3900億美元。2027年上半年獲利仍強，但需追蹤對新興雲端業者320億美元或有承諾是否持續快速上升（視為警訊）。市場共識預估2027年美國半導體獲利成長78%，資本支出預期停止上修即面臨下修壓力。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-18</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-nvda-fy2027-q3" target="_blank" class="art-link">NVIDIA $NVDA FY2027 Q3 財報研究 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">FY2028 營收成長目標 75%、遠期本益比不到 10 倍，需求面已被財報驗證，Rubin 放量、供應鏈鎖定、財務紀律維持。估值期望值約 208 美元，比盤後價高約 28%，下跌已反映相當程度悲觀假設。部位大小比進場價位重要，建議分批布局。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">未給具體進場價；建議分批，初始部位小，若跌至 115–140 美元區間視離場條件是否成立決定加碼或停損</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">四個離場條件：(1)FY2028 成長指引下修；(2)FY2028 Q1 毛利率仍低於 72%；(3)保證開始變成現金支出或應收帳款惡化；(4)治理問題從個人層次擴大至公司層次（如出口合規罰款、關鍵主管離職）。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-16</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/ai-2cb" target="_blank" class="art-link">後黃仁勳時代的 AI 權力重組 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">算力需求未因人事變動消失，財測 Q3 1,080 億美元強勁，但接班人未定、CPO 路線不確定、信用鏈收縮、毛利率進入低點，四關僅過兩關。持有成本低的長線投資人無需恐慌賣出。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">未給具體進場價；建議等永久執行長確定且財報證明訂單無鬆動後再加碼</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">不追高、不滿倉、分批；攤平時點需等不確定性降低</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">四關過兩關，觀望為主</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週逆勢下跌12.75%，管理層交接帶來人才留存、產品開發時程及客戶融資支持三大不確定性。11/17法說會為新團隊首次公開說明機會，大叔建議等FY2028成長說法、第四季毛利率、客戶融資支持三項訊號均過，才考慮恢復分批。現有超限部位應先處理。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察11/17法說會三大指標</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-12</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">黃仁勳辭職後估值需重算：有序交接情境 EPS 共識打 85 折 × 11–12 倍 ≈ 149–162 美元；失序離開約 123 美元。11/17 財報需觀察：FY2028 年增約 70% 說法是否維持、第四季毛利率指引是否守住 71%、用資產負債表支持客戶政策是否改口。三項指標全過才有理由恢復分批。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">149–162 美元（有序交接情境）</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-12</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">若持倉比重已超過個人風險預算上限，應優先降低至可控範圍，與看多看空無關，屬配置問題。建議不等 11/17 財報，先將部位壓回上限，再依財報訊號重新評估。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章明確指出「重倉超過上限是唯一現在就有功課要做的處境」，降碼為風險管理操作而非看空判斷。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-11</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/nvda-e35" target="_blank" class="art-link">輝達跌下神壇？黃仁勳風暴後，$NVDA 是機會還是危機？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">技術領先、CUDA生態與產品競爭力未因治理事件消失；三情境機率加權目標約183美元，較現價+8%。風險停在治理折價層（第一、二層），需求層（第三層）尚無惡化。採分四批建倉策略：第一批現在試探，第二批等股價至152美元附近（期望報酬20%），第三批等進入Bear情境價格區間但基本面未壞，第四批等11/17財報過關且調查結論乾淨。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">第一批：現價附近試探（部位20%）；第二批：約152美元（期望報酬約20%）；第三批：約123美元（Bear情境價值區間）；第四批：11/17財報過關後以屆時重算基本情境價值為上限</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">單一論點最大組合損失建議控制在1%以內；上限部位約佔100,000美元組合的2.9%。紅燈條件：司法部對公司本身提刑事指控、商務部暫停出口許可、黃仁勳去職且無接班計畫、連續兩季營收或毛利率惡化超門檻。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-10</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/ad0" target="_blank" class="art-link">延遲，不是減少—但這對「經濟」和「股價」是兩回事 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Compute最高信心標的，AI基礎建設關鍵角色，選後錯殺提供進場機會，整體AI capex故事未破。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">MS compute信心最高，同時為hyperscaler生態系關鍵角色</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-09</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261108" target="_blank" class="art-link">週報導讀：20261108 下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">列為核心研究首位，AI晶片需求龍頭，2027年雲端AI資本支出趨勢主要受益者，訂單與營收能見度高。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">整套研究以2027年雲端AI資本支出不反轉為前提；客戶縮減投資或訂單遞延為失效條件。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-09</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai2027" target="_blank" class="art-link">AI需求沒見頂，拆解2027年的恐慌與定價 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">從高點$239.24回落至$185，Forward EPS仍在上修但股價跌。反向DCF顯示$185隱含約70%機率進入2028年消化期，機率加權合理價約$239，悲觀地板價約$117，進場區間約$191–$203。目前$185離地板價仍有約37%下行空間，風險報酬不對稱，建議等待更低價格或更明確數據。關鍵觀察：11/17 FQ3財報FY2028約70%成長展望是否守住、現金流能否追上淨利、毛利率能否守住71%–72%、Custom ASIC競爭進展。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">機率加權合理價約$239；進場區間$191–$203；悲觀地板價約$117</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-08</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">需求不是問題，毛利率才是下一個考題。FY27 Q2營收962億美元、年增106%；資料中心890億美元、年增117%；Q3指引1,080億美元且假設中國營收為零；CFO預期FY28營收成長約70%。確定性高，價格已修正進研究區（預估本益比約15倍，遠低於歷史38倍）。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">預估本益比20倍以下，約當240美元以下（目前186.71美元已在研究區內）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">最大風險：記憶體漲價壓縮毛利率，Q3毛利率指引從75%降至約74%。11/17財報為第一次對帳關鍵。失效條件：毛利率持續低於74%且下季指引向下；主要客戶AI資本支出下修。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-22</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/over-100-partners-advance-agent-safety" target="_blank" class="art-link">Over 100 Partners Advance Agent Safety with NVIDIA ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">OpenShell 免費開源，真正獲利引擎是 BlueField-4 DPU。需觀察後續財報中 DPU 搭載率是否被提及，以及企業端硬體監控規格要求是否落地為實際採購。護城河持續延伸至 agent 安全層。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-21</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/q4-61-ai" target="_blank" class="art-link">Q4 要季增 61%：野村說 AI 沒有放緩，但數字會先嚇你一跳 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI算力需求持續增長，NVDA為主要GPU供應商，淨現金大幅增長。野村報告顯示半導體公司淨現金從$27B增至$282B，NVDA為核心受惠者。NVDA亦投資OpenAI與Anthropic，多重受惠於AI生態系擴張。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">NVDA入股OpenAI與Anthropic，有供應商兼投資人循環風險，需留意</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-05</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/bdd" target="_blank" class="art-link">從伺服器插頭，追到礦坑 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章提及AI第一階段算力核心，但當前瓶頸已從GPU移至電力設備，NVDA管理層表示銅在資料中心仍主導好幾年，間接支撐銅需求邏輯。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-03</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261003" target="_blank" class="art-link">週報導讀：20261003本週市場結論 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">算力核心續強，NVDA全週上漲3.95%創歷史新高，持續是大型科技與半導體行情中的核心標的。就業降溫使科技板塊反彈，股價創高反映對算力需求及交付能力的期待。大叔持續看好。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">高殖利率環境下仍須以實際出貨、獲利及現金流核對估值。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/netlist-mu-itc" target="_blank" class="art-link">Netlist 把 $MU 告進 ITC ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">被列為下游被申訴方以擴大排除令範圍，實際財務影響可忽略。最壞情境下可轉向三星或 SK 海力士採購 HBM，但 HBM 供不應求使短期轉單困難。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察 ITC 最終裁定與美光和解進展</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-20</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/7de" target="_blank" class="art-link">把地球儀轉到北極（上集）：協議、秩序、地理、咽喉點與稀土 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">H200對中出口許可已改為逐案審查，與中國稀土出口議題掛鉤談判。中國稀土管制影響供應鏈成本，Golden Dome等國防AI需求上升，但中國市場營收與出口政策不確定性持續存在。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20260829-724" target="_blank" class="art-link">週報導讀：20260829本週資金板塊 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報驗證AI需求，週漲1.32%，但週五殖利率回升壓抑估值，同期SOXX跌2.20%，行情集中龍頭而半導體廣度未跟上，需觀察廣度是否擴散。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-30</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20260830" target="_blank" class="art-link">週報導讀：20260830 下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI需求與獲利故事仍在，雲端巨頭CapEx持續向上，NVIDIA財報驗證算力需求擴張。惟下季毛利率指引由75%下修至74%，記憶體與晶圓成本為壓力來源，屬大叔六大主線核心龍頭之一，具現金流與技術護城河。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">毛利率下修是壓力，但同時反向驗證HBM/DRAM供需未鬆動；核心部位不變，數據造成過度再定價且基本面未壞時分批承接。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">財報矩陣左上象限滿分落地，前五大hyperscaler CapEx從8,000億拉升至1.3兆，AWS新增採購200萬顆GPU，AI需求獲主席級確認，現金流與定價權足以吸收更高折現率，屬「收費站型贏家」。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢回小加，未給具體進場價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">毛利率指引從75%壓至74%因記憶體與晶圓成本上升，供應承諾已達2,790億，本身也是AI資本鏈大型承諾方。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">同時列為買入與觀察：需持續追蹤hyperscaler CapEx第二導數是否開始下滑、AI token價格是否趨向邊際成本、以及信用利差是否走闊影響AI基建融資模型。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-28</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20267fomc-jackson-hole-1" target="_blank" class="art-link">『2026年7月FOMC紀要判讀 ×「政府買長債」 × Jackson Hole前瞻』摘錄精華 #1 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">NVIDIA 財報決定 AI earnings story，是台韓科技股與整體 AI 主題的第一道關卡。文章多次點名其財報為市場最重要近期催化劑，且大叔配置方向向 AI 真正有盈利龍頭輪動。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">財報與 Jackson Hole 幾乎背靠背，結果決定 AI 多頭能否延續</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-27</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-corporation-nvda-2027" target="_blank" class="art-link">NVIDIA Corporation $NVDA 2027財年第二季財報分析  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大叔持有核心倉位，但股價已接近Bull Case估值錨點，傾向分批降低至核心持倉水位。若股價回落至Base Case約$200區域，且核心營運未下修，視為分批加碼區。需持續追蹤Q3毛利率能否守住74%±50bp、FCF conversion是否恢復、AR/DSO趨勢、循環融資曝險進展。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">$200區域為分批加碼參考區（Base Case估值錨點）</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-27</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-corporation-nvda-2027" target="_blank" class="art-link">NVIDIA Corporation $NVDA 2027財年第二季財報分析  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">股價已接近Bull Case估值錨點，大叔操作方向為分批降低至核心持倉水位，非清倉。主因：毛利率連續下修（Q3 74%、Q4可能71-72%）、FCF conversion驟降至40.3%、$270B級別資產負債表曝險（股權投資+雲端承諾+基建擔保）、循環融資風險開始進入法說會風險因子揭露。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">若股價回落至$200附近且核心營運未惡化，將重新轉為加碼考慮。減碼為倉位管理而非基本面看空。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-26</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI產業鏈GPU核心，機構13F重複度最高板塊代表，為整個AI算力基礎。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-26</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/37" target="_blank" class="art-link">通膨在 3.7% 躺平  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報決定AI盈利成長（分子）能否繼續跑在市場預期前面。股權風險溢價壓縮至極端水位，expectation miss×multiple compression若同時發生，跌幅可能被放大。策略上等財報與Jackson Hole雙重訊號翻牌後再行動，今晚不追。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察財報後市場反應，等錯殺機會</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-24</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f-c4d" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">仍是 AI 算力之王，但機構已不將其視為唯一主線，持倉共識與台積電、Meta 並列，地位穩固但主線地位趨於分散。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-23</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20267fomc-jackson-hole" target="_blank" class="art-link">2026年7月FOMC紀要判讀 ×「政府買長債」 × Jackson Hole前瞻  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI需求端最強驗證標的，8/26財報決定AI earnings story能否繼續撐，與Jackson Hole僅差36小時，是決定市場方向的核心雙催化劑之一。文章以AI龍頭有盈利能力者為核心多頭首選，NVDA為AI結構性贏家代表。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">高估值環境下需配合分層多頭框架，不追高；搭配信用市場與hyperscaler發債認購倍數作為風險警示。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">8 家機構持有，仍是 GPU 核心，但機構開始將 AI 曝險向其他環節分散。AI Trade 已從單押 NVDA 擴展至整條產業鏈，NVDA 地位穩固但不再是唯一主線。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章以NVIDIA為例說明好公司不等於好股票——若市場已將未來五年完美成長反映在股價，報酬可能普通。建議研究時交叉驗證AMD、TSMC、Micron等同業。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-03</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/rubin-ultra" target="_blank" class="art-link">Rubin Ultra 真的「減肥」了嗎? ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Rubin Ultra 將 NVLink scale-up 護城河從單機架延伸至更大域，整套平台（CUDA、NVLink、NVSwitch、Vera CPU、BlueField、Spectrum-X）構成極高競爭壁壘。大叔判斷 Rubin 規格可信度高，下一代需求方向明確。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章以 #NVDA 標注，大叔持有立場明確，但未給出具體買入價位或操作細節。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-23</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/4f0" target="_blank" class="art-link">散戶作戰手冊「套牢部位的應對之策」 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大型半導體龍頭，套牢時若單筆虧損仍在規劃範圍內，應把過大部位縮回合理上限（如從12%降回7%）而非全數清空。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-20</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">本輪修正明顯比多數AI股抗跌，市場願給現金流可驗證、獲利穩定的龍頭較高估值容忍度，證明AI主線未被否定。CPO交換器Spectrum-X規劃2026下半年量產為關鍵裁判日。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體進場價</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">龍頭抗跌、現金流可驗證</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-01</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/glw-glassbridge" target="_blank" class="art-link">#GLW 康寧 GlassBridge 對產業影響 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">推動 CPO 路線圖，但目前公開 CPO die photo 仍採 Vertical Grating，這一代綁定 TSMC COUPE / FOCI / Himax 的 Grating Coupling 路線。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-19</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/copos-oscop" target="_blank" class="art-link">玻璃核心載板：台積電 CoPoS 真正的勝負手在「oS」，不在「CoP」 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">對玻璃核心載板態度積極，Rubin/Rubin Ultra 封裝放大使玻璃成 must-have，惟受惠的是整個 AI 生態系，非設備材料純度標的。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-03</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/marvell-mrvl" target="_blank" class="art-link">黃仁勳「Marvell 是下一家萬億公司」#MRVL ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">市值逾5兆美元，AI產業最有份量聲音。一邊投資Marvell、一邊自建矽光子(Quantum-X、Spectrum-X光子交換機)，既是合作夥伴也是潛在最大競爭者，最有能力垂直整合吃下光下沉計算層的TAM。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-05-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20-1ce" target="_blank" class="art-link">美國的 20 億美元量子豪賭 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">與PsiQuantum、Quantinuum深度合作GPU與量子處理器整合，做即時解碼與校準後盾，量子＋古典＋AI混合架構受惠者，並參與PsiQuantum E輪募資。</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card watch" data-ticker="AVGO" data-name="Broadcom">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">AVGO</span>
+          <span class="stock-name">Broadcom</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-10</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      <div class="verdict rising">數字超預期，AI 需求敘事受益</div>
+      <p class="stock-logic">FY2026 Q4 AI 半導體營收 223 億美元，年增 245%，超越自身 217 億美元指引；下季再指引 260 億美元。與輝達同晚發布文件，因實際數字亮眼而上漲，顯示自定義晶片與 hyperscaler 需求持續加速，敘事面最受益於 AI 需求未趨緩。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">目標</span>下季 AI 半導體營收指引 260 億美元</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（AVGO）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:AVGO","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（29 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/nvda-10-q" target="_blank" class="art-link">$NVDA 輝達補交 10-Q ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">FY2026 Q4 AI 半導體營收 223 億美元，年增 245%，超越自身 217 億美元指引；下季再指引 260 億美元。與輝達同晚發布文件，因實際數字亮眼而上漲，顯示自定義晶片與 hyperscaler 需求持續加速，敘事面最受益於 AI 需求未趨緩。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">下季 AI 半導體營收指引 260 億美元</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">數字超預期，AI 需求敘事受益</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/broadcom-avgo-fy2026-q4" target="_blank" class="art-link">Broadcom $AVGO FY2026 Q4 財報解析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI業務強勁但三大風險尚未解決：FY2028成長能見度有限、自由現金流轉換率下降、殘值擔保一年內將從15億擴至500億美元。作者維持既有持股但不增碼，等待2027年3月Q1財報確認應收帳款週轉天數與自由現金流率是否改善。估值安全邊際區間260-290美元，合理區間290-390美元，390美元以上需FY2028更多成長證據支撐。若2027 Q1後FY2028能見度仍不足，考慮逐步調降AI基礎建設持倉。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">安全邊際區間 $260-$290；合理估值區間 $290-$390</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">維持持股觀察，不積極增碼</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-06</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔看好的標的之一。Broadcom FY2027已鎖定供應、AI營收預計翻倍至1,150億美元，FY2028有能見度再翻倍。Morgan Stanley已列為首選。週五跌7.82%後為觀察進場機會。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">12/9盤後財報為關鍵驗證，需確認鎖定供應能否轉成訂單、客製晶片新客戶說法。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-03</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/marvell-mrvl-fy27-q3" target="_blank" class="art-link">Marvell $MRVL FY27 Q3 財務分析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Custom XPU市場最大競爭對手。規模優勢明顯，MRVL的實際優勢在於互連＋Custom組合能力與彈性股權激勵換專案。兩家在AI客製化晶片市場長期競爭格局值得持續追蹤。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔表示相信AVGO，列為光通訊與AI ASIC優先選擇之一，自定義客製晶片龍頭。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">優先研究名單中，可DD介入。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-24</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">FY27 AI營收可達約1,150億美元（已鎖定供應），FY28有能見度再翻倍；反向DCF要求約16.5-19%的5年EPS複合成長，要求較輝達高但仍在優先研究名單。11/23漲幅僅2.95%，相對強勢表現偏弱。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">博通漲幅小部分反映其為「去輝達化」受惠者，回任後受益較小。FY27供應安排與FY28能見度性質不同，不能視為訂單。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-18</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-nvda-fy2027-q3" target="_blank" class="art-link">NVIDIA $NVDA FY2027 Q3 財報研究 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI 網通與光通訊用量確定成長，但需評估 NVIDIA 自家網路單季已逾 210 億美元且 CPO 量產後，每座叢集網通價值量有多少留給第三方。為本季供應鏈研究中唯一需要「選邊」的環節。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-16</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai-2cb" target="_blank" class="art-link">後黃仁勳時代的 AI 權力重組 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">握有 OpenAI 10GW 客製晶片專案，AI 受惠明確，但 Rothschild 降評指出 AI 成長高度依賴 OpenAI/Anthropic，且替客戶機櫃租約提供融資支持，同樣面臨「客戶付得起錢嗎」的質疑。四天漲逾兩成後需消化。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">受惠方向確立但客戶融資風險需觀察</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週漲18.16%，受ASIC與替代晶片買盤帶動。週五跌4.76%。同AMD邏輯，訂單轉移需財報數據驗證，反彈尚未站穩。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-12</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">客製化晶片與網通業務使其成為輝達競爭對手中的潛在受惠者，但同樣屬情緒性上漲，需等實際訂單轉移數字驗證，勿追高。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-10</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/ad0" target="_blank" class="art-link">延遲，不是減少—但這對「經濟」和「股價」是兩回事 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Compute端最高信心標的之一，AI ASIC客製化晶片需求持續，選後錯殺提供機會。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">MS semis/hardware高信心名單</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-09</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261108" target="_blank" class="art-link">週報導讀：20261108 下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">與NVDA並列核心研究，11/2已執行加倉，AI ASIC與網路晶片需求支撐，現金流能見度較高。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">第四份資金已加倉，第五份觀察中，最後三份留待轉折。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-08</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">故事已變營收，營收又變現金。FY26 Q3營收296億美元、年增86%；AI半導體167億美元、年增221%；自由現金流137億美元佔營收46%；給出FY27約1,150億美元AI營收展望。確定性高，價格已修正進研究區（預估本益比約16.9倍）。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">預估本益比20倍以下，約當350美元以下（目前293.69美元已在研究區內）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">最大風險：XPU比重上升壓低毛利率，Q4指引約73%；客戶集中度高。失效條件：毛利率續降且FCF未補償；主要客戶自研或轉單；FY27 AI營收展望下修。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-03</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/261103-mrvllite" target="_blank" class="art-link">✨快訊 261102 晚上 MRVL併購LITE 大叔重點 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第三順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">光通訊/AI 基礎設施布局方向明確，大叔建議持倉搬家可考慮 AVGO，作為相信光領域的替代標的。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">搬家選項之一，非本文主要分析對象。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-03</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/marvell-lumentum-2be" target="_blank" class="art-link">Marvell 吞下 Lumentum，誰在付錢？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章提及若 Marvell 原 DSP 客戶（光模組廠）因通路衝突轉單，Broadcom 是最可能受益的 DSP 替代供應商，尤其在 1.6T/3.2T 下一代設計導入窗口。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-11" target="_blank" class="art-link"> ✨個股快速掃描 2026-11 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">光通訊核心龍頭，scale across標的，2027表現被高度看好，作者認為「挺香」，與COHR、MRVL並列等待機會布局清單。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">可等待機會，投資報酬確定性較高；屬於scale across最強標的之一</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-27</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/anthropic-s-1-nasdaq-ant" target="_blank" class="art-link">Anthropic 的 S-1 出來了（Nasdaq，代號 ANT） ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Anthropic S-1 揭露 Broadcom 持有約1610億算力租約及420億可轉債額度，既是最大供應商也是潛在股東，Anthropic IPO 及後續用量成長對 AVGO 訂單能見度高，屬 take-or-pay 結構，但需關注 Anthropic 需求波動風險。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-03</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261003" target="_blank" class="art-link">週報導讀：20261003本週市場結論 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AVGO全週上漲0.66%，大叔看好博通，對Anthropic相關AI基建最高420億美元融資安排突顯其大型客製晶片與網路供應商地位，將持續關注。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">最高金額不是已撥款或當期收入，後續須分別檢查融資條款、合約交付、信用風險與現金回收。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-30</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/stock-watchlist-snapshot-october" target="_blank" class="art-link">✨Stock Watchlist Snapshot— October 2026 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">ASIC/CPO領導者，大叔列為「錯殺美股」，認為現價相當具吸引力。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">列於Fallen Beauties清單，大叔認為現價吸引。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/netlist-mu-itc" target="_blank" class="art-link">Netlist 把 $MU 告進 ITC ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">同被列為下游被申訴方，目的在拉高美光談判壓力，財務影響可忽略，關注 ITC 案發展是否影響 AI 加速器供應鏈規劃。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察 ITC 立案結果</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-10" target="_blank" class="art-link">✨個股快速掃描 2026-10 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">ASIC/CPO龍頭，落難美女清單，大叔認為挺香</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">屬六大主線之一，光通訊+ASIC雙主線</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-03</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/broadcom-inc-avgo-fy2026" target="_blank" class="art-link">Broadcom Inc. $AVGO FY2026 第三季財報分析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI 半導體 YoY +221%，管理層首度給出 FY2027/28 長期 AI 營收展望，XPU 多客戶平台化（Google、Anthropic、OpenAI、Meta）加上 Tomahawk switching 雙引擎驅動；VMware 軟體分部提供 94% 毛利率穩定現金流；Operating leverage 持續擴張，Non-GAAP 營業利益率 67.9% 歷史新高。大叔繼續看多，逢低承接。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢低承接區間 340～360 美元，分批布局</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">減碼／獲利了結參考區間 480～510 美元。需持續追蹤 XPV 或有負債揭露、每 GW 內容金額維持與否、Q4 AI 營收兌現情況、VMware ARR 成長率。XPV 融資風險為最大不確定因素。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-26</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI Networking核心，未來重點追蹤方向之一，資料中心網通需求持續擴張。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">列於 Networking 環節，AI 產業鏈資金地圖中連結 GPU 與 Data Center 的關鍵節點，機構 AI 基建佈局涵蓋標的。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章建議研究AMD時應同步追蹤Broadcom，作為AI晶片與高速互連生態的交叉驗證標的。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-23</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/4f0" target="_blank" class="art-link">散戶作戰手冊「套牢部位的應對之策」 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大型龍頭類，套牢處理原則同NVDA，先修正倉位再判斷邏輯。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-20</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">與NVIDIA同樣明顯比多數AI股抗跌，市場願給現金流最可驗證的龍頭更高估值容忍度。表示2027-2028前短距離連接不太可能全面轉光學。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體進場價</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">龍頭抗跌、競爭優勢明確</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-04</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/broadcom-avgo-2026" target="_blank" class="art-link">Broadcom #AVGO 2026 財年第二季財報 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Q2營收221.9億年增48%創新高，AI半導體108億年增143%。Book-to-Bill 2.8倍、能見度延伸到2028、2027 AI營收有望破千億。XPU平台聯手Apollo/Blackstone想當AI生態系協調者。最大風險是市場預期極高、客戶集中度（六大客戶）、毛利率組合變化與前所未見的循環融資架構。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">本業強勁但AI略低於最樂觀預期，長線護城河深、短線波動風險高</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-03</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/marvell-mrvl" target="_blank" class="art-link">黃仁勳「Marvell 是下一家萬億公司」#MRVL ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Bailly CPO交換機從2023年就出貨給超大規模客戶，節奏比Marvell更早，宣稱約30%功耗節省與40%更低每位元光學成本，是CPO賽道領跑者。</td></tr></table>
+        </div></div>
+      </details>
+    </div></div>
+    </details><details class="stock-group" data-label="AVAV 訂單創高但現金流為負，併購價值待驗證" data-themes="無人機與反無人機系統需求爆發，LOCUST 定向能武器進入量產週期 BlueHalo 併購 SCDE 事業部單季由虧轉盈，但 ROIC 僅 3.6%，資本回收期待 FY2030 EPS 上修主要來自折舊時點遞延，營運槓桿貢獻不到三成 自由現金流持續為負：存貨備料 + 未開票應收款 + 高資本支出三重壓力 全年 100% 營收能見度，但政府 CR / 關門是第四季交付的核心風險 Golden Dome 與 FE-1 反無人機為潛在上行選項，尚未納入基準估值 Switchblade 600 構型轉換造成 1,700 萬美元一次性存貨準備費用 FY2030 管理層目標若實現，當前 EV 僅對應 8-9 倍調整後 EBITDA">
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">AVAV 訂單創高但現金流為負，併購價值待驗證</span>
@@ -5194,366 +5579,14 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">NVIDIA 治理危機：帳正確信任破裂等10-Q</span>
-          <div class="group-tickers"><span class="grp-tick mono">NVDA</span><span class="grp-tick mono">SMCI</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">SMCI</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-12-06</span>
-          <span class="group-count">2 檔</span>
+          <span class="group-count">1 檔</span>
         </div>
       </summary>
-      <div class="group-body"><div class="card watch" data-ticker="NVDA" data-name="NVIDIA">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">NVDA</span>
-          <span class="stock-name">NVIDIA</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-12-06</span>
-          <span class="badge badge-yellow">觀察</span>
-        </div>
-      </div>
-      <div class="verdict alert">帳沒有錯，錯的是信任</div>
-      <p class="stock-logic">業績強勁（Q3 營收年增 103%），但高層內控失效、揭露控制失靈，今年三份內控聲明遭收回。法律（SEC 民事調查、股東集體訴訟）、出口管制（Megaspeed、台灣線）、國會監督三線並行。S&amp;P 列入負向信用觀察，可能於 90 天內從 AA 降至 AA−。作者明確表示先清倉觀望，等 12 月 9 日 10-Q 落地後再重新評估。</p>
-      <div class="price-row"><span class="price-chip"><span class="chip-label">目標</span>待 12 月 9 日 10-Q 提交後、台灣出貨會計影響明確後重新評估</span></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（NVDA）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:NVDA","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（46 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-06</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-4f0" target="_blank" class="art-link">NVIDIA 交不出季報：帳沒有錯，錯的是信任 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">業績強勁（Q3 營收年增 103%），但高層內控失效、揭露控制失靈，今年三份內控聲明遭收回。法律（SEC 民事調查、股東集體訴訟）、出口管制（Megaspeed、台灣線）、國會監督三線並行。S&amp;P 列入負向信用觀察，可能於 90 天內從 AA 降至 AA−。作者明確表示先清倉觀望，等 12 月 9 日 10-Q 落地後再重新評估。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">待 12 月 9 日 10-Q 提交後、台灣出貨會計影響明確後重新評估</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">帳沒有錯，錯的是信任</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-06</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-4f0" target="_blank" class="art-link">NVIDIA 交不出季報：帳沒有錯，錯的是信任 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">作者明確表示「會先自己清倉走人，因為局外不知道內情，先讓文件說話，再讓價格說話」。高層內控重大缺失、三份內控聲明遭收回、尾部風險（出口管制罰款、SEC 調查、國會監督）尚未量化，賭錯尾部風險代價高於先行離場。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">僅針對已持有者；12 月 9 日 10-Q 落地、台灣出貨審查結論明確後可重新評估是否回補</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">對已持有者，這份文件是重新檢視的理由</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-06</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">10-Q延遲申報觸發大叔預設紅線，大叔已賣出一半並預計週一清倉剩餘持股。補交10-Q後需觀察有無後續法律行動、調查是否影響出貨與客戶採購，再決定是否重新評估買回。補交前任何上漲均視為反彈。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">10-Q補交且揭露內容不擴大至出貨訂單調整後重新評估</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-06</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">10-Q延遲申報觸發大叔預設紅線。12/4盤後已表示週一可交易時預計清倉剩餘持股（先前已賣出一半）。補交10-Q並確認無後續法律行動、出貨不受影響後才考慮重新評估。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">補交前任何上漲均視為反彈，不加碼；清倉後觀察調查進展再決定是否重建倉位。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔已少量買回並循序漸進，留著觀察等GTC表現，黃仁勳回歸解決執行力問題。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">可參考基礎價格打八折</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">12/4前需確認10Q交出且數字與8K一致，否則立即出倉。分批進場，不追高。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-29</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261128-564" target="_blank" class="art-link">週報導讀：20261128本週資金板塊 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週漲19.88%，週一大漲31.48%後連兩日回吐，週五僅漲0.80%。科技族群首要關注，但中期XLK仍累跌14.66%，短線動能需觀察是否持續。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-28</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/2027" target="_blank" class="art-link">2027 年的機櫃訂滿了，但買單的人換了 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">2027年NVL72機櫃上修至7.5萬個，但新增需求高度集中於SpaceX（約占28%）與neocloud。2028年機櫃台數僅增3%，但每機櫃算力與單價提升，營收成長可能明顯高於機櫃台數。最大風險是IPO窗口關閉或信用利差擴大衝擊neocloud訂單，以及SpaceX電力建設進度延誤。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-28</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai-97a" target="_blank" class="art-link">AI 的債務警報響了？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">黃仁勳復職解決治理問題但救不了信用利差。NVIDIA CDS 從約 35 升至約 129 bps，部分因替較弱付款方提供擔保所致。GPU 是整個 AI 融資鏈抵押品，若 GPU 價值跌逾三成，LTV 超過 100% 將觸發追加擔保。同時受益於算力需求長期成長，但循環融資鏈風險需持續追蹤。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-24</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">反向DCF顯示以11/23價格僅要求未來5年EPS年複合成長約8%，估值安全邊際高；FY2028共識EPS $16.24，管理層上調FY2028營收成長至約75%；黃仁勳回任修復關鍵人溢價，Q4營收指引1,300億美元。晶圓代工與先進封裝評分第一。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">SEC、FBI、國會調查與10-Q申報（期限12/04）仍為短期風險，12月第一週為關鍵事件窗口。單一個股不超過組合10%，「輝達生態系」合計不超過35%。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-23</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/2027-outlook-1-ai" target="_blank" class="art-link">2027 Outlook 系列｜第 1 篇｜AI 從建設走向驗證  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">第三季營收1158億美元年增103%，資料中心年增110%，供應承諾從2790億增至3900億美元。2027年上半年獲利仍強，但需追蹤對新興雲端業者320億美元或有承諾是否持續快速上升（視為警訊）。市場共識預估2027年美國半導體獲利成長78%，資本支出預期停止上修即面臨下修壓力。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-18</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-nvda-fy2027-q3" target="_blank" class="art-link">NVIDIA $NVDA FY2027 Q3 財報研究 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">FY2028 營收成長目標 75%、遠期本益比不到 10 倍，需求面已被財報驗證，Rubin 放量、供應鏈鎖定、財務紀律維持。估值期望值約 208 美元，比盤後價高約 28%，下跌已反映相當程度悲觀假設。部位大小比進場價位重要，建議分批布局。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">未給具體進場價；建議分批，初始部位小，若跌至 115–140 美元區間視離場條件是否成立決定加碼或停損</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">四個離場條件：(1)FY2028 成長指引下修；(2)FY2028 Q1 毛利率仍低於 72%；(3)保證開始變成現金支出或應收帳款惡化；(4)治理問題從個人層次擴大至公司層次（如出口合規罰款、關鍵主管離職）。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-16</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/ai-2cb" target="_blank" class="art-link">後黃仁勳時代的 AI 權力重組 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">算力需求未因人事變動消失，財測 Q3 1,080 億美元強勁，但接班人未定、CPO 路線不確定、信用鏈收縮、毛利率進入低點，四關僅過兩關。持有成本低的長線投資人無需恐慌賣出。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">未給具體進場價；建議等永久執行長確定且財報證明訂單無鬆動後再加碼</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">不追高、不滿倉、分批；攤平時點需等不確定性降低</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">四關過兩關，觀望為主</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週逆勢下跌12.75%，管理層交接帶來人才留存、產品開發時程及客戶融資支持三大不確定性。11/17法說會為新團隊首次公開說明機會，大叔建議等FY2028成長說法、第四季毛利率、客戶融資支持三項訊號均過，才考慮恢復分批。現有超限部位應先處理。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察11/17法說會三大指標</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-12</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">黃仁勳辭職後估值需重算：有序交接情境 EPS 共識打 85 折 × 11–12 倍 ≈ 149–162 美元；失序離開約 123 美元。11/17 財報需觀察：FY2028 年增約 70% 說法是否維持、第四季毛利率指引是否守住 71%、用資產負債表支持客戶政策是否改口。三項指標全過才有理由恢復分批。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">149–162 美元（有序交接情境）</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-12</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">若持倉比重已超過個人風險預算上限，應優先降低至可控範圍，與看多看空無關，屬配置問題。建議不等 11/17 財報，先將部位壓回上限，再依財報訊號重新評估。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章明確指出「重倉超過上限是唯一現在就有功課要做的處境」，降碼為風險管理操作而非看空判斷。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-11</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/nvda-e35" target="_blank" class="art-link">輝達跌下神壇？黃仁勳風暴後，$NVDA 是機會還是危機？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">技術領先、CUDA生態與產品競爭力未因治理事件消失；三情境機率加權目標約183美元，較現價+8%。風險停在治理折價層（第一、二層），需求層（第三層）尚無惡化。採分四批建倉策略：第一批現在試探，第二批等股價至152美元附近（期望報酬20%），第三批等進入Bear情境價格區間但基本面未壞，第四批等11/17財報過關且調查結論乾淨。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">第一批：現價附近試探（部位20%）；第二批：約152美元（期望報酬約20%）；第三批：約123美元（Bear情境價值區間）；第四批：11/17財報過關後以屆時重算基本情境價值為上限</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">單一論點最大組合損失建議控制在1%以內；上限部位約佔100,000美元組合的2.9%。紅燈條件：司法部對公司本身提刑事指控、商務部暫停出口許可、黃仁勳去職且無接班計畫、連續兩季營收或毛利率惡化超門檻。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-10</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/ad0" target="_blank" class="art-link">延遲，不是減少—但這對「經濟」和「股價」是兩回事 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Compute最高信心標的，AI基礎建設關鍵角色，選後錯殺提供進場機會，整體AI capex故事未破。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">MS compute信心最高，同時為hyperscaler生態系關鍵角色</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-09</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261108" target="_blank" class="art-link">週報導讀：20261108 下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">列為核心研究首位，AI晶片需求龍頭，2027年雲端AI資本支出趨勢主要受益者，訂單與營收能見度高。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">整套研究以2027年雲端AI資本支出不反轉為前提；客戶縮減投資或訂單遞延為失效條件。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-09</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai2027" target="_blank" class="art-link">AI需求沒見頂，拆解2027年的恐慌與定價 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">從高點$239.24回落至$185，Forward EPS仍在上修但股價跌。反向DCF顯示$185隱含約70%機率進入2028年消化期，機率加權合理價約$239，悲觀地板價約$117，進場區間約$191–$203。目前$185離地板價仍有約37%下行空間，風險報酬不對稱，建議等待更低價格或更明確數據。關鍵觀察：11/17 FQ3財報FY2028約70%成長展望是否守住、現金流能否追上淨利、毛利率能否守住71%–72%、Custom ASIC競爭進展。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">機率加權合理價約$239；進場區間$191–$203；悲觀地板價約$117</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-08</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">需求不是問題，毛利率才是下一個考題。FY27 Q2營收962億美元、年增106%；資料中心890億美元、年增117%；Q3指引1,080億美元且假設中國營收為零；CFO預期FY28營收成長約70%。確定性高，價格已修正進研究區（預估本益比約15倍，遠低於歷史38倍）。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">預估本益比20倍以下，約當240美元以下（目前186.71美元已在研究區內）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">最大風險：記憶體漲價壓縮毛利率，Q3毛利率指引從75%降至約74%。11/17財報為第一次對帳關鍵。失效條件：毛利率持續低於74%且下季指引向下；主要客戶AI資本支出下修。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-22</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/over-100-partners-advance-agent-safety" target="_blank" class="art-link">Over 100 Partners Advance Agent Safety with NVIDIA ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">OpenShell 免費開源，真正獲利引擎是 BlueField-4 DPU。需觀察後續財報中 DPU 搭載率是否被提及，以及企業端硬體監控規格要求是否落地為實際採購。護城河持續延伸至 agent 安全層。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-21</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/q4-61-ai" target="_blank" class="art-link">Q4 要季增 61%：野村說 AI 沒有放緩，但數字會先嚇你一跳 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI算力需求持續增長，NVDA為主要GPU供應商，淨現金大幅增長。野村報告顯示半導體公司淨現金從$27B增至$282B，NVDA為核心受惠者。NVDA亦投資OpenAI與Anthropic，多重受惠於AI生態系擴張。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">NVDA入股OpenAI與Anthropic，有供應商兼投資人循環風險，需留意</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-05</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/bdd" target="_blank" class="art-link">從伺服器插頭，追到礦坑 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章提及AI第一階段算力核心，但當前瓶頸已從GPU移至電力設備，NVDA管理層表示銅在資料中心仍主導好幾年，間接支撐銅需求邏輯。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-03</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261003" target="_blank" class="art-link">週報導讀：20261003本週市場結論 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">算力核心續強，NVDA全週上漲3.95%創歷史新高，持續是大型科技與半導體行情中的核心標的。就業降溫使科技板塊反彈，股價創高反映對算力需求及交付能力的期待。大叔持續看好。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">高殖利率環境下仍須以實際出貨、獲利及現金流核對估值。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/netlist-mu-itc" target="_blank" class="art-link">Netlist 把 $MU 告進 ITC ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">被列為下游被申訴方以擴大排除令範圍，實際財務影響可忽略。最壞情境下可轉向三星或 SK 海力士採購 HBM，但 HBM 供不應求使短期轉單困難。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察 ITC 最終裁定與美光和解進展</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-20</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/7de" target="_blank" class="art-link">把地球儀轉到北極（上集）：協議、秩序、地理、咽喉點與稀土 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">H200對中出口許可已改為逐案審查，與中國稀土出口議題掛鉤談判。中國稀土管制影響供應鏈成本，Golden Dome等國防AI需求上升，但中國市場營收與出口政策不確定性持續存在。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20260829-724" target="_blank" class="art-link">週報導讀：20260829本週資金板塊 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報驗證AI需求，週漲1.32%，但週五殖利率回升壓抑估值，同期SOXX跌2.20%，行情集中龍頭而半導體廣度未跟上，需觀察廣度是否擴散。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-30</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20260830" target="_blank" class="art-link">週報導讀：20260830 下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI需求與獲利故事仍在，雲端巨頭CapEx持續向上，NVIDIA財報驗證算力需求擴張。惟下季毛利率指引由75%下修至74%，記憶體與晶圓成本為壓力來源，屬大叔六大主線核心龍頭之一，具現金流與技術護城河。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">毛利率下修是壓力，但同時反向驗證HBM/DRAM供需未鬆動；核心部位不變，數據造成過度再定價且基本面未壞時分批承接。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">財報矩陣左上象限滿分落地，前五大hyperscaler CapEx從8,000億拉升至1.3兆，AWS新增採購200萬顆GPU，AI需求獲主席級確認，現金流與定價權足以吸收更高折現率，屬「收費站型贏家」。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢回小加，未給具體進場價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">毛利率指引從75%壓至74%因記憶體與晶圓成本上升，供應承諾已達2,790億，本身也是AI資本鏈大型承諾方。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-29</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">同時列為買入與觀察：需持續追蹤hyperscaler CapEx第二導數是否開始下滑、AI token價格是否趨向邊際成本、以及信用利差是否走闊影響AI基建融資模型。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-28</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20267fomc-jackson-hole-1" target="_blank" class="art-link">『2026年7月FOMC紀要判讀 ×「政府買長債」 × Jackson Hole前瞻』摘錄精華 #1 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">NVIDIA 財報決定 AI earnings story，是台韓科技股與整體 AI 主題的第一道關卡。文章多次點名其財報為市場最重要近期催化劑，且大叔配置方向向 AI 真正有盈利龍頭輪動。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">財報與 Jackson Hole 幾乎背靠背，結果決定 AI 多頭能否延續</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-27</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-corporation-nvda-2027" target="_blank" class="art-link">NVIDIA Corporation $NVDA 2027財年第二季財報分析  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大叔持有核心倉位，但股價已接近Bull Case估值錨點，傾向分批降低至核心持倉水位。若股價回落至Base Case約$200區域，且核心營運未下修，視為分批加碼區。需持續追蹤Q3毛利率能否守住74%±50bp、FCF conversion是否恢復、AR/DSO趨勢、循環融資曝險進展。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">$200區域為分批加碼參考區（Base Case估值錨點）</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-27</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-corporation-nvda-2027" target="_blank" class="art-link">NVIDIA Corporation $NVDA 2027財年第二季財報分析  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">股價已接近Bull Case估值錨點，大叔操作方向為分批降低至核心持倉水位，非清倉。主因：毛利率連續下修（Q3 74%、Q4可能71-72%）、FCF conversion驟降至40.3%、$270B級別資產負債表曝險（股權投資+雲端承諾+基建擔保）、循環融資風險開始進入法說會風險因子揭露。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">若股價回落至$200附近且核心營運未惡化，將重新轉為加碼考慮。減碼為倉位管理而非基本面看空。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-26</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI產業鏈GPU核心，機構13F重複度最高板塊代表，為整個AI算力基礎。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-26</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/37" target="_blank" class="art-link">通膨在 3.7% 躺平  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報決定AI盈利成長（分子）能否繼續跑在市場預期前面。股權風險溢價壓縮至極端水位，expectation miss×multiple compression若同時發生，跌幅可能被放大。策略上等財報與Jackson Hole雙重訊號翻牌後再行動，今晚不追。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察財報後市場反應，等錯殺機會</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-24</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f-c4d" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">仍是 AI 算力之王，但機構已不將其視為唯一主線，持倉共識與台積電、Meta 並列，地位穩固但主線地位趨於分散。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-23</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20267fomc-jackson-hole" target="_blank" class="art-link">2026年7月FOMC紀要判讀 ×「政府買長債」 × Jackson Hole前瞻  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">AI需求端最強驗證標的，8/26財報決定AI earnings story能否繼續撐，與Jackson Hole僅差36小時，是決定市場方向的核心雙催化劑之一。文章以AI龍頭有盈利能力者為核心多頭首選，NVDA為AI結構性贏家代表。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">高估值環境下需配合分層多頭框架，不追高；搭配信用市場與hyperscaler發債認購倍數作為風險警示。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">8 家機構持有，仍是 GPU 核心，但機構開始將 AI 曝險向其他環節分散。AI Trade 已從單押 NVDA 擴展至整條產業鏈，NVDA 地位穩固但不再是唯一主線。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-10</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章以NVIDIA為例說明好公司不等於好股票——若市場已將未來五年完美成長反映在股價，報酬可能普通。建議研究時交叉驗證AMD、TSMC、Micron等同業。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-03</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/rubin-ultra" target="_blank" class="art-link">Rubin Ultra 真的「減肥」了嗎? ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Rubin Ultra 將 NVLink scale-up 護城河從單機架延伸至更大域，整套平台（CUDA、NVLink、NVSwitch、Vera CPU、BlueField、Spectrum-X）構成極高競爭壁壘。大叔判斷 Rubin 規格可信度高，下一代需求方向明確。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章以 #NVDA 標注，大叔持有立場明確，但未給出具體買入價位或操作細節。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-23</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/4f0" target="_blank" class="art-link">散戶作戰手冊「套牢部位的應對之策」 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大型半導體龍頭，套牢時若單筆虧損仍在規劃範圍內，應把過大部位縮回合理上限（如從12%降回7%）而非全數清空。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-20</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">本輪修正明顯比多數AI股抗跌，市場願給現金流可驗證、獲利穩定的龍頭較高估值容忍度，證明AI主線未被否定。CPO交換器Spectrum-X規劃2026下半年量產為關鍵裁判日。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體進場價</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">龍頭抗跌、現金流可驗證</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-01</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/glw-glassbridge" target="_blank" class="art-link">#GLW 康寧 GlassBridge 對產業影響 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">推動 CPO 路線圖，但目前公開 CPO die photo 仍採 Vertical Grating，這一代綁定 TSMC COUPE / FOCI / Himax 的 Grating Coupling 路線。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-19</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/copos-oscop" target="_blank" class="art-link">玻璃核心載板：台積電 CoPoS 真正的勝負手在「oS」，不在「CoP」 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">對玻璃核心載板態度積極，Rubin/Rubin Ultra 封裝放大使玻璃成 must-have，惟受惠的是整個 AI 生態系，非設備材料純度標的。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-03</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/marvell-mrvl" target="_blank" class="art-link">黃仁勳「Marvell 是下一家萬億公司」#MRVL ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">市值逾5兆美元，AI產業最有份量聲音。一邊投資Marvell、一邊自建矽光子(Quantum-X、Spectrum-X光子交換機)，既是合作夥伴也是潛在最大競爭者，最有能力垂直整合吃下光下沉計算層的TAM。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-05-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20-1ce" target="_blank" class="art-link">美國的 20 億美元量子豪賭 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">與PsiQuantum、Quantinuum深度合作GPU與量子處理器整合，做即時解碼與校準後盾，量子＋古典＋AI混合架構受惠者，並參與PsiQuantum E輪募資。</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="card watch" data-ticker="SMCI" data-name="Super Micro Computer">
+      <div class="group-body"><div class="card watch" data-ticker="SMCI" data-name="Super Micro Computer">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">SMCI</span>
