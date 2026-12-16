@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "market_state": "系統性下跌",
-  "taiex_return_20d": -9.95,
+  "taiex_return_20d": -8.28,
   "strong_pool": [
-    "航空",
     "航運",
     "海空運承攬",
+    "航空",
     "金融",
-    "醫療服務",
-    "冷凍空調",
     "橡膠輪胎",
-    "營建",
+    "冷凍空調",
     "鋼鐵",
-    "自行車",
-    "無人機",
-    "石化",
-    "軍工/國防",
+    "營建",
+    "醫療服務",
     "POS",
-    "散熱",
+    "自行車",
+    "石化",
     "軟性銅箔基板/FCCL",
+    "無人機",
+    "軍工/國防",
+    "散熱",
     "AI伺服器ODM/OEM",
-    "工業電腦",
+    "記憶體IC設計",
+    "IC設計",
     "磷化銦",
     "銅箔",
-    "電競/主機板",
-    "IC設計"
+    "電競/主機板"
   ],
-  "strong_pool_typical_return_120d": -20.88,
+  "strong_pool_typical_return_120d": -16.6,
   "regime_warning_text": "切點訓練於多頭資料，參考性下降",
   "regime_retrigger_needed": true,
   "regime_retrigger_reasons": [
-    "加權指數自本次抓取區間高點回落 -27.5%（≤ -20%）"
+    "加權指數自本次抓取區間高點回落 -26.0%（≤ -20%）"
   ],
   "market_dispersion": {
-    "n_total": 34,
-    "n_over_threshold": 13,
-    "median_ratio": 0.83,
-    "over_fraction": 0.382,
+    "n_total": 33,
+    "n_over_threshold": 16,
+    "median_ratio": 0.98,
+    "over_fraction": 0.485,
     "exceeds_one_third": true,
-    "warning_text": "多數族群同時分歧＝市況特徵，不是 13 件待辦。此時族群層級的分區普遍不可用，請逐支看。",
+    "warning_text": "多數族群同時分歧＝市況特徵，不是 16 件待辦。此時族群層級的分區普遍不可用，請逐支看。",
     "warning_source": "tasks/leading_watchlist.md 已知風險第 11 條"
   },
   "eliminated_candidates": [
+    {
+      "stock": "漢翔",
+      "sector": "無人機",
+      "reason": "90d_silent",
+      "last_mention": "2025-04-05"
+    },
     {
       "stock": "雷虎",
       "sector": "無人機",
       "reason": "90d_silent",
       "last_mention": "2026-07-08"
-    },
-    {
-      "stock": "亞航",
-      "sector": "無人機",
-      "reason": "90d_silent",
-      "last_mention": "2026-07-14"
     },
     {
       "stock": "中光電投控",
@@ -61,10 +61,10 @@
       "last_mention": "2025-09-20"
     },
     {
-      "stock": "漢翔",
+      "stock": "亞航",
       "sector": "無人機",
       "reason": "90d_silent",
-      "last_mention": "2025-04-05"
+      "last_mention": "2026-07-14"
     },
     {
       "stock": "精材",
@@ -103,22 +103,22 @@
       "last_mention": "2026-08-25"
     },
     {
-      "stock": "威剛",
-      "sector": "記憶體",
-      "reason": "90d_silent",
-      "last_mention": "2026-06-07"
-    },
-    {
       "stock": "鈺創",
       "sector": "記憶體",
       "reason": "90d_silent",
       "last_mention": "2026-08-14"
     },
     {
-      "stock": "力積電",
+      "stock": "威剛",
       "sector": "記憶體",
       "reason": "90d_silent",
-      "last_mention": "2026-09-08"
+      "last_mention": "2026-06-07"
+    },
+    {
+      "stock": "宜鼎",
+      "sector": "記憶體",
+      "reason": "90d_silent",
+      "last_mention": "2026-03-14"
     },
     {
       "stock": "旺宏",
@@ -127,8 +127,14 @@
       "last_mention": "2026-03-21"
     },
     {
-      "stock": "宜鼎",
+      "stock": "力積電",
       "sector": "記憶體",
+      "reason": "90d_silent",
+      "last_mention": "2026-09-08"
+    },
+    {
+      "stock": "宜鼎",
+      "sector": "記憶體模組",
       "reason": "90d_silent",
       "last_mention": "2026-03-14"
     },
@@ -137,30 +143,6 @@
       "sector": "記憶體模組",
       "reason": "90d_silent",
       "last_mention": "2026-06-07"
-    },
-    {
-      "stock": "宜鼎",
-      "sector": "記憶體模組",
-      "reason": "90d_silent",
-      "last_mention": "2026-03-14"
-    },
-    {
-      "stock": "英業達",
-      "sector": "AI伺服器ODM/OEM",
-      "reason": "90d_silent",
-      "last_mention": "2026-06-16"
-    },
-    {
-      "stock": "華碩",
-      "sector": "AI伺服器ODM/OEM",
-      "reason": "90d_silent",
-      "last_mention": "2026-08-05"
-    },
-    {
-      "stock": "鴻海",
-      "sector": "AI伺服器ODM/OEM",
-      "reason": "90d_silent",
-      "last_mention": "2026-08-05"
     },
     {
       "stock": "緯穎",
@@ -169,10 +151,28 @@
       "last_mention": "2026-06-16"
     },
     {
-      "stock": "波若威",
-      "sector": "光通訊/CPO",
+      "stock": "英業達",
+      "sector": "AI伺服器ODM/OEM",
       "reason": "90d_silent",
-      "last_mention": "2026-08-11"
+      "last_mention": "2026-06-16"
+    },
+    {
+      "stock": "鴻海",
+      "sector": "AI伺服器ODM/OEM",
+      "reason": "90d_silent",
+      "last_mention": "2026-08-05"
+    },
+    {
+      "stock": "華碩",
+      "sector": "AI伺服器ODM/OEM",
+      "reason": "90d_silent",
+      "last_mention": "2026-08-05"
+    },
+    {
+      "stock": "群創",
+      "sector": "玻璃基板",
+      "reason": "90d_silent",
+      "last_mention": "2026-09-16"
     },
     {
       "stock": "訊芯-KY",
@@ -181,16 +181,22 @@
       "last_mention": "2026-07-01"
     },
     {
+      "stock": "波若威",
+      "sector": "光通訊/CPO",
+      "reason": "90d_silent",
+      "last_mention": "2026-08-11"
+    },
+    {
       "stock": "環宇-KY",
       "sector": "氮化鎵",
       "reason": "90d_silent",
       "last_mention": "2026-08-11"
     },
     {
-      "stock": "宏捷科",
+      "stock": "環宇-KY",
       "sector": "砷化鎵",
       "reason": "90d_silent",
-      "last_mention": "2026-06-17"
+      "last_mention": "2026-08-11"
     },
     {
       "stock": "全訊",
@@ -199,16 +205,22 @@
       "last_mention": "2025-09-06"
     },
     {
-      "stock": "環宇-KY",
+      "stock": "宏捷科",
       "sector": "砷化鎵",
       "reason": "90d_silent",
-      "last_mention": "2026-08-11"
+      "last_mention": "2026-06-17"
     },
     {
-      "stock": "華新科",
+      "stock": "金居",
+      "sector": "銅箔",
+      "reason": "90d_silent",
+      "last_mention": "2026-09-16"
+    },
+    {
+      "stock": "信昌電",
       "sector": "MLCC",
       "reason": "90d_silent",
-      "last_mention": "2026-08-19"
+      "last_mention": "2026-09-11"
     },
     {
       "stock": "日電貿",
@@ -217,31 +229,31 @@
       "last_mention": "2026-07-29"
     },
     {
-      "stock": "信昌電",
+      "stock": "華新科",
       "sector": "MLCC",
       "reason": "90d_silent",
+      "last_mention": "2026-08-19"
+    },
+    {
+      "stock": "信昌電",
+      "sector": "被動元件",
+      "reason": "90d_silent",
       "last_mention": "2026-09-11"
+    },
+    {
+      "stock": "日電貿",
+      "sector": "被動元件",
+      "reason": "90d_silent",
+      "last_mention": "2026-07-29"
+    },
+    {
+      "stock": "華新科",
+      "sector": "被動元件",
+      "reason": "90d_silent",
+      "last_mention": "2026-08-19"
     },
     {
       "stock": "光頡",
-      "sector": "被動元件",
-      "reason": "90d_silent",
-      "last_mention": "2026-07-29"
-    },
-    {
-      "stock": "華新科",
-      "sector": "被動元件",
-      "reason": "90d_silent",
-      "last_mention": "2026-08-19"
-    },
-    {
-      "stock": "信昌電",
-      "sector": "被動元件",
-      "reason": "90d_silent",
-      "last_mention": "2026-09-11"
-    },
-    {
-      "stock": "日電貿",
       "sector": "被動元件",
       "reason": "90d_silent",
       "last_mention": "2026-07-29"
@@ -257,6 +269,12 @@
       "sector": "記憶體顆粒",
       "reason": "90d_silent",
       "last_mention": "2026-09-08"
+    },
+    {
+      "stock": "強茂",
+      "sector": "功率元件",
+      "reason": "90d_silent",
+      "last_mention": "2026-08-24"
     },
     {
       "stock": "台半",
@@ -269,12 +287,6 @@
       "sector": "功率元件",
       "reason": "90d_silent",
       "last_mention": "2026-06-24"
-    },
-    {
-      "stock": "強茂",
-      "sector": "功率元件",
-      "reason": "90d_silent",
-      "last_mention": "2026-08-24"
     },
     {
       "stock": "台灣虎航",
@@ -301,10 +313,10 @@
       "last_mention": "2026-03-07"
     },
     {
-      "stock": "群翊",
+      "stock": "陽程",
       "sector": "PCB設備",
       "reason": "90d_silent",
-      "last_mention": "2025-12-13"
+      "last_mention": "2026-08-18"
     },
     {
       "stock": "由田",
@@ -313,10 +325,10 @@
       "last_mention": "2026-08-18"
     },
     {
-      "stock": "陽程",
+      "stock": "群翊",
       "sector": "PCB設備",
       "reason": "90d_silent",
-      "last_mention": "2026-08-18"
+      "last_mention": "2025-12-13"
     },
     {
       "stock": "牧德",
@@ -337,12 +349,6 @@
       "last_mention": "2026-02-07"
     },
     {
-      "stock": "華城",
-      "sector": "重電/電力",
-      "reason": "90d_silent",
-      "last_mention": "2025-11-08"
-    },
-    {
       "stock": "亞力",
       "sector": "重電/電力",
       "reason": "90d_silent",
@@ -361,10 +367,10 @@
       "last_mention": "2026-06-29"
     },
     {
-      "stock": "亞航",
-      "sector": "軍工/國防",
+      "stock": "華城",
+      "sector": "重電/電力",
       "reason": "90d_silent",
-      "last_mention": "2026-07-14"
+      "last_mention": "2025-11-08"
     },
     {
       "stock": "長榮航太",
@@ -373,16 +379,16 @@
       "last_mention": "2026-01-24"
     },
     {
+      "stock": "亞航",
+      "sector": "軍工/國防",
+      "reason": "90d_silent",
+      "last_mention": "2026-07-14"
+    },
+    {
       "stock": "漢翔",
       "sector": "軍工/國防",
       "reason": "90d_silent",
       "last_mention": "2025-04-05"
-    },
-    {
-      "stock": "聖暉*",
-      "sector": "半導體設備",
-      "reason": "90d_silent",
-      "last_mention": "2025-07-12"
     },
     {
       "stock": "弘塑",
@@ -391,16 +397,16 @@
       "last_mention": "2026-01-05"
     },
     {
+      "stock": "聖暉*",
+      "sector": "半導體設備",
+      "reason": "90d_silent",
+      "last_mention": "2025-07-12"
+    },
+    {
       "stock": "至上",
       "sector": "電子通路",
       "reason": "90d_silent",
       "last_mention": "2025-10-18"
-    },
-    {
-      "stock": "上銀",
-      "sector": "機器人",
-      "reason": "90d_silent",
-      "last_mention": "2026-09-11"
     },
     {
       "stock": "亞德客-KY",
@@ -415,22 +421,16 @@
       "last_mention": "2026-09-02"
     },
     {
+      "stock": "上銀",
+      "sector": "機器人",
+      "reason": "90d_silent",
+      "last_mention": "2026-09-11"
+    },
+    {
       "stock": "先進光",
       "sector": "光學鏡頭",
       "reason": "90d_silent",
       "last_mention": "2026-07-14"
-    },
-    {
-      "stock": "旺矽",
-      "sector": "探針卡/測試介面",
-      "reason": "90d_silent",
-      "last_mention": "2026-08-07"
-    },
-    {
-      "stock": "穎崴",
-      "sector": "探針卡/測試介面",
-      "reason": "90d_silent",
-      "last_mention": "2025-12-29"
     },
     {
       "stock": "精測",
@@ -439,22 +439,40 @@
       "last_mention": "2026-09-15"
     },
     {
+      "stock": "穎崴",
+      "sector": "探針卡/測試介面",
+      "reason": "90d_silent",
+      "last_mention": "2025-12-29"
+    },
+    {
+      "stock": "旺矽",
+      "sector": "探針卡/測試介面",
+      "reason": "90d_silent",
+      "last_mention": "2026-08-07"
+    },
+    {
+      "stock": "沛亨",
+      "sector": "電源管理IC",
+      "reason": "90d_silent",
+      "last_mention": "2026-09-16"
+    },
+    {
       "stock": "華碩",
       "sector": "電競/主機板",
       "reason": "90d_silent",
       "last_mention": "2026-08-05"
     },
     {
-      "stock": "安碁",
-      "sector": "石英元件",
-      "reason": "90d_silent",
-      "last_mention": "2026-07-08"
-    },
-    {
       "stock": "晶技",
       "sector": "石英元件",
       "reason": "90d_silent",
       "last_mention": "2026-06-24"
+    },
+    {
+      "stock": "安碁",
+      "sector": "石英元件",
+      "reason": "90d_silent",
+      "last_mention": "2026-07-08"
     },
     {
       "stock": "希華",
@@ -481,30 +499,29 @@
     "銅箔基板/CCL",
     "銅箔",
     "PCB",
-    "先進封裝",
     "氮化鎵",
-    "航運",
-    "工業電腦",
-    "金融",
+    "先進封裝",
     "石化",
+    "太陽能/綠能",
     "光通訊/CPO",
+    "工業電腦",
+    "航運",
+    "驅動IC",
+    "半導體設備",
+    "金融",
+    "連接器",
     "探針卡/測試介面",
     "IC設計",
-    "半導體設備",
-    "連接器",
-    "太陽能/綠能",
-    "網通",
-    "驅動IC",
-    "矽晶圓",
-    "光學鏡頭",
-    "玻璃基板",
     "玻纖布",
+    "矽晶圓",
+    "網通",
+    "光學鏡頭",
     "機器人",
-    "電源管理IC",
-    "重電/電力",
+    "玻璃基板",
     "晶圓代工",
     "MLCC",
     "PCB材料",
+    "重電/電力",
     "冷凍空調",
     "電源/BBU"
   ],
@@ -536,35 +553,35 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 6.64,
-        "dd": 2.3
+        "rel": 6.66,
+        "dd": 2.4
       },
       "dispersion": {
         "n": 3,
-        "iqr_rel": 3.64,
-        "range_rel": 7.28,
-        "iqr_dd": 5.25,
-        "range_dd": 10.5
+        "iqr_rel": 2.74,
+        "range_rel": 5.48,
+        "iqr_dd": 6.5,
+        "range_dd": 13.0
       },
-      "dispersion_ratio": 0.26,
+      "dispersion_ratio": 0.33,
       "dispersion_flag": false,
       "core_priority": 3,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -20.65,
-        "rel_strength_vs_pool_120d": -24.16,
-        "abs_return_120d": -45.03,
-        "dd_pct": -63.2,
-        "days_since_high": 48,
+        "rel_strength_vs_taiex_120d": -19.24,
+        "rel_strength_vs_pool_120d": -24.37,
+        "abs_return_120d": -40.97,
+        "dd_pct": -61.3,
+        "days_since_high": 49,
         "semantic_mentions_90d": 17
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -27.29,
-        "abs_return_120d": -51.67,
-        "dd_pct": -60.9,
-        "days_since_high": 48
+        "rel_strength_vs_taiex_120d": -25.9,
+        "abs_return_120d": -47.63,
+        "dd_pct": -58.9,
+        "days_since_high": 49
       },
       "in_strong_pool": false
     },
@@ -588,17 +605,17 @@
       "zone_primary": "冷水",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 5.3,
-        "dd": 7.5
+        "rel": 5.6,
+        "dd": 8.0
       },
       "dispersion": {
         "n": 5,
-        "iqr_rel": 20.08,
-        "range_rel": 62.76,
-        "iqr_dd": 15.8,
-        "range_dd": 58.4
+        "iqr_rel": 21.89,
+        "range_rel": 65.31,
+        "iqr_dd": 15.2,
+        "range_dd": 60.9
       },
-      "dispersion_ratio": 1.0,
+      "dispersion_ratio": 1.09,
       "dispersion_flag": true,
       "core_priority": null,
       "near_boundary": [
@@ -608,18 +625,18 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -8.77,
-        "rel_strength_vs_pool_120d": -12.27,
-        "abs_return_120d": -33.15,
-        "dd_pct": -40.7,
-        "days_since_high": 70,
+        "rel_strength_vs_taiex_120d": -7.79,
+        "rel_strength_vs_pool_120d": -12.92,
+        "abs_return_120d": -29.52,
+        "dd_pct": -39.3,
+        "days_since_high": 71,
         "semantic_mentions_90d": 6
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -3.47,
-        "abs_return_120d": -27.85,
-        "dd_pct": -33.2,
-        "days_since_high": 67
+        "rel_strength_vs_taiex_120d": -2.19,
+        "abs_return_120d": -23.92,
+        "dd_pct": -31.3,
+        "days_since_high": 68
       },
       "in_strong_pool": true
     },
@@ -642,37 +659,39 @@
       "secondary_agg": "mean",
       "zone": "冷水",
       "zone_primary": "冷水",
-      "zone_secondary": "冷水",
+      "zone_secondary": "溫水",
       "agg_gap": {
-        "rel": 3.87,
-        "dd": 3.8
+        "rel": 4.52,
+        "dd": 3.6
       },
       "dispersion": {
         "n": 10,
-        "iqr_rel": 19.59,
-        "range_rel": 52.74,
-        "iqr_dd": 18.35,
-        "range_dd": 41.6
+        "iqr_rel": 19.03,
+        "range_rel": 55.64,
+        "iqr_dd": 18.95,
+        "range_dd": 44.6
       },
-      "dispersion_ratio": 0.98,
+      "dispersion_ratio": 0.95,
       "dispersion_flag": false,
       "core_priority": 2,
-      "near_boundary": [],
+      "near_boundary": [
+        "dd_pct"
+      ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -8.35,
-        "rel_strength_vs_pool_120d": -11.85,
-        "abs_return_120d": -32.73,
-        "dd_pct": -32.7,
+        "rel_strength_vs_taiex_120d": -4.96,
+        "rel_strength_vs_pool_120d": -10.09,
+        "abs_return_120d": -26.69,
+        "dd_pct": -26.7,
         "days_since_high": 120,
         "semantic_mentions_90d": 14
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -4.48,
-        "abs_return_120d": -28.86,
-        "dd_pct": -28.9,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -0.44,
+        "abs_return_120d": -22.17,
+        "dd_pct": -23.1,
+        "days_since_high": 49
       },
       "in_strong_pool": true
     },
@@ -695,35 +714,35 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 7.58,
+        "rel": 8.27,
         "dd": 8.8
       },
       "dispersion": {
         "n": 7,
-        "iqr_rel": 8.47,
-        "range_rel": 22.6,
-        "iqr_dd": 5.8,
-        "range_dd": 20.2
+        "iqr_rel": 9.32,
+        "range_rel": 23.04,
+        "iqr_dd": 5.55,
+        "range_dd": 18.6
       },
-      "dispersion_ratio": 0.42,
+      "dispersion_ratio": 0.47,
       "dispersion_flag": false,
       "core_priority": 3,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -45.01,
-        "rel_strength_vs_pool_120d": -48.52,
-        "abs_return_120d": -69.39,
-        "dd_pct": -70.6,
-        "days_since_high": 113,
-        "semantic_mentions_90d": 4
+        "rel_strength_vs_taiex_120d": -44.52,
+        "rel_strength_vs_pool_120d": -49.65,
+        "abs_return_120d": -66.25,
+        "dd_pct": -69.8,
+        "days_since_high": 114,
+        "semantic_mentions_90d": 3
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -37.43,
-        "abs_return_120d": -61.81,
-        "dd_pct": -61.8,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -36.25,
+        "abs_return_120d": -57.98,
+        "dd_pct": -61.0,
+        "days_since_high": 114
       },
       "in_strong_pool": false
     },
@@ -742,40 +761,40 @@
       "primary_agg": "mean",
       "secondary_agg": "median",
       "zone": null,
-      "zone_primary": "落難",
+      "zone_primary": "冷水",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 9.8,
-        "dd": 9.8
+        "rel": 10.97,
+        "dd": 7.8
       },
       "dispersion": {
         "n": 4,
-        "iqr_rel": 30.57,
-        "range_rel": 42.82,
-        "iqr_dd": 29.13,
-        "range_dd": 37.0
+        "iqr_rel": 30.67,
+        "range_rel": 47.33,
+        "iqr_dd": 27.98,
+        "range_dd": 38.1
       },
       "dispersion_ratio": 1.53,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [
-        "dd_pct"
+        "rel_taiex"
       ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -14.49,
-        "rel_strength_vs_pool_120d": -17.99,
-        "abs_return_120d": -38.87,
-        "dd_pct": -38.9,
-        "days_since_high": 120,
+        "rel_strength_vs_taiex_120d": -10.26,
+        "rel_strength_vs_pool_120d": -15.39,
+        "abs_return_120d": -31.99,
+        "dd_pct": -35.2,
+        "days_since_high": 43,
         "semantic_mentions_90d": 3
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -24.29,
-        "abs_return_120d": -48.67,
-        "dd_pct": -48.7,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -21.23,
+        "abs_return_120d": -42.96,
+        "dd_pct": -43.0,
+        "days_since_high": 118
       },
       "in_strong_pool": false
     },
@@ -803,29 +822,29 @@
       },
       "dispersion": {
         "n": 2,
-        "iqr_rel": 6.6,
-        "range_rel": 13.2,
-        "iqr_dd": 6.6,
-        "range_dd": 13.2
+        "iqr_rel": 8.9,
+        "range_rel": 17.79,
+        "iqr_dd": 8.5,
+        "range_dd": 17.0
       },
-      "dispersion_ratio": 0.33,
+      "dispersion_ratio": 0.45,
       "dispersion_flag": false,
       "core_priority": 3,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -32.35,
-        "rel_strength_vs_pool_120d": -35.85,
-        "abs_return_120d": -56.73,
-        "dd_pct": -56.7,
+        "rel_strength_vs_taiex_120d": -32.02,
+        "rel_strength_vs_pool_120d": -37.15,
+        "abs_return_120d": -53.75,
+        "dd_pct": -53.8,
         "days_since_high": 120,
         "semantic_mentions_90d": 3
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -32.35,
-        "abs_return_120d": -56.73,
-        "dd_pct": -56.7,
+        "rel_strength_vs_taiex_120d": -32.02,
+        "abs_return_120d": -53.75,
+        "dd_pct": -53.8,
         "days_since_high": 120
       },
       "in_strong_pool": false
@@ -849,37 +868,38 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 6.85,
-        "dd": 1.4
+        "rel": 8.02,
+        "dd": 2.5
       },
       "dispersion": {
         "n": 4,
-        "iqr_rel": 5.64,
-        "range_rel": 19.63,
-        "iqr_dd": 14.18,
-        "range_dd": 17.1
+        "iqr_rel": 11.59,
+        "range_rel": 26.84,
+        "iqr_dd": 12.5,
+        "range_dd": 20.9
       },
-      "dispersion_ratio": 0.71,
+      "dispersion_ratio": 0.62,
       "dispersion_flag": false,
       "core_priority": 2,
       "near_boundary": [
+        "rel_taiex",
         "dd_pct"
       ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -14.1,
-        "rel_strength_vs_pool_120d": -17.6,
-        "abs_return_120d": -38.48,
-        "dd_pct": -46.1,
-        "days_since_high": 44,
+        "rel_strength_vs_taiex_120d": -11.57,
+        "rel_strength_vs_pool_120d": -16.7,
+        "abs_return_120d": -33.3,
+        "dd_pct": -42.9,
+        "days_since_high": 45,
         "semantic_mentions_90d": 2
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -20.95,
-        "abs_return_120d": -45.33,
-        "dd_pct": -47.5,
-        "days_since_high": 112
+        "rel_strength_vs_taiex_120d": -19.59,
+        "abs_return_120d": -41.32,
+        "dd_pct": -45.4,
+        "days_since_high": 113
       },
       "in_strong_pool": false
     },
@@ -904,17 +924,17 @@
       "zone_primary": "冷水",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 11.12,
-        "dd": 7.1
+        "rel": 10.59,
+        "dd": 7.0
       },
       "dispersion": {
         "n": 5,
-        "iqr_rel": 28.87,
-        "range_rel": 42.74,
-        "iqr_dd": 16.0,
-        "range_dd": 32.3
+        "iqr_rel": 26.94,
+        "range_rel": 34.33,
+        "iqr_dd": 15.7,
+        "range_dd": 31.4
       },
-      "dispersion_ratio": 1.44,
+      "dispersion_ratio": 1.35,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [
@@ -923,18 +943,18 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -7.69,
-        "rel_strength_vs_pool_120d": -11.2,
-        "abs_return_120d": -32.07,
-        "dd_pct": -40.0,
-        "days_since_high": 45,
+        "rel_strength_vs_taiex_120d": -7.99,
+        "rel_strength_vs_pool_120d": -13.12,
+        "abs_return_120d": -29.72,
+        "dd_pct": -38.4,
+        "days_since_high": 46,
         "semantic_mentions_90d": 16
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -18.81,
-        "abs_return_120d": -43.19,
-        "dd_pct": -47.1,
-        "days_since_high": 110
+        "rel_strength_vs_taiex_120d": -18.58,
+        "abs_return_120d": -40.31,
+        "dd_pct": -45.4,
+        "days_since_high": 111
       },
       "in_strong_pool": false
     },
@@ -957,39 +977,38 @@
       "zone_primary": "冷水",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 19.18,
-        "dd": 8.9
+        "rel": 21.12,
+        "dd": 9.1
       },
       "dispersion": {
         "n": 5,
-        "iqr_rel": 15.22,
-        "range_rel": 41.01,
-        "iqr_dd": 11.7,
-        "range_dd": 31.2
+        "iqr_rel": 16.35,
+        "range_rel": 39.59,
+        "iqr_dd": 13.5,
+        "range_dd": 32.4
       },
-      "dispersion_ratio": 0.76,
+      "dispersion_ratio": 0.82,
       "dispersion_flag": false,
       "core_priority": 2,
       "near_boundary": [
-        "rel_taiex",
         "dd_pct",
         "days_since_high"
       ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -10.42,
-        "rel_strength_vs_pool_120d": -13.92,
-        "abs_return_120d": -34.8,
-        "dd_pct": -45.1,
-        "days_since_high": 69,
-        "semantic_mentions_90d": 4
+        "rel_strength_vs_taiex_120d": -7.23,
+        "rel_strength_vs_pool_120d": -12.36,
+        "abs_return_120d": -28.96,
+        "dd_pct": -43.2,
+        "days_since_high": 70,
+        "semantic_mentions_90d": 3
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -29.6,
-        "abs_return_120d": -53.98,
-        "dd_pct": -54.0,
-        "days_since_high": 117
+        "rel_strength_vs_taiex_120d": -28.35,
+        "abs_return_120d": -50.08,
+        "dd_pct": -52.3,
+        "days_since_high": 118
       },
       "in_strong_pool": false
     },
@@ -1015,17 +1034,17 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 11.29,
-        "dd": 8.2
+        "rel": 11.04,
+        "dd": 8.3
       },
       "dispersion": {
         "n": 8,
-        "iqr_rel": 20.96,
-        "range_rel": 66.71,
-        "iqr_dd": 20.75,
-        "range_dd": 39.6
+        "iqr_rel": 24.47,
+        "range_rel": 71.79,
+        "iqr_dd": 23.35,
+        "range_dd": 41.3
       },
-      "dispersion_ratio": 1.05,
+      "dispersion_ratio": 1.22,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [
@@ -1034,18 +1053,18 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -28.8,
-        "rel_strength_vs_pool_120d": -32.3,
-        "abs_return_120d": -53.18,
-        "dd_pct": -54.0,
-        "days_since_high": 69,
-        "semantic_mentions_90d": 7
+        "rel_strength_vs_taiex_120d": -28.14,
+        "rel_strength_vs_pool_120d": -33.27,
+        "abs_return_120d": -49.87,
+        "dd_pct": -52.4,
+        "days_since_high": 70,
+        "semantic_mentions_90d": 6
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -17.51,
-        "abs_return_120d": -41.89,
-        "dd_pct": -45.8,
-        "days_since_high": 69
+        "rel_strength_vs_taiex_120d": -17.1,
+        "abs_return_120d": -38.83,
+        "dd_pct": -44.1,
+        "days_since_high": 70
       },
       "in_strong_pool": false
     },
@@ -1067,17 +1086,17 @@
       "zone_primary": "溫水",
       "zone_secondary": "溫水",
       "agg_gap": {
-        "rel": 3.72,
-        "dd": 0.2
+        "rel": 3.01,
+        "dd": 1.2
       },
       "dispersion": {
         "n": 3,
-        "iqr_rel": 6.33,
-        "range_rel": 12.65,
-        "iqr_dd": 4.8,
-        "range_dd": 9.6
+        "iqr_rel": 5.79,
+        "range_rel": 11.58,
+        "iqr_dd": 5.4,
+        "range_dd": 10.8
       },
-      "dispersion_ratio": 0.32,
+      "dispersion_ratio": 0.29,
       "dispersion_flag": false,
       "core_priority": 3,
       "near_boundary": [
@@ -1086,23 +1105,23 @@
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": 9.77,
-        "rel_strength_vs_pool_120d": 6.27,
-        "abs_return_120d": -14.61,
-        "dd_pct": -23.6,
-        "days_since_high": 110,
+        "rel_strength_vs_taiex_120d": 8.95,
+        "rel_strength_vs_pool_120d": 3.82,
+        "abs_return_120d": -12.78,
+        "dd_pct": -22.6,
+        "days_since_high": 111,
         "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": 13.49,
-        "abs_return_120d": -10.89,
+        "rel_strength_vs_taiex_120d": 11.96,
+        "abs_return_120d": -9.77,
         "dd_pct": -23.8,
-        "days_since_high": 110
+        "days_since_high": 111
       },
       "in_strong_pool": true
     },
     "半導體設備": {
-      "region": "main",
+      "region": "core_undefined",
       "core_not_applicable_reason": null,
       "core_not_applicable_note": null,
       "core_blocked_reason": null,
@@ -1117,46 +1136,46 @@
       "n_members_defined": 8,
       "primary_agg": "median",
       "secondary_agg": "mean",
-      "zone": "落難",
+      "zone": null,
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 0.51,
-        "dd": 0.1
+        "rel": 1.19,
+        "dd": 0.4
       },
       "dispersion": {
         "n": 8,
-        "iqr_rel": 18.84,
-        "range_rel": 56.58,
-        "iqr_dd": 15.18,
-        "range_dd": 39.3
+        "iqr_rel": 20.62,
+        "range_rel": 60.91,
+        "iqr_dd": 17.0,
+        "range_dd": 42.8
       },
-      "dispersion_ratio": 0.94,
-      "dispersion_flag": false,
-      "core_priority": 2,
+      "dispersion_ratio": 1.03,
+      "dispersion_flag": true,
+      "core_priority": 1,
       "near_boundary": [
         "dd_pct"
       ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -20.07,
-        "rel_strength_vs_pool_120d": -23.58,
-        "abs_return_120d": -44.45,
-        "dd_pct": -47.4,
-        "days_since_high": 112,
+        "rel_strength_vs_taiex_120d": -19.89,
+        "rel_strength_vs_pool_120d": -25.02,
+        "abs_return_120d": -41.62,
+        "dd_pct": -45.8,
+        "days_since_high": 113,
         "semantic_mentions_90d": 3
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -19.56,
-        "abs_return_120d": -43.94,
-        "dd_pct": -47.5,
-        "days_since_high": 112
+        "rel_strength_vs_taiex_120d": -18.7,
+        "abs_return_120d": -40.43,
+        "dd_pct": -45.4,
+        "days_since_high": 113
       },
       "in_strong_pool": false
     },
     "太陽能/綠能": {
-      "region": "observation",
+      "region": "core_undefined",
       "core_not_applicable_reason": null,
       "core_not_applicable_note": null,
       "core_blocked_reason": null,
@@ -1170,39 +1189,39 @@
       "n_members_defined": 5,
       "primary_agg": "mean",
       "secondary_agg": "median",
-      "zone": "冷水",
+      "zone": null,
       "zone_primary": "冷水",
-      "zone_secondary": "落難",
+      "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 15.35,
-        "dd": 1.8
+        "rel": 15.08,
+        "dd": 2.2
       },
       "dispersion": {
         "n": 5,
-        "iqr_rel": 16.83,
-        "range_rel": 90.76,
-        "iqr_dd": 3.9,
-        "range_dd": 28.0
+        "iqr_rel": 25.53,
+        "range_rel": 81.37,
+        "iqr_dd": 1.4,
+        "range_dd": 31.0
       },
-      "dispersion_ratio": 0.84,
-      "dispersion_flag": false,
-      "core_priority": 2,
+      "dispersion_ratio": 1.28,
+      "dispersion_flag": true,
+      "core_priority": 1,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": 2.3,
-        "rel_strength_vs_pool_120d": -1.2,
-        "abs_return_120d": -22.08,
-        "dd_pct": -36.1,
-        "days_since_high": 56,
+        "rel_strength_vs_taiex_120d": 6.29,
+        "rel_strength_vs_pool_120d": 1.16,
+        "abs_return_120d": -15.44,
+        "dd_pct": -31.1,
+        "days_since_high": 57,
         "semantic_mentions_90d": 2
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -13.05,
-        "abs_return_120d": -37.43,
-        "dd_pct": -37.9,
-        "days_since_high": 99
+        "rel_strength_vs_taiex_120d": -8.79,
+        "abs_return_120d": -30.52,
+        "dd_pct": -33.3,
+        "days_since_high": 100
       },
       "in_strong_pool": false
     },
@@ -1231,35 +1250,35 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 14.2,
-        "dd": 11.1
+        "rel": 15.19,
+        "dd": 12.0
       },
       "dispersion": {
         "n": 13,
-        "iqr_rel": 8.83,
-        "range_rel": 46.55,
-        "iqr_dd": 10.3,
-        "range_dd": 34.1
+        "iqr_rel": 13.3,
+        "range_rel": 34.33,
+        "iqr_dd": 11.1,
+        "range_dd": 31.3
       },
-      "dispersion_ratio": 0.52,
+      "dispersion_ratio": 0.67,
       "dispersion_flag": false,
       "core_priority": null,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -29.9,
-        "rel_strength_vs_pool_120d": -33.41,
-        "abs_return_120d": -54.28,
-        "dd_pct": -55.5,
-        "days_since_high": 110,
+        "rel_strength_vs_taiex_120d": -29.2,
+        "rel_strength_vs_pool_120d": -34.33,
+        "abs_return_120d": -50.93,
+        "dd_pct": -53.9,
+        "days_since_high": 111,
         "semantic_mentions_90d": 18
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -15.7,
-        "abs_return_120d": -40.08,
-        "dd_pct": -44.4,
-        "days_since_high": 44
+        "rel_strength_vs_taiex_120d": -14.01,
+        "abs_return_120d": -35.74,
+        "dd_pct": -41.9,
+        "days_since_high": 45
       },
       "in_strong_pool": false
     },
@@ -1283,40 +1302,42 @@
       "zone_primary": "冷水",
       "zone_secondary": "溫水",
       "agg_gap": {
-        "rel": NaN,
+        "rel": Infinity,
         "dd": NaN
       },
       "dispersion": {
         "n": 29,
-        "iqr_rel": 24.3,
-        "range_rel": 89.3,
-        "iqr_dd": 15.5,
-        "range_dd": 52.9
+        "iqr_rel": 24.19,
+        "range_rel": 94.4,
+        "iqr_dd": 14.9,
+        "range_dd": 47.7
       },
-      "dispersion_ratio": 1.22,
+      "dispersion_ratio": 1.21,
       "dispersion_flag": true,
       "core_priority": 1,
-      "near_boundary": [],
+      "near_boundary": [
+        "dd_pct"
+      ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -5.46,
-        "rel_strength_vs_pool_120d": -8.96,
-        "abs_return_120d": -29.84,
-        "dd_pct": -29.8,
-        "days_since_high": 120,
+        "rel_strength_vs_taiex_120d": -6.02,
+        "rel_strength_vs_pool_120d": -11.15,
+        "abs_return_120d": -27.75,
+        "dd_pct": -28.2,
+        "days_since_high": 112,
         "semantic_mentions_90d": 5
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": NaN,
-        "abs_return_120d": NaN,
+        "rel_strength_vs_taiex_120d": Infinity,
+        "abs_return_120d": Infinity,
         "dd_pct": NaN,
-        "days_since_high": 120
+        "days_since_high": 33
       },
-      "in_strong_pool": true
+      "in_strong_pool": false
     },
     "探針卡/測試介面": {
-      "region": "core_undefined",
+      "region": "observation",
       "core_not_applicable_reason": null,
       "core_not_applicable_note": null,
       "core_blocked_reason": null,
@@ -1329,39 +1350,39 @@
       "n_members_defined": 4,
       "primary_agg": "mean",
       "secondary_agg": "median",
-      "zone": null,
+      "zone": "落難",
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 1.19,
-        "dd": 1.3
+        "rel": 1.17,
+        "dd": 1.5
       },
       "dispersion": {
         "n": 4,
-        "iqr_rel": 20.15,
-        "range_rel": 29.87,
-        "iqr_dd": 19.88,
-        "range_dd": 25.2
+        "iqr_rel": 19.68,
+        "range_rel": 26.8,
+        "iqr_dd": 18.45,
+        "range_dd": 27.3
       },
-      "dispersion_ratio": 1.01,
-      "dispersion_flag": true,
-      "core_priority": 1,
+      "dispersion_ratio": 0.98,
+      "dispersion_flag": false,
+      "core_priority": 2,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -27.96,
-        "rel_strength_vs_pool_120d": -31.47,
-        "abs_return_120d": -52.34,
-        "dd_pct": -55.7,
-        "days_since_high": 118,
+        "rel_strength_vs_taiex_120d": -31.02,
+        "rel_strength_vs_pool_120d": -36.15,
+        "abs_return_120d": -52.75,
+        "dd_pct": -54.2,
+        "days_since_high": 119,
         "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -29.15,
-        "abs_return_120d": -53.53,
-        "dd_pct": -57.0,
-        "days_since_high": 118
+        "rel_strength_vs_taiex_120d": -32.19,
+        "abs_return_120d": -53.92,
+        "dd_pct": -55.7,
+        "days_since_high": 119
       },
       "in_strong_pool": false
     },
@@ -1387,37 +1408,35 @@
       "zone_primary": "冷水",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 15.18,
-        "dd": 8.5
+        "rel": 16.59,
+        "dd": 9.1
       },
       "dispersion": {
         "n": 5,
-        "iqr_rel": 20.5,
-        "range_rel": 55.04,
-        "iqr_dd": 12.5,
-        "range_dd": 21.9
+        "iqr_rel": 21.31,
+        "range_rel": 57.27,
+        "iqr_dd": 16.2,
+        "range_dd": 23.6
       },
-      "dispersion_ratio": 1.02,
+      "dispersion_ratio": 1.07,
       "dispersion_flag": true,
       "core_priority": null,
-      "near_boundary": [
-        "dd_pct"
-      ],
+      "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": 12.5,
-        "rel_strength_vs_pool_120d": 8.99,
-        "abs_return_120d": -11.88,
-        "dd_pct": -40.2,
-        "days_since_high": 53,
+        "rel_strength_vs_taiex_120d": 16.03,
+        "rel_strength_vs_pool_120d": 10.9,
+        "abs_return_120d": -5.7,
+        "dd_pct": -37.9,
+        "days_since_high": 54,
         "semantic_mentions_90d": 10
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -2.68,
-        "abs_return_120d": -27.06,
-        "dd_pct": -48.7,
-        "days_since_high": 48
+        "rel_strength_vs_taiex_120d": -0.56,
+        "abs_return_120d": -22.29,
+        "dd_pct": -47.0,
+        "days_since_high": 49
       },
       "in_strong_pool": true
     },
@@ -1440,37 +1459,37 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 12.15,
-        "dd": 10.7
+        "rel": 11.8,
+        "dd": 11.1
       },
       "dispersion": {
         "n": 4,
-        "iqr_rel": 9.12,
-        "range_rel": 29.51,
-        "iqr_dd": 9.85,
-        "range_dd": 32.2
+        "iqr_rel": 8.67,
+        "range_rel": 32.21,
+        "iqr_dd": 10.45,
+        "range_dd": 31.3
       },
-      "dispersion_ratio": 0.49,
+      "dispersion_ratio": 0.52,
       "dispersion_flag": false,
-      "core_priority": 3,
+      "core_priority": 2,
       "near_boundary": [
         "dd_pct"
       ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -14.47,
-        "rel_strength_vs_pool_120d": -17.98,
-        "abs_return_120d": -38.85,
-        "dd_pct": -42.3,
-        "days_since_high": 117,
-        "semantic_mentions_90d": 11
+        "rel_strength_vs_taiex_120d": -14.42,
+        "rel_strength_vs_pool_120d": -19.55,
+        "abs_return_120d": -36.15,
+        "dd_pct": -39.9,
+        "days_since_high": 118,
+        "semantic_mentions_90d": 10
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -26.62,
-        "abs_return_120d": -51.0,
-        "dd_pct": -53.0,
-        "days_since_high": 117
+        "rel_strength_vs_taiex_120d": -26.22,
+        "abs_return_120d": -47.95,
+        "dd_pct": -51.0,
+        "days_since_high": 118
       },
       "in_strong_pool": false
     },
@@ -1493,17 +1512,17 @@
       "zone_primary": "落難",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 15.12,
-        "dd": 13.0
+        "rel": 15.26,
+        "dd": 13.2
       },
       "dispersion": {
         "n": 10,
-        "iqr_rel": 12.96,
-        "range_rel": 35.3,
-        "iqr_dd": 11.47,
-        "range_dd": 35.0
+        "iqr_rel": 15.0,
+        "range_rel": 45.79,
+        "iqr_dd": 12.02,
+        "range_dd": 37.7
       },
-      "dispersion_ratio": 0.65,
+      "dispersion_ratio": 0.75,
       "dispersion_flag": false,
       "core_priority": 2,
       "near_boundary": [
@@ -1512,18 +1531,18 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -16.56,
-        "rel_strength_vs_pool_120d": -20.06,
-        "abs_return_120d": -40.94,
-        "dd_pct": -41.4,
-        "days_since_high": 111,
+        "rel_strength_vs_taiex_120d": -16.65,
+        "rel_strength_vs_pool_120d": -21.78,
+        "abs_return_120d": -38.38,
+        "dd_pct": -39.7,
+        "days_since_high": 112,
         "semantic_mentions_90d": 2
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -1.44,
-        "abs_return_120d": -25.82,
-        "dd_pct": -28.4,
-        "days_since_high": 110
+        "rel_strength_vs_taiex_120d": -1.39,
+        "abs_return_120d": -23.12,
+        "dd_pct": -26.5,
+        "days_since_high": 111
       },
       "in_strong_pool": false
     },
@@ -1546,17 +1565,17 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 14.89,
-        "dd": 6.7
+        "rel": 14.01,
+        "dd": 5.8
       },
       "dispersion": {
         "n": 3,
-        "iqr_rel": 27.29,
-        "range_rel": 54.58,
-        "iqr_dd": 22.5,
-        "range_dd": 45.0
+        "iqr_rel": 30.44,
+        "range_rel": 60.88,
+        "iqr_dd": 24.5,
+        "range_dd": 49.0
       },
-      "dispersion_ratio": 1.36,
+      "dispersion_ratio": 1.52,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [
@@ -1565,18 +1584,18 @@
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -16.38,
-        "rel_strength_vs_pool_120d": -19.88,
-        "abs_return_120d": -40.76,
-        "dd_pct": -48.9,
-        "days_since_high": 46,
+        "rel_strength_vs_taiex_120d": -17.0,
+        "rel_strength_vs_pool_120d": -22.12,
+        "abs_return_120d": -38.73,
+        "dd_pct": -47.0,
+        "days_since_high": 47,
         "semantic_mentions_90d": 4
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -31.27,
-        "abs_return_120d": -55.65,
-        "dd_pct": -55.6,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -31.01,
+        "abs_return_120d": -52.74,
+        "dd_pct": -52.8,
+        "days_since_high": 49
       },
       "in_strong_pool": false
     },
@@ -1596,19 +1615,19 @@
       "secondary_agg": "mean",
       "zone": null,
       "zone_primary": "冷水",
-      "zone_secondary": "溫水",
+      "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": Infinity,
-        "dd": NaN
+        "rel": 4.59,
+        "dd": 7.4
       },
       "dispersion": {
         "n": 7,
-        "iqr_rel": 17.09,
-        "range_rel": 34.68,
-        "iqr_dd": 23.4,
-        "range_dd": 48.2
+        "iqr_rel": 20.53,
+        "range_rel": 39.69,
+        "iqr_dd": 26.45,
+        "range_dd": 42.2
       },
-      "dispersion_ratio": 1.17,
+      "dispersion_ratio": 1.32,
       "dispersion_flag": true,
       "core_priority": null,
       "near_boundary": [
@@ -1617,31 +1636,30 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": 3.9,
-        "rel_strength_vs_pool_120d": 0.39,
-        "abs_return_120d": -20.48,
-        "dd_pct": -43.2,
-        "days_since_high": 104,
+        "rel_strength_vs_taiex_120d": 2.37,
+        "rel_strength_vs_pool_120d": -2.76,
+        "abs_return_120d": -19.36,
+        "dd_pct": -42.9,
+        "days_since_high": 105,
         "semantic_mentions_90d": 2
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": Infinity,
-        "abs_return_120d": Infinity,
-        "dd_pct": NaN,
-        "days_since_high": 24
+        "rel_strength_vs_taiex_120d": 6.96,
+        "abs_return_120d": -14.77,
+        "dd_pct": -35.5,
+        "days_since_high": 106
       },
       "in_strong_pool": true
     },
     "玻璃基板": {
-      "region": "main",
+      "region": "observation",
       "core_not_applicable_reason": null,
       "core_not_applicable_note": null,
       "core_blocked_reason": null,
-      "n_candidates": 3,
+      "n_candidates": 2,
       "candidates": [
         "日月光投控",
-        "欣興",
-        "群創"
+        "欣興"
       ],
       "core_defined": false,
       "n_members_used": 3,
@@ -1652,17 +1670,17 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 3.23,
+        "rel": 3.19,
         "dd": 3.0
       },
       "dispersion": {
         "n": 3,
-        "iqr_rel": 14.11,
-        "range_rel": 28.22,
-        "iqr_dd": 11.15,
-        "range_dd": 22.3
+        "iqr_rel": 13.56,
+        "range_rel": 27.12,
+        "iqr_dd": 10.0,
+        "range_dd": 20.0
       },
-      "dispersion_ratio": 0.71,
+      "dispersion_ratio": 0.68,
       "dispersion_flag": false,
       "core_priority": 2,
       "near_boundary": [
@@ -1671,18 +1689,18 @@
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -17.55,
-        "rel_strength_vs_pool_120d": -21.05,
-        "abs_return_120d": -41.93,
-        "dd_pct": -46.0,
-        "days_since_high": 48,
-        "semantic_mentions_90d": 12
+        "rel_strength_vs_taiex_120d": -15.98,
+        "rel_strength_vs_pool_120d": -21.11,
+        "abs_return_120d": -37.71,
+        "dd_pct": -43.0,
+        "days_since_high": 49,
+        "semantic_mentions_90d": 11
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -20.78,
-        "abs_return_120d": -45.16,
-        "dd_pct": -49.0,
-        "days_since_high": 48
+        "rel_strength_vs_taiex_120d": -19.17,
+        "abs_return_120d": -40.9,
+        "dd_pct": -46.0,
+        "days_since_high": 49
       },
       "in_strong_pool": false
     },
@@ -1707,35 +1725,35 @@
       "zone_primary": "冷水",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 11.03,
-        "dd": 6.6
+        "rel": 12.09,
+        "dd": 7.3
       },
       "dispersion": {
         "n": 4,
-        "iqr_rel": 14.04,
-        "range_rel": 36.38,
-        "iqr_dd": 2.5,
-        "range_dd": 8.8
+        "iqr_rel": 18.67,
+        "range_rel": 46.54,
+        "iqr_dd": 2.85,
+        "range_dd": 10.2
       },
-      "dispersion_ratio": 0.7,
+      "dispersion_ratio": 0.93,
       "dispersion_flag": false,
       "core_priority": 2,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -3.28,
-        "rel_strength_vs_pool_120d": -6.79,
-        "abs_return_120d": -27.66,
-        "dd_pct": -32.1,
-        "days_since_high": 22,
+        "rel_strength_vs_taiex_120d": -2.5,
+        "rel_strength_vs_pool_120d": -7.63,
+        "abs_return_120d": -24.23,
+        "dd_pct": -31.5,
+        "days_since_high": 23,
         "semantic_mentions_90d": 8
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -14.31,
-        "abs_return_120d": -38.69,
-        "dd_pct": -38.7,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -14.59,
+        "abs_return_120d": -36.32,
+        "dd_pct": -38.8,
+        "days_since_high": 39
       },
       "in_strong_pool": false
     },
@@ -1757,35 +1775,35 @@
       "zone_primary": "冷水",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 12.68,
+        "rel": 13.28,
         "dd": 1.1
       },
       "dispersion": {
         "n": 8,
-        "iqr_rel": 23.06,
-        "range_rel": 68.37,
-        "iqr_dd": 4.83,
-        "range_dd": 13.7
+        "iqr_rel": 27.07,
+        "range_rel": 64.99,
+        "iqr_dd": 6.8,
+        "range_dd": 13.6
       },
-      "dispersion_ratio": 1.15,
+      "dispersion_ratio": 1.35,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": 3.11,
-        "rel_strength_vs_pool_120d": -0.39,
-        "abs_return_120d": -21.27,
-        "dd_pct": -35.0,
-        "days_since_high": 42,
-        "semantic_mentions_90d": 2
+        "rel_strength_vs_taiex_120d": 4.92,
+        "rel_strength_vs_pool_120d": -0.21,
+        "abs_return_120d": -16.81,
+        "dd_pct": -34.3,
+        "days_since_high": 43,
+        "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": 15.79,
-        "abs_return_120d": -8.59,
-        "dd_pct": -33.9,
-        "days_since_high": 42
+        "rel_strength_vs_taiex_120d": 18.2,
+        "abs_return_120d": -3.53,
+        "dd_pct": -33.2,
+        "days_since_high": 43
       },
       "in_strong_pool": true
     },
@@ -1809,35 +1827,35 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 3.11,
-        "dd": 2.7
+        "rel": 3.97,
+        "dd": 2.8
       },
       "dispersion": {
         "n": 3,
-        "iqr_rel": 15.45,
-        "range_rel": 30.89,
-        "iqr_dd": 9.05,
-        "range_dd": 18.1
+        "iqr_rel": 17.05,
+        "range_rel": 34.11,
+        "iqr_dd": 11.15,
+        "range_dd": 22.3
       },
-      "dispersion_ratio": 0.77,
+      "dispersion_ratio": 0.85,
       "dispersion_flag": false,
       "core_priority": 2,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -22.26,
-        "rel_strength_vs_pool_120d": -25.77,
-        "abs_return_120d": -46.64,
-        "dd_pct": -63.9,
-        "days_since_high": 104,
+        "rel_strength_vs_taiex_120d": -17.04,
+        "rel_strength_vs_pool_120d": -22.17,
+        "abs_return_120d": -38.77,
+        "dd_pct": -60.6,
+        "days_since_high": 105,
         "semantic_mentions_90d": 4
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -25.37,
-        "abs_return_120d": -49.75,
-        "dd_pct": -66.6,
-        "days_since_high": 105
+        "rel_strength_vs_taiex_120d": -21.01,
+        "abs_return_120d": -42.74,
+        "dd_pct": -63.4,
+        "days_since_high": 106
       },
       "in_strong_pool": false
     },
@@ -1861,17 +1879,17 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 6.97,
-        "dd": 3.1
+        "rel": 7.67,
+        "dd": 3.2
       },
       "dispersion": {
         "n": 7,
-        "iqr_rel": 21.37,
-        "range_rel": 54.58,
-        "iqr_dd": 15.15,
-        "range_dd": 44.5
+        "iqr_rel": 23.74,
+        "range_rel": 60.88,
+        "iqr_dd": 14.25,
+        "range_dd": 48.4
       },
-      "dispersion_ratio": 1.07,
+      "dispersion_ratio": 1.19,
       "dispersion_flag": true,
       "core_priority": null,
       "near_boundary": [
@@ -1880,18 +1898,18 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -23.12,
-        "rel_strength_vs_pool_120d": -26.62,
-        "abs_return_120d": -47.5,
-        "dd_pct": -49.3,
-        "days_since_high": 48,
-        "semantic_mentions_90d": 5
+        "rel_strength_vs_taiex_120d": -21.86,
+        "rel_strength_vs_pool_120d": -26.99,
+        "abs_return_120d": -43.59,
+        "dd_pct": -47.6,
+        "days_since_high": 49,
+        "semantic_mentions_90d": 4
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -16.15,
-        "abs_return_120d": -40.53,
-        "dd_pct": -46.2,
-        "days_since_high": 46
+        "rel_strength_vs_taiex_120d": -14.19,
+        "abs_return_120d": -35.92,
+        "dd_pct": -44.4,
+        "days_since_high": 47
       },
       "in_strong_pool": false
     },
@@ -1924,18 +1942,18 @@
       "detection_blind": true,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -30.81,
-        "rel_strength_vs_pool_120d": -34.31,
-        "abs_return_120d": -55.19,
-        "dd_pct": -59.2,
-        "days_since_high": 119,
+        "rel_strength_vs_taiex_120d": -34.99,
+        "rel_strength_vs_pool_120d": -40.12,
+        "abs_return_120d": -56.72,
+        "dd_pct": -56.7,
+        "days_since_high": 120,
         "semantic_mentions_90d": 2
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -30.81,
-        "abs_return_120d": -55.19,
-        "dd_pct": -59.2,
-        "days_since_high": 119
+        "rel_strength_vs_taiex_120d": -34.99,
+        "abs_return_120d": -56.72,
+        "dd_pct": -56.7,
+        "days_since_high": 120
       },
       "in_strong_pool": false
     },
@@ -1968,18 +1986,18 @@
       "detection_blind": true,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -5.67,
-        "rel_strength_vs_pool_120d": -9.18,
-        "abs_return_120d": -30.05,
-        "dd_pct": -53.1,
-        "days_since_high": 48,
-        "semantic_mentions_90d": 2
+        "rel_strength_vs_taiex_120d": -5.04,
+        "rel_strength_vs_pool_120d": -10.17,
+        "abs_return_120d": -26.77,
+        "dd_pct": -52.2,
+        "days_since_high": 49,
+        "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -5.67,
-        "abs_return_120d": -30.05,
-        "dd_pct": -53.1,
-        "days_since_high": 48
+        "rel_strength_vs_taiex_120d": -5.04,
+        "abs_return_120d": -26.77,
+        "dd_pct": -52.2,
+        "days_since_high": 49
       },
       "in_strong_pool": true
     },
@@ -2001,37 +2019,35 @@
       "zone_primary": "溫水",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 15.43,
-        "dd": 11.0
+        "rel": 17.29,
+        "dd": 11.6
       },
       "dispersion": {
         "n": 4,
-        "iqr_rel": 16.68,
-        "range_rel": 30.52,
-        "iqr_dd": 10.47,
-        "range_dd": 18.8
+        "iqr_rel": 16.55,
+        "range_rel": 30.72,
+        "iqr_dd": 8.27,
+        "range_dd": 16.9
       },
       "dispersion_ratio": 0.83,
       "dispersion_flag": false,
       "core_priority": 2,
-      "near_boundary": [
-        "dd_pct"
-      ],
+      "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": 5.26,
-        "rel_strength_vs_pool_120d": 1.75,
-        "abs_return_120d": -19.12,
-        "dd_pct": -23.7,
-        "days_since_high": 106,
+        "rel_strength_vs_taiex_120d": 10.2,
+        "rel_strength_vs_pool_120d": 5.07,
+        "abs_return_120d": -11.53,
+        "dd_pct": -20.1,
+        "days_since_high": 107,
         "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -10.17,
-        "abs_return_120d": -34.55,
-        "dd_pct": -34.7,
-        "days_since_high": 111
+        "rel_strength_vs_taiex_120d": -7.09,
+        "abs_return_120d": -28.82,
+        "dd_pct": -31.7,
+        "days_since_high": 112
       },
       "in_strong_pool": false
     },
@@ -2054,17 +2070,17 @@
       "zone_primary": "溫水",
       "zone_secondary": "溫水",
       "agg_gap": {
-        "rel": 7.99,
-        "dd": 0.3
+        "rel": 7.22,
+        "dd": 1.1
       },
       "dispersion": {
         "n": 7,
-        "iqr_rel": 25.93,
-        "range_rel": 36.34,
-        "iqr_dd": 6.9,
+        "iqr_rel": 22.14,
+        "range_rel": 36.03,
+        "iqr_dd": 7.55,
         "range_dd": 16.4
       },
-      "dispersion_ratio": 1.3,
+      "dispersion_ratio": 1.11,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [
@@ -2073,18 +2089,18 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": 23.39,
-        "rel_strength_vs_pool_120d": 19.89,
-        "abs_return_120d": -0.99,
-        "dd_pct": -16.8,
-        "days_since_high": 75,
+        "rel_strength_vs_taiex_120d": 22.71,
+        "rel_strength_vs_pool_120d": 17.58,
+        "abs_return_120d": 0.98,
+        "dd_pct": -16.3,
+        "days_since_high": 76,
         "semantic_mentions_90d": 2
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": 31.38,
-        "abs_return_120d": 7.0,
-        "dd_pct": -17.1,
-        "days_since_high": 42
+        "rel_strength_vs_taiex_120d": 29.93,
+        "abs_return_120d": 8.2,
+        "dd_pct": -17.4,
+        "days_since_high": 43
       },
       "in_strong_pool": true
     },
@@ -2108,35 +2124,35 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 2.31,
-        "dd": 3.3
+        "rel": 2.78,
+        "dd": 3.5
       },
       "dispersion": {
         "n": 3,
-        "iqr_rel": 2.79,
-        "range_rel": 5.58,
-        "iqr_dd": 2.85,
-        "range_dd": 5.7
+        "iqr_rel": 4.23,
+        "range_rel": 8.47,
+        "iqr_dd": 3.5,
+        "range_dd": 7.0
       },
-      "dispersion_ratio": 0.14,
+      "dispersion_ratio": 0.21,
       "dispersion_flag": false,
       "core_priority": 3,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -40.44,
-        "rel_strength_vs_pool_120d": -43.94,
-        "abs_return_120d": -64.82,
-        "dd_pct": -65.5,
-        "days_since_high": 113,
-        "semantic_mentions_90d": 5
+        "rel_strength_vs_taiex_120d": -39.59,
+        "rel_strength_vs_pool_120d": -44.72,
+        "abs_return_120d": -61.32,
+        "dd_pct": -64.6,
+        "days_since_high": 114,
+        "semantic_mentions_90d": 4
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -42.75,
-        "abs_return_120d": -67.13,
-        "dd_pct": -68.8,
-        "days_since_high": 113
+        "rel_strength_vs_taiex_120d": -42.37,
+        "abs_return_120d": -64.1,
+        "dd_pct": -68.1,
+        "days_since_high": 114
       },
       "in_strong_pool": false
     },
@@ -2161,35 +2177,37 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 9.85,
-        "dd": 9.8
+        "rel": 11.61,
+        "dd": 11.3
       },
       "dispersion": {
         "n": 15,
-        "iqr_rel": 20.31,
-        "range_rel": 54.49,
-        "iqr_dd": 13.55,
-        "range_dd": 38.8
+        "iqr_rel": 23.8,
+        "range_rel": 56.96,
+        "iqr_dd": 10.75,
+        "range_dd": 40.8
       },
-      "dispersion_ratio": 1.02,
+      "dispersion_ratio": 1.19,
       "dispersion_flag": true,
       "core_priority": null,
-      "near_boundary": [],
+      "near_boundary": [
+        "dd_pct"
+      ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -30.43,
-        "rel_strength_vs_pool_120d": -33.94,
-        "abs_return_120d": -54.81,
-        "dd_pct": -54.8,
+        "rel_strength_vs_taiex_120d": -27.39,
+        "rel_strength_vs_pool_120d": -32.52,
+        "abs_return_120d": -49.12,
+        "dd_pct": -49.1,
         "days_since_high": 120,
         "semantic_mentions_90d": 8
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -20.58,
-        "abs_return_120d": -44.96,
-        "dd_pct": -45.0,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -15.78,
+        "abs_return_120d": -37.51,
+        "dd_pct": -37.8,
+        "days_since_high": 118
       },
       "in_strong_pool": false
     },
@@ -2208,20 +2226,20 @@
       "primary_agg": "mean",
       "secondary_agg": "median",
       "zone": null,
-      "zone_primary": "落難",
+      "zone_primary": "冷水",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 5.12,
-        "dd": 4.9
+        "rel": 5.58,
+        "dd": 5.2
       },
       "dispersion": {
         "n": 3,
-        "iqr_rel": 21.53,
-        "range_rel": 43.05,
-        "iqr_dd": 10.2,
-        "range_dd": 20.4
+        "iqr_rel": 27.77,
+        "range_rel": 55.54,
+        "iqr_dd": 12.6,
+        "range_dd": 25.2
       },
-      "dispersion_ratio": 1.08,
+      "dispersion_ratio": 1.39,
       "dispersion_flag": true,
       "core_priority": null,
       "near_boundary": [
@@ -2231,20 +2249,20 @@
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -14.97,
-        "rel_strength_vs_pool_120d": -18.48,
-        "abs_return_120d": -39.35,
-        "dd_pct": -45.9,
-        "days_since_high": 63,
+        "rel_strength_vs_taiex_120d": -9.23,
+        "rel_strength_vs_pool_120d": -14.36,
+        "abs_return_120d": -30.96,
+        "dd_pct": -42.1,
+        "days_since_high": 64,
         "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -9.85,
-        "abs_return_120d": -34.23,
-        "dd_pct": -41.0,
-        "days_since_high": 82
+        "rel_strength_vs_taiex_120d": -3.65,
+        "abs_return_120d": -25.38,
+        "dd_pct": -36.9,
+        "days_since_high": 83
       },
-      "in_strong_pool": false
+      "in_strong_pool": true
     },
     "記憶體模組": {
       "region": "core_not_applicable",
@@ -2264,18 +2282,18 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 7.14,
-        "dd": 7.1
+        "rel": 7.97,
+        "dd": 8.0
       },
       "dispersion": {
         "n": 8,
-        "iqr_rel": 17.79,
-        "range_rel": 37.49,
-        "iqr_dd": 16.68,
-        "range_dd": 33.8
+        "iqr_rel": 22.23,
+        "range_rel": 43.41,
+        "iqr_dd": 17.45,
+        "range_dd": 36.1
       },
-      "dispersion_ratio": 0.89,
-      "dispersion_flag": false,
+      "dispersion_ratio": 1.11,
+      "dispersion_flag": true,
       "core_priority": null,
       "near_boundary": [
         "dd_pct"
@@ -2283,17 +2301,17 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -25.62,
-        "rel_strength_vs_pool_120d": -29.12,
-        "abs_return_120d": -50.0,
-        "dd_pct": -50.0,
+        "rel_strength_vs_taiex_120d": -22.05,
+        "rel_strength_vs_pool_120d": -27.18,
+        "abs_return_120d": -43.78,
+        "dd_pct": -43.8,
         "days_since_high": 120,
         "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -18.48,
-        "abs_return_120d": -42.86,
-        "dd_pct": -42.9,
+        "rel_strength_vs_taiex_120d": -14.08,
+        "abs_return_120d": -35.81,
+        "dd_pct": -35.8,
         "days_since_high": 120
       },
       "in_strong_pool": false
@@ -2317,40 +2335,42 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 4.04,
-        "dd": 4.0
+        "rel": 5.04,
+        "dd": 4.2
       },
       "dispersion": {
         "n": 4,
-        "iqr_rel": 14.79,
-        "range_rel": 24.82,
-        "iqr_dd": 11.6,
-        "range_dd": 21.2
+        "iqr_rel": 15.98,
+        "range_rel": 30.87,
+        "iqr_dd": 10.73,
+        "range_dd": 20.1
       },
-      "dispersion_ratio": 0.74,
+      "dispersion_ratio": 0.8,
       "dispersion_flag": false,
       "core_priority": null,
-      "near_boundary": [],
+      "near_boundary": [
+        "dd_pct"
+      ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -30.12,
-        "rel_strength_vs_pool_120d": -33.62,
-        "abs_return_120d": -54.5,
-        "dd_pct": -54.5,
-        "days_since_high": 120,
+        "rel_strength_vs_taiex_120d": -25.78,
+        "rel_strength_vs_pool_120d": -30.91,
+        "abs_return_120d": -47.51,
+        "dd_pct": -48.7,
+        "days_since_high": 118,
         "semantic_mentions_90d": 6
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -34.16,
-        "abs_return_120d": -58.54,
-        "dd_pct": -58.5,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -30.82,
+        "abs_return_120d": -52.55,
+        "dd_pct": -52.9,
+        "days_since_high": 118
       },
       "in_strong_pool": false
     },
     "連接器": {
-      "region": "observation",
+      "region": "core_undefined",
       "core_not_applicable_reason": null,
       "core_not_applicable_note": null,
       "core_blocked_reason": null,
@@ -2363,41 +2383,41 @@
       "n_members_defined": 6,
       "primary_agg": "median",
       "secondary_agg": "mean",
-      "zone": "落難",
+      "zone": null,
       "zone_primary": "落難",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 13.24,
-        "dd": 13.2
+        "rel": 15.15,
+        "dd": 14.1
       },
       "dispersion": {
         "n": 6,
-        "iqr_rel": 5.76,
-        "range_rel": 43.61,
-        "iqr_dd": 16.93,
-        "range_dd": 46.2
+        "iqr_rel": 6.03,
+        "range_rel": 48.07,
+        "iqr_dd": 20.13,
+        "range_dd": 43.0
       },
-      "dispersion_ratio": 0.85,
-      "dispersion_flag": false,
-      "core_priority": 2,
+      "dispersion_ratio": 1.01,
+      "dispersion_flag": true,
+      "core_priority": 1,
       "near_boundary": [
         "dd_pct"
       ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -23.32,
-        "rel_strength_vs_pool_120d": -26.83,
-        "abs_return_120d": -47.7,
-        "dd_pct": -47.7,
-        "days_since_high": 120,
+        "rel_strength_vs_taiex_120d": -23.15,
+        "rel_strength_vs_pool_120d": -28.28,
+        "abs_return_120d": -44.88,
+        "dd_pct": -45.2,
+        "days_since_high": 119,
         "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -10.08,
-        "abs_return_120d": -34.46,
-        "dd_pct": -34.5,
-        "days_since_high": 120
+        "rel_strength_vs_taiex_120d": -8.0,
+        "abs_return_120d": -29.73,
+        "dd_pct": -31.1,
+        "days_since_high": 111
       },
       "in_strong_pool": false
     },
@@ -2419,35 +2439,35 @@
       "zone_primary": "冷水",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 3.5,
-        "dd": 3.7
+        "rel": 4.55,
+        "dd": 4.3
       },
       "dispersion": {
         "n": 5,
-        "iqr_rel": 9.51,
-        "range_rel": 19.11,
-        "iqr_dd": 10.1,
-        "range_dd": 18.0
+        "iqr_rel": 8.52,
+        "range_rel": 18.19,
+        "iqr_dd": 8.8,
+        "range_dd": 17.4
       },
-      "dispersion_ratio": 0.51,
+      "dispersion_ratio": 0.44,
       "dispersion_flag": false,
-      "core_priority": 2,
+      "core_priority": 3,
       "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -8.41,
-        "rel_strength_vs_pool_120d": -11.91,
-        "abs_return_120d": -32.79,
-        "dd_pct": -33.1,
-        "days_since_high": 118,
+        "rel_strength_vs_taiex_120d": -7.54,
+        "rel_strength_vs_pool_120d": -12.67,
+        "abs_return_120d": -29.27,
+        "dd_pct": -30.0,
+        "days_since_high": 119,
         "semantic_mentions_90d": 1
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -11.91,
-        "abs_return_120d": -36.29,
-        "dd_pct": -36.8,
-        "days_since_high": 118
+        "rel_strength_vs_taiex_120d": -12.09,
+        "abs_return_120d": -33.82,
+        "dd_pct": -34.3,
+        "days_since_high": 119
       },
       "in_strong_pool": false
     },
@@ -2470,17 +2490,17 @@
       "zone_primary": "溫水",
       "zone_secondary": "溫水",
       "agg_gap": {
-        "rel": 2.97,
-        "dd": 3.2
+        "rel": 3.88,
+        "dd": 2.8
       },
       "dispersion": {
         "n": 10,
-        "iqr_rel": 23.22,
-        "range_rel": 43.1,
-        "iqr_dd": 9.12,
-        "range_dd": 18.3
+        "iqr_rel": 20.59,
+        "range_rel": 48.72,
+        "iqr_dd": 9.02,
+        "range_dd": 21.8
       },
-      "dispersion_ratio": 1.16,
+      "dispersion_ratio": 1.03,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [
@@ -2489,18 +2509,18 @@
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": 20.31,
-        "rel_strength_vs_pool_120d": 16.8,
-        "abs_return_120d": -4.07,
-        "dd_pct": -16.7,
-        "days_since_high": 32,
+        "rel_strength_vs_taiex_120d": 17.29,
+        "rel_strength_vs_pool_120d": 12.16,
+        "abs_return_120d": -4.44,
+        "dd_pct": -16.5,
+        "days_since_high": 33,
         "semantic_mentions_90d": 2
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": 23.28,
-        "abs_return_120d": -1.1,
-        "dd_pct": -19.9,
-        "days_since_high": 32
+        "rel_strength_vs_taiex_120d": 21.17,
+        "abs_return_120d": -0.56,
+        "dd_pct": -19.3,
+        "days_since_high": 33
       },
       "in_strong_pool": true
     },
@@ -2509,10 +2529,9 @@
       "core_not_applicable_reason": null,
       "core_not_applicable_note": null,
       "core_blocked_reason": null,
-      "n_candidates": 2,
+      "n_candidates": 1,
       "candidates": [
-        "南亞",
-        "金居"
+        "南亞"
       ],
       "core_defined": false,
       "n_members_used": 2,
@@ -2528,12 +2547,12 @@
       },
       "dispersion": {
         "n": 2,
-        "iqr_rel": 44.11,
-        "range_rel": 88.22,
-        "iqr_dd": 9.35,
-        "range_dd": 18.7
+        "iqr_rel": 44.36,
+        "range_rel": 88.71,
+        "iqr_dd": 8.7,
+        "range_dd": 17.4
       },
-      "dispersion_ratio": 2.21,
+      "dispersion_ratio": 2.22,
       "dispersion_flag": true,
       "core_priority": 1,
       "near_boundary": [
@@ -2542,18 +2561,18 @@
       "detection_blind": false,
       "detection_weak": true,
       "factors": {
-        "rel_strength_vs_taiex_120d": -7.75,
-        "rel_strength_vs_pool_120d": -11.26,
-        "abs_return_120d": -32.13,
-        "dd_pct": -49.3,
-        "days_since_high": 42,
-        "semantic_mentions_90d": 4
+        "rel_strength_vs_taiex_120d": -5.22,
+        "rel_strength_vs_pool_120d": -10.35,
+        "abs_return_120d": -26.95,
+        "dd_pct": -46.4,
+        "days_since_high": 43,
+        "semantic_mentions_90d": 3
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -7.75,
-        "abs_return_120d": -32.13,
-        "dd_pct": -49.3,
-        "days_since_high": 42
+        "rel_strength_vs_taiex_120d": -5.22,
+        "abs_return_120d": -26.95,
+        "dd_pct": -46.4,
+        "days_since_high": 43
       },
       "in_strong_pool": true
     },
@@ -2575,40 +2594,38 @@
       "primary_agg": "mean",
       "secondary_agg": "median",
       "zone": null,
-      "zone_primary": "冷水",
+      "zone_primary": "溫水",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 13.67,
-        "dd": 4.4
+        "rel": NaN,
+        "dd": NaN
       },
       "dispersion": {
         "n": 5,
-        "iqr_rel": 99.07,
-        "range_rel": 122.78,
-        "iqr_dd": 17.9,
-        "range_dd": 26.5
+        "iqr_rel": 71.22,
+        "range_rel": 139.73,
+        "iqr_dd": 5.0,
+        "range_dd": 35.5
       },
-      "dispersion_ratio": 4.95,
+      "dispersion_ratio": 3.56,
       "dispersion_flag": true,
       "core_priority": 1,
-      "near_boundary": [
-        "dd_pct"
-      ],
+      "near_boundary": [],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -7.39,
-        "rel_strength_vs_pool_120d": -10.89,
-        "abs_return_120d": -31.77,
-        "dd_pct": -48.2,
-        "days_since_high": 44,
-        "semantic_mentions_90d": 10
+        "rel_strength_vs_taiex_120d": NaN,
+        "rel_strength_vs_pool_120d": NaN,
+        "abs_return_120d": NaN,
+        "dd_pct": NaN,
+        "days_since_high": 120,
+        "semantic_mentions_90d": 9
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -21.06,
-        "abs_return_120d": -45.44,
-        "dd_pct": -52.6,
-        "days_since_high": 44
+        "rel_strength_vs_taiex_120d": -15.9,
+        "abs_return_120d": -37.63,
+        "dd_pct": -48.4,
+        "days_since_high": 45
       },
       "in_strong_pool": false
     },
@@ -2631,90 +2648,42 @@
       "zone_primary": "落難",
       "zone_secondary": "落難",
       "agg_gap": {
-        "rel": 6.08,
-        "dd": 6.1
+        "rel": 6.46,
+        "dd": 5.9
       },
       "dispersion": {
         "n": 6,
-        "iqr_rel": 6.22,
-        "range_rel": 38.35,
-        "iqr_dd": 4.58,
-        "range_dd": 15.9
+        "iqr_rel": 5.01,
+        "range_rel": 41.15,
+        "iqr_dd": 3.9,
+        "range_dd": 15.2
       },
-      "dispersion_ratio": 0.31,
+      "dispersion_ratio": 0.25,
       "dispersion_flag": false,
       "core_priority": 3,
-      "near_boundary": [],
+      "near_boundary": [
+        "dd_pct"
+      ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -27.85,
-        "rel_strength_vs_pool_120d": -31.35,
-        "abs_return_120d": -52.23,
-        "dd_pct": -52.2,
+        "rel_strength_vs_taiex_120d": -26.91,
+        "rel_strength_vs_pool_120d": -32.04,
+        "abs_return_120d": -48.64,
+        "dd_pct": -48.6,
         "days_since_high": 120,
         "semantic_mentions_90d": 4
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -21.77,
-        "abs_return_120d": -46.15,
-        "dd_pct": -46.1,
-        "days_since_high": 120
-      },
-      "in_strong_pool": false
-    },
-    "電源管理IC": {
-      "region": "observation",
-      "core_not_applicable_reason": null,
-      "core_not_applicable_note": null,
-      "core_blocked_reason": null,
-      "n_candidates": 1,
-      "candidates": [
-        "沛亨"
-      ],
-      "core_defined": false,
-      "n_members_used": 9,
-      "n_members_defined": 9,
-      "primary_agg": "median",
-      "secondary_agg": "mean",
-      "zone": "落難",
-      "zone_primary": "落難",
-      "zone_secondary": "落難",
-      "agg_gap": {
-        "rel": 6.63,
-        "dd": 5.0
-      },
-      "dispersion": {
-        "n": 9,
-        "iqr_rel": 12.41,
-        "range_rel": 25.25,
-        "iqr_dd": 12.0,
-        "range_dd": 31.3
-      },
-      "dispersion_ratio": 0.62,
-      "dispersion_flag": false,
-      "core_priority": 2,
-      "near_boundary": [],
-      "detection_blind": false,
-      "detection_weak": false,
-      "factors": {
-        "rel_strength_vs_taiex_120d": -30.52,
-        "rel_strength_vs_pool_120d": -34.02,
-        "abs_return_120d": -54.9,
-        "dd_pct": -54.9,
-        "days_since_high": 120,
-        "semantic_mentions_90d": 1
-      },
-      "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -23.89,
-        "abs_return_120d": -48.27,
-        "dd_pct": -49.9,
-        "days_since_high": 110
+        "rel_strength_vs_taiex_120d": -20.45,
+        "abs_return_120d": -42.18,
+        "dd_pct": -42.7,
+        "days_since_high": 111
       },
       "in_strong_pool": false
     },
     "驅動IC": {
-      "region": "observation",
+      "region": "core_undefined",
       "core_not_applicable_reason": null,
       "core_not_applicable_note": null,
       "core_blocked_reason": null,
@@ -2728,41 +2697,41 @@
       "n_members_defined": 11,
       "primary_agg": "median",
       "secondary_agg": "mean",
-      "zone": "落難",
+      "zone": null,
       "zone_primary": "落難",
       "zone_secondary": "冷水",
       "agg_gap": {
-        "rel": 9.76,
-        "dd": 9.8
+        "rel": 10.6,
+        "dd": 8.9
       },
       "dispersion": {
         "n": 11,
-        "iqr_rel": 14.94,
-        "range_rel": 60.59,
-        "iqr_dd": 16.1,
-        "range_dd": 46.9
+        "iqr_rel": 22.0,
+        "range_rel": 57.12,
+        "iqr_dd": 14.75,
+        "range_dd": 45.5
       },
-      "dispersion_ratio": 0.81,
-      "dispersion_flag": false,
-      "core_priority": 2,
+      "dispersion_ratio": 1.1,
+      "dispersion_flag": true,
+      "core_priority": 1,
       "near_boundary": [
         "dd_pct"
       ],
       "detection_blind": false,
       "detection_weak": false,
       "factors": {
-        "rel_strength_vs_taiex_120d": -18.9,
-        "rel_strength_vs_pool_120d": -22.41,
-        "abs_return_120d": -43.28,
-        "dd_pct": -43.3,
-        "days_since_high": 120,
+        "rel_strength_vs_taiex_120d": -18.58,
+        "rel_strength_vs_pool_120d": -23.71,
+        "abs_return_120d": -40.31,
+        "dd_pct": -40.6,
+        "days_since_high": 119,
         "semantic_mentions_90d": 5
       },
       "factors_secondary_method": {
-        "rel_strength_vs_taiex_120d": -9.14,
-        "abs_return_120d": -33.52,
-        "dd_pct": -33.5,
-        "days_since_high": 110
+        "rel_strength_vs_taiex_120d": -7.98,
+        "abs_return_120d": -29.71,
+        "dd_pct": -31.7,
+        "days_since_high": 111
       },
       "in_strong_pool": false
     }
