@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T13:30:01.246869+08:00",
- "mode": "intraday",
+ "updated_at": "2026-12-23T14:10:00.472905+08:00",
+ "mode": "eod",
  "min_value": 50000000,
  "timeline": [
   {
@@ -227,6 +227,44 @@
   {
    "time": "13:30",
    "mode": "intraday",
+   "top3": [
+    {
+     "sector": "鋼鐵",
+     "hits": 4,
+     "median_pct": 0.55
+    },
+    {
+     "sector": "記憶體",
+     "hits": 3,
+     "median_pct": 1.38
+    },
+    {
+     "sector": "記憶體模組",
+     "hits": 3,
+     "median_pct": 1.38
+    }
+   ],
+   "weak3": [
+    {
+     "sector": "光通訊/CPO",
+     "hits": 10,
+     "median_pct": -9.89
+    },
+    {
+     "sector": "PCB設備",
+     "hits": 7,
+     "median_pct": -9.64
+    },
+    {
+     "sector": "砷化鎵",
+     "hits": 5,
+     "median_pct": -9.91
+    }
+   ]
+  },
+  {
+   "time": "14:10",
+   "mode": "eod",
    "top3": [
     {
      "sector": "鋼鐵",
@@ -500,6 +538,14 @@
    "value": 116851900.0,
    "market": "tse",
    "sector": "生技醫療"
+  },
+  {
+   "code": "6588",
+   "name": "東典光電",
+   "pct": 9.98,
+   "value": 614539200.0000001,
+   "market": "otc",
+   "sector": "光通訊/CPO"
   },
   {
    "code": "8272",
@@ -1052,6 +1098,14 @@
    "value": 1304302500.0,
    "market": "tse",
    "sector": "通信網路"
+  },
+  {
+   "code": "1402",
+   "name": "遠東新",
+   "pct": 0.57,
+   "value": 544938750.0,
+   "market": "tse",
+   "sector": "紡織纖維"
   },
   {
    "code": "8926",
@@ -1754,6 +1808,13 @@
    "market": "tse"
   },
   {
+   "code": "6588",
+   "name": "東典光電",
+   "pct": 9.98,
+   "value": 614539200.0000001,
+   "market": "otc"
+  },
+  {
    "code": "8272",
    "name": "全景軟體",
    "pct": 9.98,
@@ -2328,6 +2389,13 @@
    "market": "tse"
   },
   {
+   "code": "1402",
+   "name": "遠東新",
+   "pct": 0.57,
+   "value": 544938750.0,
+   "market": "tse"
+  },
+  {
    "code": "8926",
    "name": "台汽電",
    "pct": 0.54,
@@ -2453,6 +2521,13 @@
    "name": "宏致",
    "pct": -10.0,
    "value": 690209100.0000001,
+   "market": "tse"
+  },
+  {
+   "code": "4583",
+   "name": "台灣精銳",
+   "pct": -10.0,
+   "value": 603301500.0,
    "market": "tse"
   },
   {
@@ -3125,13 +3200,6 @@
    "name": "光頡",
    "pct": -8.26,
    "value": 218912400.0,
-   "market": "otc"
-  },
-  {
-   "code": "8089",
-   "name": "康全電訊",
-   "pct": -8.25,
-   "value": 53942299.99999999,
    "market": "otc"
   }
  ]
