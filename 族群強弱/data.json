@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "updated_at": "2026-12-24T13:00:00.681658+08:00",
+ "updated_at": "2026-12-24T13:30:00.606581+08:00",
  "mode": "intraday",
  "min_value": 50000000,
  "timeline": [
@@ -178,72 +178,522 @@
     }
    ],
    "weak3": []
+  },
+  {
+   "time": "13:30",
+   "mode": "intraday",
+   "top3": [
+    {
+     "sector": "散熱",
+     "hits": 6,
+     "median_pct": 6.86
+    },
+    {
+     "sector": "機器人",
+     "hits": 4,
+     "median_pct": 5.59
+    },
+    {
+     "sector": "半導體設備",
+     "hits": 4,
+     "median_pct": 3.42
+    }
+   ],
+   "weak3": [
+    {
+     "sector": "IC設計",
+     "hits": 7,
+     "median_pct": -3.04
+    },
+    {
+     "sector": "光通訊/CPO",
+     "hits": 6,
+     "median_pct": -2.67
+    },
+    {
+     "sector": "工業電腦",
+     "hits": 5,
+     "median_pct": -1.88
+    }
+   ]
   }
  ],
  "top_sectors": [
   {
+   "sector": "散熱",
+   "hits": 6,
+   "member_total": 15,
+   "median_pct": 6.86,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "pct": 9.93,
+     "value": 7051725000.0,
+     "market": "tse"
+    },
+    {
+     "code": "3653",
+     "name": "健策",
+     "pct": 9.93,
+     "value": 3964625000.0,
+     "market": "tse"
+    },
+    {
+     "code": "8996",
+     "name": "高力",
+     "pct": 7.05,
+     "value": 4005855000.0,
+     "market": "tse"
+    },
+    {
+     "code": "6805",
+     "name": "富世達",
+     "pct": 6.67,
+     "value": 1824000000.0,
+     "market": "tse"
+    },
+    {
+     "code": "3324",
+     "name": "雙鴻",
+     "pct": 4.74,
+     "value": 3826335000.0,
+     "market": "otc"
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "pct": 4.55,
+     "value": 9406080000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-07-22"
+  },
+  {
+   "sector": "機器人",
+   "hits": 4,
+   "member_total": 10,
+   "median_pct": 5.59,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "1536",
+     "name": "和大",
+     "pct": 9.91,
+     "value": 66428399.99999999,
+     "market": "tse"
+    },
+    {
+     "code": "2464",
+     "name": "盟立",
+     "pct": 7.1,
+     "value": 8049704000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2049",
+     "name": "上銀",
+     "pct": 4.09,
+     "value": 9523624500.0,
+     "market": "tse"
+    },
+    {
+     "code": "4540",
+     "name": "全球傳動",
+     "pct": 3.18,
+     "value": 1002840599.9999999,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "半導體設備",
+   "hits": 4,
+   "member_total": 8,
+   "median_pct": 3.42,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "2464",
+     "name": "盟立",
+     "pct": 7.1,
+     "value": 8049704000.0,
+     "market": "tse"
+    },
+    {
+     "code": "6944",
+     "name": "兆聯實業",
+     "pct": 3.68,
+     "value": 76960000.0,
+     "market": "tse"
+    },
+    {
+     "code": "6196",
+     "name": "帆宣",
+     "pct": 3.15,
+     "value": 214396000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2360",
+     "name": "致茂",
+     "pct": 2.76,
+     "value": 1956966000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "電子通路",
+   "hits": 3,
+   "member_total": 5,
+   "median_pct": 8.23,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "3036",
+     "name": "文曄",
+     "pct": 8.33,
+     "value": 4443367500.0,
+     "market": "tse"
+    },
+    {
+     "code": "3702",
+     "name": "大聯大",
+     "pct": 8.23,
+     "value": 4207521000.0,
+     "market": "tse"
+    },
+    {
+     "code": "3010",
+     "name": "華立",
+     "pct": 3.2,
+     "value": 131532000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "工業電腦",
+   "hits": 3,
+   "member_total": 29,
+   "median_pct": 4.93,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "5353",
+     "name": "台林",
+     "pct": 9.61,
+     "value": 201457199.99999997,
+     "market": "otc"
+    },
+    {
+     "code": "8234",
+     "name": "新漢",
+     "pct": 4.93,
+     "value": 1345430000.0,
+     "market": "otc"
+    },
+    {
+     "code": "3693",
+     "name": "營邦",
+     "pct": 4.14,
+     "value": 232035000.0,
+     "market": "otc"
+    }
+   ],
+   "reviewed": "2026-07-21"
+  },
+  {
+   "sector": "銅箔基板/CCL",
+   "hits": 3,
+   "member_total": 5,
+   "median_pct": 3.95,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "2383",
+     "name": "台光電",
+     "pct": 5.18,
+     "value": 10562500000.0,
+     "market": "tse"
+    },
+    {
+     "code": "6213",
+     "name": "聯茂",
+     "pct": 3.95,
+     "value": 7618620000.0,
+     "market": "tse"
+    },
+    {
+     "code": "6672",
+     "name": "騰輝電子-KY",
+     "pct": 3.48,
+     "value": 1069062500.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-07-22"
+  },
+  {
+   "sector": "封測",
+   "hits": 3,
+   "member_total": 13,
+   "median_pct": 3.54,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "3264",
+     "name": "欣銓",
+     "pct": 3.57,
+     "value": 798805000.0,
+     "market": "otc"
+    },
+    {
+     "code": "3374",
+     "name": "精材",
+     "pct": 3.54,
+     "value": 1214419500.0,
+     "market": "otc"
+    },
+    {
+     "code": "3265",
+     "name": "台星科",
+     "pct": 2.8,
+     "value": 63910000.0,
+     "market": "otc"
+    }
+   ],
+   "reviewed": "2026-08-28"
+  },
+  {
+   "sector": "IC設計",
+   "hits": 2,
+   "member_total": 10,
+   "median_pct": 6.86,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "3443",
+     "name": "創意",
+     "pct": 6.88,
+     "value": 10402230000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2388",
+     "name": "威盛",
+     "pct": 6.84,
+     "value": 155795400.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "網通",
+   "hits": 2,
+   "member_total": 4,
+   "median_pct": 6.85,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "5388",
+     "name": "中磊",
+     "pct": 7.35,
+     "value": 8437413000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2345",
+     "name": "智邦",
+     "pct": 6.35,
+     "value": 7091400000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "運動休閒",
+   "hits": 2,
+   "member_total": 27,
+   "median_pct": 6.58,
+   "source": "official",
+   "stocks": [
+    {
+     "code": "6890",
+     "name": "來億-KY",
+     "pct": 6.67,
+     "value": 352200000.0,
+     "market": "tse"
+    },
+    {
+     "code": "9802",
+     "name": "鈺齊-KY",
+     "pct": 6.48,
+     "value": 97842000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "電源/BBU",
+   "hits": 2,
+   "member_total": 6,
+   "median_pct": 5.76,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "2301",
+     "name": "光寶科",
+     "pct": 6.97,
+     "value": 3813240000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "pct": 4.55,
+     "value": 9406080000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
    "sector": "AI伺服器ODM/OEM",
    "hits": 2,
    "member_total": 11,
-   "median_pct": 3.17,
+   "median_pct": 5.64,
    "source": "curated",
    "stocks": [
     {
      "code": "6669",
      "name": "緯穎",
-     "pct": 5.83,
-     "value": 7182555000.0,
+     "pct": 8.41,
+     "value": 11296200000.0,
      "market": "tse"
     },
     {
-     "code": "2353",
-     "name": "宏碁",
-     "pct": 0.52,
-     "value": 134585250.0,
+     "code": "3706",
+     "name": "神達",
+     "pct": 2.88,
+     "value": 1362314000.0,
      "market": "tse"
     }
    ],
    "reviewed": "2026-08-28"
   },
   {
-   "sector": "封測",
+   "sector": "ABF載板",
    "hits": 2,
-   "member_total": 13,
-   "median_pct": 2.42,
+   "member_total": 4,
+   "median_pct": 4.36,
    "source": "curated",
    "stocks": [
     {
-     "code": "3711",
-     "name": "日月光投控",
-     "pct": 2.52,
-     "value": 5582712000.0,
+     "code": "3037",
+     "name": "欣興",
+     "pct": 5.45,
+     "value": 17519469000.0,
      "market": "tse"
     },
     {
-     "code": "6147",
-     "name": "頎邦",
-     "pct": 2.33,
-     "value": 1442423500.0,
-     "market": "otc"
+     "code": "8046",
+     "name": "南電",
+     "pct": 3.26,
+     "value": 10253283000.0,
+     "market": "tse"
     }
    ],
    "reviewed": "2026-08-28"
+  },
+  {
+   "sector": "MLCC",
+   "hits": 2,
+   "member_total": 7,
+   "median_pct": 4.12,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "3090",
+     "name": "日電貿",
+     "pct": 4.42,
+     "value": 181956000.0,
+     "market": "tse"
+    },
+    {
+     "code": "3026",
+     "name": "禾伸堂",
+     "pct": 3.81,
+     "value": 2088649000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-07-22"
+  },
+  {
+   "sector": "被動元件",
+   "hits": 2,
+   "member_total": 22,
+   "median_pct": 4.12,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "3090",
+     "name": "日電貿",
+     "pct": 4.42,
+     "value": 181956000.0,
+     "market": "tse"
+    },
+    {
+     "code": "3026",
+     "name": "禾伸堂",
+     "pct": 3.81,
+     "value": 2088649000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-07-22"
   }
  ],
  "single_hits": [
   {
+   "code": "6108",
+   "name": "競國",
+   "pct": 10.0,
+   "value": 271427750.0,
+   "market": "tse",
+   "sector": "電子零組件"
+  },
+  {
    "code": "6865",
    "name": "偉康科技",
    "pct": 9.98,
-   "value": 60268300.0,
+   "value": 62013100.00000001,
    "market": "otc",
    "sector": "數位雲端"
+  },
+  {
+   "code": "4174",
+   "name": "浩鼎",
+   "pct": 9.97,
+   "value": 924960000.0,
+   "market": "otc",
+   "sector": "生技醫療"
   },
   {
    "code": "1325",
    "name": "恆大",
    "pct": 9.96,
-   "value": 52837549.99999999,
+   "value": 54104299.99999999,
    "market": "tse",
    "sector": "塑膠"
   },
@@ -251,7 +701,7 @@
    "code": "6588",
    "name": "東典光電",
    "pct": 9.96,
-   "value": 1047676000.0000001,
+   "value": 1051850800.0,
    "market": "otc",
    "sector": "光通訊/CPO"
   },
@@ -259,31 +709,31 @@
    "code": "3564",
    "name": "其陽",
    "pct": 9.95,
-   "value": 116890400.0,
+   "value": 142379400.0,
    "market": "otc",
    "sector": "通信網路"
+  },
+  {
+   "code": "7805",
+   "name": "威聯通",
+   "pct": 9.95,
+   "value": 83805000.0,
+   "market": "otc",
+   "sector": "數位雲端"
   },
   {
    "code": "4590",
    "name": "富田-創",
    "pct": 9.93,
-   "value": 55648799.99999999,
+   "value": 57063600.0,
    "market": "tse",
    "sector": "電機機械"
-  },
-  {
-   "code": "5353",
-   "name": "台林",
-   "pct": 9.92,
-   "value": 180851800.0,
-   "market": "otc",
-   "sector": "工業電腦"
   },
   {
    "code": "2359",
    "name": "所羅門",
    "pct": 9.91,
-   "value": 1938214000.0,
+   "value": 1981890000.0,
    "market": "tse",
    "sector": "其他電子"
   },
@@ -291,7 +741,7 @@
    "code": "4510",
    "name": "高鋒",
    "pct": 9.91,
-   "value": 140103650.0,
+   "value": 140678349.99999997,
    "market": "otc",
    "sector": "電機機械"
   },
@@ -299,512 +749,2183 @@
    "code": "6470",
    "name": "宇智",
    "pct": 9.86,
-   "value": 52965000.0,
+   "value": 53125500.0,
    "market": "otc",
    "sector": "通信網路"
+  },
+  {
+   "code": "2365",
+   "name": "昆盈",
+   "pct": 9.83,
+   "value": 150910400.0,
+   "market": "tse",
+   "sector": "電腦週邊"
+  },
+  {
+   "code": "2316",
+   "name": "楠梓電",
+   "pct": 9.79,
+   "value": 1208743000.0,
+   "market": "tse",
+   "sector": "電子零組件"
+  },
+  {
+   "code": "7823",
+   "name": "奧義賽博-KY創",
+   "pct": 9.77,
+   "value": 54750000.0,
+   "market": "tse",
+   "sector": "數位雲端"
+  },
+  {
+   "code": "7848",
+   "name": "騏億鑫",
+   "pct": 9.17,
+   "value": 59000000.0,
+   "market": "otc",
+   "sector": "其他電子"
+  },
+  {
+   "code": "2105",
+   "name": "正新",
+   "pct": 8.12,
+   "value": 1482644800.0,
+   "market": "tse",
+   "sector": "橡膠輪胎"
+  },
+  {
+   "code": "3221",
+   "name": "台嘉碩",
+   "pct": 6.84,
+   "value": 135011800.00000003,
+   "market": "otc",
+   "sector": "濾波器"
+  },
+  {
+   "code": "7856",
+   "name": "漢測",
+   "pct": 6.45,
+   "value": 344520000.0,
+   "market": "otc",
+   "sector": "半導體"
+  },
+  {
+   "code": "7710",
+   "name": "東擎科技",
+   "pct": 6.11,
+   "value": 123432000.0,
+   "market": "tse",
+   "sector": "電腦週邊"
   },
   {
    "code": "8932",
    "name": "智通*",
-   "pct": 7.38,
-   "value": 103101300.0,
+   "pct": 6.09,
+   "value": 112067500.0,
    "market": "otc",
    "sector": "數位雲端"
   },
   {
-   "code": "8272",
-   "name": "全景軟體",
-   "pct": 6.12,
-   "value": 252954000.0,
+   "code": "8076",
+   "name": "伍豐",
+   "pct": 5.93,
+   "value": 67979400.00000001,
    "market": "otc",
-   "sector": "資訊服務"
+   "sector": "POS"
   },
   {
-   "code": "6890",
-   "name": "來億-KY",
-   "pct": 4.44,
-   "value": 276947500.0,
+   "code": "2059",
+   "name": "川湖",
+   "pct": 5.84,
+   "value": 1629875000.0,
    "market": "tse",
-   "sector": "運動休閒"
+   "sector": "AI伺服器機構件"
   },
   {
-   "code": "1101",
-   "name": "台泥",
-   "pct": 3.62,
-   "value": 448407900.0,
-   "market": "tse",
-   "sector": "水泥"
-  },
-  {
-   "code": "5536",
-   "name": "聖暉*",
-   "pct": 2.75,
-   "value": 182922000.0,
-   "market": "otc",
-   "sector": "半導體設備"
-  },
-  {
-   "code": "6426",
-   "name": "統新",
-   "pct": 2.7,
-   "value": 497458000.0,
-   "market": "tse",
-   "sector": "通信網路"
-  },
-  {
-   "code": "8111",
-   "name": "立碁",
-   "pct": 2.42,
-   "value": 50598600.00000001,
-   "market": "otc",
-   "sector": "光電"
-  },
-  {
-   "code": "2393",
-   "name": "億光",
-   "pct": 2.2,
-   "value": 50712299.99999999,
-   "market": "tse",
-   "sector": "光電"
-  },
-  {
-   "code": "2254",
-   "name": "巨鎧精密-創",
-   "pct": 1.82,
-   "value": 385857000.0,
-   "market": "tse",
-   "sector": "汽車"
-  },
-  {
-   "code": "2451",
-   "name": "創見",
-   "pct": 1.72,
-   "value": 1986846500.0,
-   "market": "tse",
-   "sector": "記憶體"
-  },
-  {
-   "code": "5483",
-   "name": "中美晶",
-   "pct": 1.39,
-   "value": 231345000.0,
-   "market": "otc",
-   "sector": "矽晶圓"
-  },
-  {
-   "code": "6199",
-   "name": "天品",
-   "pct": 1.33,
-   "value": 1780110000.0,
-   "market": "otc",
-   "sector": "其他"
-  },
-  {
-   "code": "3211",
-   "name": "順達",
-   "pct": 1.02,
-   "value": 322048000.0,
-   "market": "otc",
-   "sector": "電源/BBU"
-  },
-  {
-   "code": "5871",
-   "name": "中租-KY",
-   "pct": 0.96,
-   "value": 230469199.99999997,
-   "market": "tse",
-   "sector": "其他"
-  },
-  {
-   "code": "0056",
-   "name": "元大高股息",
-   "pct": 0.86,
-   "value": 815149200.0000001,
+   "code": "7861",
+   "name": "貝爾威勒",
+   "pct": 5.77,
+   "value": 174240000.0,
    "market": "tse",
    "sector": null
   },
   {
-   "code": "4953",
-   "name": "緯致",
-   "pct": 0.84,
-   "value": 77120000.0,
+   "code": "6620",
+   "name": "漢達",
+   "pct": 5.76,
+   "value": 141884800.0,
    "market": "otc",
-   "sector": "資訊服務"
+   "sector": "生技醫療"
   },
   {
-   "code": "2885",
-   "name": "元大金",
-   "pct": 0.69,
-   "value": 274166000.0,
+   "code": "2474",
+   "name": "可成",
+   "pct": 5.53,
+   "value": 1013527500.0,
    "market": "tse",
-   "sector": "金融"
+   "sector": "其他電子"
   },
   {
-   "code": "2812",
-   "name": "台中銀",
-   "pct": 0.67,
-   "value": 52517799.99999999,
+   "code": "2466",
+   "name": "冠西電",
+   "pct": 5.34,
+   "value": 667220000.0,
+   "market": "tse",
+   "sector": "光電"
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "pct": 5.28,
+   "value": 4994583000.0,
+   "market": "tse",
+   "sector": "電子零組件"
+  },
+  {
+   "code": "2061",
+   "name": "風青",
+   "pct": 5.2,
+   "value": 58422000.0,
+   "market": "otc",
+   "sector": "電器電纜"
+  },
+  {
+   "code": "4927",
+   "name": "泰鼎-KY",
+   "pct": 5.03,
+   "value": 101703000.0,
+   "market": "tse",
+   "sector": "電子零組件"
+  },
+  {
+   "code": "7822",
+   "name": "倍利科",
+   "pct": 5.0,
+   "value": 54600000.0,
+   "market": "tse",
+   "sector": "半導體"
+  },
+  {
+   "code": "6209",
+   "name": "今國光",
+   "pct": 4.99,
+   "value": 110136100.0,
+   "market": "tse",
+   "sector": "光學鏡頭"
+  },
+  {
+   "code": "3680",
+   "name": "家登",
+   "pct": 4.97,
+   "value": 319960000.0,
+   "market": "otc",
+   "sector": "半導體"
+  },
+  {
+   "code": "8155",
+   "name": "博智",
+   "pct": 4.97,
+   "value": 87967500.0,
+   "market": "otc",
+   "sector": "電子零組件"
+  },
+  {
+   "code": "7828",
+   "name": "創新服務",
+   "pct": 4.91,
+   "value": 92825000.0,
+   "market": "otc",
+   "sector": "半導體"
+  },
+  {
+   "code": "6715",
+   "name": "嘉基",
+   "pct": 4.79,
+   "value": 210738000.0,
+   "market": "tse",
+   "sector": "電子零組件"
+  },
+  {
+   "code": "2851",
+   "name": "中再保",
+   "pct": 4.77,
+   "value": 398672800.0,
    "market": "tse",
    "sector": "金融保險"
   },
   {
-   "code": "8086",
-   "name": "宏捷科",
-   "pct": 0.6,
-   "value": 155449000.0,
+   "code": "3030",
+   "name": "德律",
+   "pct": 4.65,
+   "value": 193670000.0,
+   "market": "tse",
+   "sector": "其他電子"
+  },
+  {
+   "code": "4763",
+   "name": "材料*-KY",
+   "pct": 4.63,
+   "value": 346850000.0,
+   "market": "tse",
+   "sector": "化學"
+  },
+  {
+   "code": "6957",
+   "name": "裕慶-KY",
+   "pct": 4.54,
+   "value": 116633000.0,
+   "market": "tse",
+   "sector": "其他"
+  },
+  {
+   "code": "6215",
+   "name": "和椿",
+   "pct": 4.5,
+   "value": 188254000.0,
+   "market": "tse",
+   "sector": "其他電子"
+  },
+  {
+   "code": "6416",
+   "name": "瑞祺電通",
+   "pct": 4.42,
+   "value": 2787750000.0,
+   "market": "tse",
+   "sector": "通信網路"
+  },
+  {
+   "code": "2313",
+   "name": "華通",
+   "pct": 4.39,
+   "value": 9901752000.0,
+   "market": "tse",
+   "sector": "低軌衛星"
+  },
+  {
+   "code": "2597",
+   "name": "潤弘",
+   "pct": 4.39,
+   "value": 209474000.0,
+   "market": "tse",
+   "sector": "建材營造"
+  },
+  {
+   "code": "2368",
+   "name": "金像電",
+   "pct": 4.26,
+   "value": 5463936000.0,
+   "market": "tse",
+   "sector": "PCB"
+  },
+  {
+   "code": "4960",
+   "name": "誠美材",
+   "pct": 4.13,
+   "value": 93800849.99999999,
+   "market": "tse",
+   "sector": "光電"
+  },
+  {
+   "code": "6753",
+   "name": "龍德造船",
+   "pct": 4.1,
+   "value": 142240000.0,
+   "market": "tse",
+   "sector": "軍工/國防"
+  },
+  {
+   "code": "6933",
+   "name": "AMAX-KY",
+   "pct": 4.05,
+   "value": 131070000.0,
+   "market": "tse",
+   "sector": "電腦週邊"
+  },
+  {
+   "code": "5439",
+   "name": "高技",
+   "pct": 3.85,
+   "value": 90405000.0,
    "market": "otc",
-   "sector": "砷化鎵"
+   "sector": "電子零組件"
   },
   {
-   "code": "4958",
-   "name": "臻鼎-KY",
-   "pct": 0.19,
-   "value": 4368879000.0,
-   "market": "tse",
-   "sector": "ABF載板"
-  },
-  {
-   "code": "6472",
-   "name": "保瑞",
-   "pct": 0.13,
-   "value": 1217702500.0,
-   "market": "tse",
+   "code": "6547",
+   "name": "高端疫苗",
+   "pct": 3.71,
+   "value": 84911700.0,
+   "market": "otc",
    "sector": "生技醫療"
+  },
+  {
+   "code": "3105",
+   "name": "穩懋",
+   "pct": 3.67,
+   "value": 20670204000.0,
+   "market": "otc",
+   "sector": "氮化鎵"
+  },
+  {
+   "code": "1519",
+   "name": "華城",
+   "pct": 3.56,
+   "value": 1211002000.0,
+   "market": "tse",
+   "sector": "重電/電力"
+  },
+  {
+   "code": "3645",
+   "name": "達邁",
+   "pct": 3.56,
+   "value": 89694000.0,
+   "market": "tse",
+   "sector": "電子零組件"
+  },
+  {
+   "code": "8039",
+   "name": "台虹",
+   "pct": 3.43,
+   "value": 502485000.0,
+   "market": "tse",
+   "sector": "軟性銅箔基板/FCCL"
+  },
+  {
+   "code": "1101",
+   "name": "台泥",
+   "pct": 3.41,
+   "value": 520405000.0,
+   "market": "tse",
+   "sector": "水泥"
+  },
+  {
+   "code": "4919",
+   "name": "新唐",
+   "pct": 3.4,
+   "value": 3150009000.0,
+   "market": "tse",
+   "sector": "MCU"
+  },
+  {
+   "code": "2880",
+   "name": "華南金",
+   "pct": 3.39,
+   "value": 5799386050.0,
+   "market": "tse",
+   "sector": "金融保險"
+  },
+  {
+   "code": "6426",
+   "name": "統新",
+   "pct": 3.33,
+   "value": 545954500.0,
+   "market": "tse",
+   "sector": "通信網路"
+  },
+  {
+   "code": "8299",
+   "name": "群聯",
+   "pct": 3.21,
+   "value": 3163650000.0,
+   "market": "otc",
+   "sector": "記憶體"
+  },
+  {
+   "code": "8358",
+   "name": "金居",
+   "pct": 2.97,
+   "value": 1638450000.0,
+   "market": "otc",
+   "sector": "銅箔"
+  },
+  {
+   "code": "2254",
+   "name": "巨鎧精密-創",
+   "pct": 2.92,
+   "value": 444573000.0,
+   "market": "tse",
+   "sector": "汽車"
+  },
+  {
+   "code": "3532",
+   "name": "台勝科",
+   "pct": 2.76,
+   "value": 305040000.0,
+   "market": "tse",
+   "sector": "矽晶圓"
+  },
+  {
+   "code": "2855",
+   "name": "統一證",
+   "pct": 2.75,
+   "value": 65445399.99999999,
+   "market": "tse",
+   "sector": "金融保險"
   }
  ],
- "weak_sectors": [],
+ "weak_sectors": [
+  {
+   "sector": "IC設計",
+   "hits": 7,
+   "member_total": 10,
+   "median_pct": -3.04,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "5274",
+     "name": "信驊",
+     "pct": -9.13,
+     "value": 7517350000.0,
+     "market": "otc"
+    },
+    {
+     "code": "4968",
+     "name": "立積",
+     "pct": -6.45,
+     "value": 222297600.0,
+     "market": "tse"
+    },
+    {
+     "code": "6526",
+     "name": "達發",
+     "pct": -3.65,
+     "value": 2546804000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2379",
+     "name": "瑞昱",
+     "pct": -3.04,
+     "value": 5995920000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2458",
+     "name": "義隆",
+     "pct": -1.86,
+     "value": 257525500.0,
+     "market": "tse"
+    },
+    {
+     "code": "5269",
+     "name": "祥碩",
+     "pct": -1.82,
+     "value": 1780780000.0,
+     "market": "tse"
+    },
+    {
+     "code": "3661",
+     "name": "世芯-KY",
+     "pct": -1.79,
+     "value": 14342625000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "光通訊/CPO",
+   "hits": 6,
+   "member_total": 8,
+   "median_pct": -2.67,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "3081",
+     "name": "聯亞",
+     "pct": -4.46,
+     "value": 6410865000.0,
+     "market": "otc"
+    },
+    {
+     "code": "4979",
+     "name": "華星光",
+     "pct": -3.41,
+     "value": 3017642000.0,
+     "market": "otc"
+    },
+    {
+     "code": "4908",
+     "name": "前鼎",
+     "pct": -3.25,
+     "value": 124712000.0,
+     "market": "otc"
+    },
+    {
+     "code": "3714",
+     "name": "富采",
+     "pct": -2.1,
+     "value": 92903800.0,
+     "market": "tse"
+    },
+    {
+     "code": "3234",
+     "name": "光環",
+     "pct": -1.79,
+     "value": 225241500.0,
+     "market": "otc"
+    },
+    {
+     "code": "6451",
+     "name": "訊芯-KY",
+     "pct": -1.62,
+     "value": 163436000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "工業電腦",
+   "hits": 5,
+   "member_total": 29,
+   "median_pct": -1.88,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "6245",
+     "name": "立端",
+     "pct": -3.87,
+     "value": 3211397000.0,
+     "market": "otc"
+    },
+    {
+     "code": "8050",
+     "name": "廣積",
+     "pct": -2.82,
+     "value": 1166514000.0,
+     "market": "otc"
+    },
+    {
+     "code": "4916",
+     "name": "事欣科",
+     "pct": -1.88,
+     "value": 1241878000.0,
+     "market": "tse"
+    },
+    {
+     "code": "3701",
+     "name": "大眾控",
+     "pct": -1.87,
+     "value": 135035700.0,
+     "market": "tse"
+    },
+    {
+     "code": "6414",
+     "name": "樺漢",
+     "pct": -1.62,
+     "value": 466012500.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-07-21"
+  },
+  {
+   "sector": "記憶體",
+   "hits": 4,
+   "member_total": 15,
+   "median_pct": -2.12,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "5289",
+     "name": "宜鼎",
+     "pct": -2.4,
+     "value": 1544700000.0,
+     "market": "otc"
+    },
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "pct": -2.35,
+     "value": 13049370000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2344",
+     "name": "華邦電",
+     "pct": -1.9,
+     "value": 4942376100.0,
+     "market": "tse"
+    },
+    {
+     "code": "6770",
+     "name": "力積電",
+     "pct": -1.27,
+     "value": 2048868000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-08-28"
+  },
+  {
+   "sector": "記憶體顆粒",
+   "hits": 3,
+   "member_total": 4,
+   "median_pct": -1.9,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "pct": -2.35,
+     "value": 13049370000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2344",
+     "name": "華邦電",
+     "pct": -1.9,
+     "value": 4942376100.0,
+     "market": "tse"
+    },
+    {
+     "code": "6770",
+     "name": "力積電",
+     "pct": -1.27,
+     "value": 2048868000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-08-28"
+  },
+  {
+   "sector": "POS",
+   "hits": 3,
+   "member_total": 5,
+   "median_pct": -1.85,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "5490",
+     "name": "同亨",
+     "pct": -4.74,
+     "value": 827346200.0000001,
+     "market": "otc"
+    },
+    {
+     "code": "5258",
+     "name": "虹堡",
+     "pct": -1.85,
+     "value": 139969200.0,
+     "market": "tse"
+    },
+    {
+     "code": "6206",
+     "name": "飛捷",
+     "pct": -1.2,
+     "value": 73308000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-07-21"
+  },
+  {
+   "sector": "無人機",
+   "hits": 3,
+   "member_total": 8,
+   "median_pct": -1.83,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "4916",
+     "name": "事欣科",
+     "pct": -1.88,
+     "value": 1241878000.0,
+     "market": "tse"
+    },
+    {
+     "code": "8033",
+     "name": "雷虎",
+     "pct": -1.83,
+     "value": 638778000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2634",
+     "name": "漢翔",
+     "pct": -1.41,
+     "value": 470566800.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": "2026-07-20"
+  },
+  {
+   "sector": "運動休閒",
+   "hits": 2,
+   "member_total": 27,
+   "median_pct": -3.35,
+   "source": "official",
+   "stocks": [
+    {
+     "code": "8478",
+     "name": "東哥遊艇",
+     "pct": -5.18,
+     "value": 76993000.0,
+     "market": "tse"
+    },
+    {
+     "code": "6670",
+     "name": "復盛應用",
+     "pct": -1.53,
+     "value": 66410000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "軍工/國防",
+   "hits": 2,
+   "member_total": 5,
+   "median_pct": -2.11,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "2645",
+     "name": "長榮航太",
+     "pct": -2.81,
+     "value": 394267000.0,
+     "market": "tse"
+    },
+    {
+     "code": "2634",
+     "name": "漢翔",
+     "pct": -1.41,
+     "value": 470566800.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "sector": "低軌衛星",
+   "hits": 2,
+   "member_total": 4,
+   "median_pct": -1.23,
+   "source": "curated",
+   "stocks": [
+    {
+     "code": "6285",
+     "name": "啟碁",
+     "pct": -1.24,
+     "value": 12008363000.0,
+     "market": "tse"
+    },
+    {
+     "code": "6271",
+     "name": "同欣電",
+     "pct": -1.22,
+     "value": 624786000.0,
+     "market": "tse"
+    }
+   ],
+   "reviewed": null
+  }
+ ],
  "unclassified": [],
  "top100": [
+  {
+   "code": "6108",
+   "name": "競國",
+   "pct": 10.0,
+   "value": 271427750.0,
+   "market": "tse"
+  },
   {
    "code": "6865",
    "name": "偉康科技",
    "pct": 9.98,
-   "value": 60268300.0,
+   "value": 62013100.00000001,
+   "market": "otc"
+  },
+  {
+   "code": "4174",
+   "name": "浩鼎",
+   "pct": 9.97,
+   "value": 924960000.0,
    "market": "otc"
   },
   {
    "code": "1325",
    "name": "恆大",
    "pct": 9.96,
-   "value": 52837549.99999999,
+   "value": 54104299.99999999,
    "market": "tse"
   },
   {
    "code": "6588",
    "name": "東典光電",
    "pct": 9.96,
-   "value": 1047676000.0000001,
+   "value": 1051850800.0,
    "market": "otc"
   },
   {
    "code": "3564",
    "name": "其陽",
    "pct": 9.95,
-   "value": 116890400.0,
+   "value": 142379400.0,
    "market": "otc"
+  },
+  {
+   "code": "7805",
+   "name": "威聯通",
+   "pct": 9.95,
+   "value": 83805000.0,
+   "market": "otc"
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "pct": 9.93,
+   "value": 7051725000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3653",
+   "name": "健策",
+   "pct": 9.93,
+   "value": 3964625000.0,
+   "market": "tse"
   },
   {
    "code": "4590",
    "name": "富田-創",
    "pct": 9.93,
-   "value": 55648799.99999999,
+   "value": 57063600.0,
    "market": "tse"
   },
   {
-   "code": "5353",
-   "name": "台林",
-   "pct": 9.92,
-   "value": 180851800.0,
-   "market": "otc"
+   "code": "1536",
+   "name": "和大",
+   "pct": 9.91,
+   "value": 66428399.99999999,
+   "market": "tse"
   },
   {
    "code": "2359",
    "name": "所羅門",
    "pct": 9.91,
-   "value": 1938214000.0,
+   "value": 1981890000.0,
    "market": "tse"
   },
   {
    "code": "4510",
    "name": "高鋒",
    "pct": 9.91,
-   "value": 140103650.0,
+   "value": 140678349.99999997,
    "market": "otc"
   },
   {
    "code": "6470",
    "name": "宇智",
    "pct": 9.86,
-   "value": 52965000.0,
+   "value": 53125500.0,
    "market": "otc"
   },
   {
-   "code": "8932",
-   "name": "智通*",
-   "pct": 7.38,
-   "value": 103101300.0,
+   "code": "2365",
+   "name": "昆盈",
+   "pct": 9.83,
+   "value": 150910400.0,
+   "market": "tse"
+  },
+  {
+   "code": "2316",
+   "name": "楠梓電",
+   "pct": 9.79,
+   "value": 1208743000.0,
+   "market": "tse"
+  },
+  {
+   "code": "7823",
+   "name": "奧義賽博-KY創",
+   "pct": 9.77,
+   "value": 54750000.0,
+   "market": "tse"
+  },
+  {
+   "code": "5353",
+   "name": "台林",
+   "pct": 9.61,
+   "value": 201457199.99999997,
    "market": "otc"
   },
   {
-   "code": "8272",
-   "name": "全景軟體",
-   "pct": 6.12,
-   "value": 252954000.0,
+   "code": "7848",
+   "name": "騏億鑫",
+   "pct": 9.17,
+   "value": 59000000.0,
    "market": "otc"
   },
   {
    "code": "6669",
    "name": "緯穎",
-   "pct": 5.83,
-   "value": 7182555000.0,
+   "pct": 8.41,
+   "value": 11296200000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3036",
+   "name": "文曄",
+   "pct": 8.33,
+   "value": 4443367500.0,
+   "market": "tse"
+  },
+  {
+   "code": "3702",
+   "name": "大聯大",
+   "pct": 8.23,
+   "value": 4207521000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2105",
+   "name": "正新",
+   "pct": 8.12,
+   "value": 1482644800.0,
+   "market": "tse"
+  },
+  {
+   "code": "5388",
+   "name": "中磊",
+   "pct": 7.35,
+   "value": 8437413000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2464",
+   "name": "盟立",
+   "pct": 7.1,
+   "value": 8049704000.0,
+   "market": "tse"
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "pct": 7.05,
+   "value": 4005855000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2301",
+   "name": "光寶科",
+   "pct": 6.97,
+   "value": 3813240000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3443",
+   "name": "創意",
+   "pct": 6.88,
+   "value": 10402230000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2388",
+   "name": "威盛",
+   "pct": 6.84,
+   "value": 155795400.0,
+   "market": "tse"
+  },
+  {
+   "code": "3221",
+   "name": "台嘉碩",
+   "pct": 6.84,
+   "value": 135011800.00000003,
+   "market": "otc"
+  },
+  {
+   "code": "6805",
+   "name": "富世達",
+   "pct": 6.67,
+   "value": 1824000000.0,
    "market": "tse"
   },
   {
    "code": "6890",
    "name": "來億-KY",
-   "pct": 4.44,
-   "value": 276947500.0,
+   "pct": 6.67,
+   "value": 352200000.0,
+   "market": "tse"
+  },
+  {
+   "code": "9802",
+   "name": "鈺齊-KY",
+   "pct": 6.48,
+   "value": 97842000.0,
+   "market": "tse"
+  },
+  {
+   "code": "7856",
+   "name": "漢測",
+   "pct": 6.45,
+   "value": 344520000.0,
+   "market": "otc"
+  },
+  {
+   "code": "2345",
+   "name": "智邦",
+   "pct": 6.35,
+   "value": 7091400000.0,
+   "market": "tse"
+  },
+  {
+   "code": "7710",
+   "name": "東擎科技",
+   "pct": 6.11,
+   "value": 123432000.0,
+   "market": "tse"
+  },
+  {
+   "code": "8932",
+   "name": "智通*",
+   "pct": 6.09,
+   "value": 112067500.0,
+   "market": "otc"
+  },
+  {
+   "code": "8076",
+   "name": "伍豐",
+   "pct": 5.93,
+   "value": 67979400.00000001,
+   "market": "otc"
+  },
+  {
+   "code": "2059",
+   "name": "川湖",
+   "pct": 5.84,
+   "value": 1629875000.0,
+   "market": "tse"
+  },
+  {
+   "code": "7861",
+   "name": "貝爾威勒",
+   "pct": 5.77,
+   "value": 174240000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6620",
+   "name": "漢達",
+   "pct": 5.76,
+   "value": 141884800.0,
+   "market": "otc"
+  },
+  {
+   "code": "2474",
+   "name": "可成",
+   "pct": 5.53,
+   "value": 1013527500.0,
+   "market": "tse"
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "pct": 5.45,
+   "value": 17519469000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2466",
+   "name": "冠西電",
+   "pct": 5.34,
+   "value": 667220000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "pct": 5.28,
+   "value": 4994583000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2061",
+   "name": "風青",
+   "pct": 5.2,
+   "value": 58422000.0,
+   "market": "otc"
+  },
+  {
+   "code": "2383",
+   "name": "台光電",
+   "pct": 5.18,
+   "value": 10562500000.0,
+   "market": "tse"
+  },
+  {
+   "code": "4927",
+   "name": "泰鼎-KY",
+   "pct": 5.03,
+   "value": 101703000.0,
+   "market": "tse"
+  },
+  {
+   "code": "7822",
+   "name": "倍利科",
+   "pct": 5.0,
+   "value": 54600000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6209",
+   "name": "今國光",
+   "pct": 4.99,
+   "value": 110136100.0,
+   "market": "tse"
+  },
+  {
+   "code": "3680",
+   "name": "家登",
+   "pct": 4.97,
+   "value": 319960000.0,
+   "market": "otc"
+  },
+  {
+   "code": "8155",
+   "name": "博智",
+   "pct": 4.97,
+   "value": 87967500.0,
+   "market": "otc"
+  },
+  {
+   "code": "8234",
+   "name": "新漢",
+   "pct": 4.93,
+   "value": 1345430000.0,
+   "market": "otc"
+  },
+  {
+   "code": "7828",
+   "name": "創新服務",
+   "pct": 4.91,
+   "value": 92825000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6715",
+   "name": "嘉基",
+   "pct": 4.79,
+   "value": 210738000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2851",
+   "name": "中再保",
+   "pct": 4.77,
+   "value": 398672800.0,
+   "market": "tse"
+  },
+  {
+   "code": "3324",
+   "name": "雙鴻",
+   "pct": 4.74,
+   "value": 3826335000.0,
+   "market": "otc"
+  },
+  {
+   "code": "3030",
+   "name": "德律",
+   "pct": 4.65,
+   "value": 193670000.0,
+   "market": "tse"
+  },
+  {
+   "code": "4763",
+   "name": "材料*-KY",
+   "pct": 4.63,
+   "value": 346850000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2308",
+   "name": "台達電",
+   "pct": 4.55,
+   "value": 9406080000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6957",
+   "name": "裕慶-KY",
+   "pct": 4.54,
+   "value": 116633000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6215",
+   "name": "和椿",
+   "pct": 4.5,
+   "value": 188254000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3090",
+   "name": "日電貿",
+   "pct": 4.42,
+   "value": 181956000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6416",
+   "name": "瑞祺電通",
+   "pct": 4.42,
+   "value": 2787750000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2313",
+   "name": "華通",
+   "pct": 4.39,
+   "value": 9901752000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2597",
+   "name": "潤弘",
+   "pct": 4.39,
+   "value": 209474000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2368",
+   "name": "金像電",
+   "pct": 4.26,
+   "value": 5463936000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3693",
+   "name": "營邦",
+   "pct": 4.14,
+   "value": 232035000.0,
+   "market": "otc"
+  },
+  {
+   "code": "4960",
+   "name": "誠美材",
+   "pct": 4.13,
+   "value": 93800849.99999999,
+   "market": "tse"
+  },
+  {
+   "code": "6753",
+   "name": "龍德造船",
+   "pct": 4.1,
+   "value": 142240000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2049",
+   "name": "上銀",
+   "pct": 4.09,
+   "value": 9523624500.0,
+   "market": "tse"
+  },
+  {
+   "code": "6933",
+   "name": "AMAX-KY",
+   "pct": 4.05,
+   "value": 131070000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6213",
+   "name": "聯茂",
+   "pct": 3.95,
+   "value": 7618620000.0,
+   "market": "tse"
+  },
+  {
+   "code": "5439",
+   "name": "高技",
+   "pct": 3.85,
+   "value": 90405000.0,
+   "market": "otc"
+  },
+  {
+   "code": "3026",
+   "name": "禾伸堂",
+   "pct": 3.81,
+   "value": 2088649000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6547",
+   "name": "高端疫苗",
+   "pct": 3.71,
+   "value": 84911700.0,
+   "market": "otc"
+  },
+  {
+   "code": "6944",
+   "name": "兆聯實業",
+   "pct": 3.68,
+   "value": 76960000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3105",
+   "name": "穩懋",
+   "pct": 3.67,
+   "value": 20670204000.0,
+   "market": "otc"
+  },
+  {
+   "code": "3264",
+   "name": "欣銓",
+   "pct": 3.57,
+   "value": 798805000.0,
+   "market": "otc"
+  },
+  {
+   "code": "1519",
+   "name": "華城",
+   "pct": 3.56,
+   "value": 1211002000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3645",
+   "name": "達邁",
+   "pct": 3.56,
+   "value": 89694000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3374",
+   "name": "精材",
+   "pct": 3.54,
+   "value": 1214419500.0,
+   "market": "otc"
+  },
+  {
+   "code": "6672",
+   "name": "騰輝電子-KY",
+   "pct": 3.48,
+   "value": 1069062500.0,
+   "market": "tse"
+  },
+  {
+   "code": "8039",
+   "name": "台虹",
+   "pct": 3.43,
+   "value": 502485000.0,
    "market": "tse"
   },
   {
    "code": "1101",
    "name": "台泥",
-   "pct": 3.62,
-   "value": 448407900.0,
+   "pct": 3.41,
+   "value": 520405000.0,
    "market": "tse"
   },
   {
-   "code": "5536",
-   "name": "聖暉*",
-   "pct": 2.75,
-   "value": 182922000.0,
-   "market": "otc"
+   "code": "4919",
+   "name": "新唐",
+   "pct": 3.4,
+   "value": 3150009000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2880",
+   "name": "華南金",
+   "pct": 3.39,
+   "value": 5799386050.0,
+   "market": "tse"
   },
   {
    "code": "6426",
    "name": "統新",
-   "pct": 2.7,
-   "value": 497458000.0,
+   "pct": 3.33,
+   "value": 545954500.0,
    "market": "tse"
   },
   {
-   "code": "3711",
-   "name": "日月光投控",
-   "pct": 2.52,
-   "value": 5582712000.0,
+   "code": "8046",
+   "name": "南電",
+   "pct": 3.26,
+   "value": 10253283000.0,
    "market": "tse"
   },
   {
-   "code": "8111",
-   "name": "立碁",
-   "pct": 2.42,
-   "value": 50598600.00000001,
+   "code": "8299",
+   "name": "群聯",
+   "pct": 3.21,
+   "value": 3163650000.0,
    "market": "otc"
   },
   {
-   "code": "6147",
-   "name": "頎邦",
-   "pct": 2.33,
-   "value": 1442423500.0,
-   "market": "otc"
+   "code": "3010",
+   "name": "華立",
+   "pct": 3.2,
+   "value": 131532000.0,
+   "market": "tse"
   },
   {
-   "code": "2393",
-   "name": "億光",
-   "pct": 2.2,
-   "value": 50712299.99999999,
+   "code": "4540",
+   "name": "全球傳動",
+   "pct": 3.18,
+   "value": 1002840599.9999999,
    "market": "tse"
+  },
+  {
+   "code": "6196",
+   "name": "帆宣",
+   "pct": 3.15,
+   "value": 214396000.0,
+   "market": "tse"
+  },
+  {
+   "code": "8358",
+   "name": "金居",
+   "pct": 2.97,
+   "value": 1638450000.0,
+   "market": "otc"
   },
   {
    "code": "2254",
    "name": "巨鎧精密-創",
-   "pct": 1.82,
-   "value": 385857000.0,
+   "pct": 2.92,
+   "value": 444573000.0,
    "market": "tse"
   },
   {
-   "code": "2451",
-   "name": "創見",
-   "pct": 1.72,
-   "value": 1986846500.0,
+   "code": "3706",
+   "name": "神達",
+   "pct": 2.88,
+   "value": 1362314000.0,
    "market": "tse"
   },
   {
-   "code": "5483",
-   "name": "中美晶",
-   "pct": 1.39,
-   "value": 231345000.0,
+   "code": "3265",
+   "name": "台星科",
+   "pct": 2.8,
+   "value": 63910000.0,
    "market": "otc"
   },
   {
-   "code": "6199",
-   "name": "天品",
-   "pct": 1.33,
-   "value": 1780110000.0,
-   "market": "otc"
-  },
-  {
-   "code": "3211",
-   "name": "順達",
-   "pct": 1.02,
-   "value": 322048000.0,
-   "market": "otc"
-  },
-  {
-   "code": "5871",
-   "name": "中租-KY",
-   "pct": 0.96,
-   "value": 230469199.99999997,
+   "code": "2360",
+   "name": "致茂",
+   "pct": 2.76,
+   "value": 1956966000.0,
    "market": "tse"
   },
   {
-   "code": "0056",
-   "name": "元大高股息",
-   "pct": 0.86,
-   "value": 815149200.0000001,
+   "code": "3532",
+   "name": "台勝科",
+   "pct": 2.76,
+   "value": 305040000.0,
    "market": "tse"
   },
   {
-   "code": "4953",
-   "name": "緯致",
-   "pct": 0.84,
-   "value": 77120000.0,
-   "market": "otc"
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "pct": 0.69,
-   "value": 274166000.0,
-   "market": "tse"
-  },
-  {
-   "code": "2812",
-   "name": "台中銀",
-   "pct": 0.67,
-   "value": 52517799.99999999,
-   "market": "tse"
-  },
-  {
-   "code": "8086",
-   "name": "宏捷科",
-   "pct": 0.6,
-   "value": 155449000.0,
-   "market": "otc"
-  },
-  {
-   "code": "2353",
-   "name": "宏碁",
-   "pct": 0.52,
-   "value": 134585250.0,
-   "market": "tse"
-  },
-  {
-   "code": "4958",
-   "name": "臻鼎-KY",
-   "pct": 0.19,
-   "value": 4368879000.0,
-   "market": "tse"
-  },
-  {
-   "code": "6472",
-   "name": "保瑞",
-   "pct": 0.13,
-   "value": 1217702500.0,
+   "code": "2855",
+   "name": "統一證",
+   "pct": 2.75,
+   "value": 65445399.99999999,
    "market": "tse"
   }
  ],
  "bottom100": [
   {
-   "code": "6140",
-   "name": "訊達",
-   "pct": -9.87,
-   "value": 312606000.0,
+   "code": "6697",
+   "name": "東捷資訊",
+   "pct": -10.0,
+   "value": 485897399.99999994,
    "market": "otc"
+  },
+  {
+   "code": "7767",
+   "name": "仁大資訊",
+   "pct": -10.0,
+   "value": 569721600.0000001,
+   "market": "otc"
+  },
+  {
+   "code": "6263",
+   "name": "普萊德",
+   "pct": -9.94,
+   "value": 906141000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6910",
+   "name": "德鴻",
+   "pct": -9.94,
+   "value": 81124700.0,
+   "market": "otc"
+  },
+  {
+   "code": "7714",
+   "name": "創泓科技",
+   "pct": -9.93,
+   "value": 1078490000.0,
+   "market": "otc"
+  },
+  {
+   "code": "5203",
+   "name": "訊連",
+   "pct": -9.87,
+   "value": 312465600.0,
+   "market": "tse"
   },
   {
    "code": "5274",
    "name": "信驊",
-   "pct": -8.47,
-   "value": 6794280000.0,
+   "pct": -9.13,
+   "value": 7517350000.0,
    "market": "otc"
+  },
+  {
+   "code": "6550",
+   "name": "北極星藥業-KY",
+   "pct": -8.85,
+   "value": 123501150.00000001,
+   "market": "tse"
+  },
+  {
+   "code": "6148",
+   "name": "驊宏資",
+   "pct": -8.76,
+   "value": 783972000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6140",
+   "name": "訊達",
+   "pct": -8.44,
+   "value": 343040000.0,
+   "market": "otc"
+  },
+  {
+   "code": "2485",
+   "name": "兆赫",
+   "pct": -7.76,
+   "value": 788624999.9999999,
+   "market": "tse"
+  },
+  {
+   "code": "6590",
+   "name": "普鴻",
+   "pct": -7.68,
+   "value": 113670000.0,
+   "market": "otc"
+  },
+  {
+   "code": "4583",
+   "name": "台灣精銳",
+   "pct": -7.66,
+   "value": 570447000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2471",
+   "name": "資通",
+   "pct": -7.55,
+   "value": 1456274900.0,
+   "market": "tse"
+  },
+  {
+   "code": "5403",
+   "name": "中菲",
+   "pct": -7.34,
+   "value": 82921000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6183",
+   "name": "關貿",
+   "pct": -7.03,
+   "value": 512414000.0,
+   "market": "tse"
+  },
+  {
+   "code": "4968",
+   "name": "立積",
+   "pct": -6.45,
+   "value": 222297600.0,
+   "market": "tse"
+  },
+  {
+   "code": "6418",
+   "name": "詠昇",
+   "pct": -6.15,
+   "value": 53487850.0,
+   "market": "otc"
+  },
+  {
+   "code": "6752",
+   "name": "叡揚",
+   "pct": -6.09,
+   "value": 598670000.0,
+   "market": "otc"
+  },
+  {
+   "code": "3694",
+   "name": "海華",
+   "pct": -5.72,
+   "value": 141750000.0,
+   "market": "tse"
   },
   {
    "code": "6221",
    "name": "晉泰",
    "pct": -5.23,
-   "value": 187399800.00000003,
+   "value": 216965100.0,
    "market": "otc"
   },
   {
-   "code": "3558",
-   "name": "神準",
-   "pct": -3.42,
-   "value": 224663000.0,
+   "code": "8478",
+   "name": "東哥遊艇",
+   "pct": -5.18,
+   "value": 76993000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2468",
+   "name": "華經",
+   "pct": -5.14,
+   "value": 1187696800.0,
+   "market": "tse"
+  },
+  {
+   "code": "6690",
+   "name": "安碁資訊",
+   "pct": -5.05,
+   "value": 3631032000.0,
    "market": "otc"
   },
   {
    "code": "6614",
    "name": "資拓宏宇",
-   "pct": -2.81,
-   "value": 204263000.0,
+   "pct": -4.92,
+   "value": 234343200.0,
    "market": "tse"
+  },
+  {
+   "code": "5490",
+   "name": "同亨",
+   "pct": -4.74,
+   "value": 827346200.0000001,
+   "market": "otc"
+  },
+  {
+   "code": "6834",
+   "name": "天二科技",
+   "pct": -4.65,
+   "value": 258436600.0,
+   "market": "tse"
+  },
+  {
+   "code": "6277",
+   "name": "宏正",
+   "pct": -4.47,
+   "value": 87614800.0,
+   "market": "tse"
+  },
+  {
+   "code": "3081",
+   "name": "聯亞",
+   "pct": -4.46,
+   "value": 6410865000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6409",
+   "name": "旭隼",
+   "pct": -4.33,
+   "value": 239630000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2453",
+   "name": "凌群",
+   "pct": -4.32,
+   "value": 189534000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2323",
+   "name": "中環",
+   "pct": -3.98,
+   "value": 228403350.0,
+   "market": "tse"
+  },
+  {
+   "code": "6112",
+   "name": "邁達特",
+   "pct": -3.95,
+   "value": 251794400.0,
+   "market": "tse"
+  },
+  {
+   "code": "6245",
+   "name": "立端",
+   "pct": -3.87,
+   "value": 3211397000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6423",
+   "name": "億而得",
+   "pct": -3.75,
+   "value": 368445000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6526",
+   "name": "達發",
+   "pct": -3.65,
+   "value": 2546804000.0,
+   "market": "tse"
+  },
+  {
+   "code": "4961",
+   "name": "天鈺",
+   "pct": -3.44,
+   "value": 117165000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2413",
+   "name": "環科",
+   "pct": -3.42,
+   "value": 175728000.0,
+   "market": "tse"
+  },
+  {
+   "code": "4979",
+   "name": "華星光",
+   "pct": -3.41,
+   "value": 3017642000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6584",
+   "name": "南俊國際",
+   "pct": -3.38,
+   "value": 394108000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6548",
+   "name": "長科*",
+   "pct": -3.33,
+   "value": 83624400.00000001,
+   "market": "otc"
+  },
+  {
+   "code": "4908",
+   "name": "前鼎",
+   "pct": -3.25,
+   "value": 124712000.0,
+   "market": "otc"
+  },
+  {
+   "code": "3441",
+   "name": "聯一光",
+   "pct": -3.11,
+   "value": 241032000.0,
+   "market": "otc"
+  },
+  {
+   "code": "2379",
+   "name": "瑞昱",
+   "pct": -3.04,
+   "value": 5995920000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3051",
+   "name": "力特",
+   "pct": -3.04,
+   "value": 209380800.0,
+   "market": "tse"
+  },
+  {
+   "code": "3529",
+   "name": "力旺",
+   "pct": -3.04,
+   "value": 7563870000.0,
+   "market": "otc"
+  },
+  {
+   "code": "2221",
+   "name": "大甲",
+   "pct": -3.03,
+   "value": 313712000.0,
+   "market": "otc"
+  },
+  {
+   "code": "4561",
+   "name": "健椿",
+   "pct": -3.02,
+   "value": 345165500.0,
+   "market": "otc"
+  },
+  {
+   "code": "7751",
+   "name": "竑騰",
+   "pct": -3.01,
+   "value": 121068000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6152",
+   "name": "百一",
+   "pct": -2.89,
+   "value": 85075200.0,
+   "market": "tse"
+  },
+  {
+   "code": "3691",
+   "name": "碩禾",
+   "pct": -2.88,
+   "value": 153518000.0,
+   "market": "otc"
+  },
+  {
+   "code": "8050",
+   "name": "廣積",
+   "pct": -2.82,
+   "value": 1166514000.0,
+   "market": "otc"
   },
   {
    "code": "2645",
    "name": "長榮航太",
-   "pct": -2.53,
-   "value": 332599500.0,
+   "pct": -2.81,
+   "value": 394267000.0,
    "market": "tse"
+  },
+  {
+   "code": "3055",
+   "name": "蔚華科",
+   "pct": -2.67,
+   "value": 70579400.0,
+   "market": "tse"
+  },
+  {
+   "code": "3605",
+   "name": "宏致",
+   "pct": -2.6,
+   "value": 704743900.0,
+   "market": "tse"
+  },
+  {
+   "code": "2426",
+   "name": "鼎元",
+   "pct": -2.58,
+   "value": 324667199.99999994,
+   "market": "tse"
+  },
+  {
+   "code": "6925",
+   "name": "意藍",
+   "pct": -2.55,
+   "value": 804477000.0,
+   "market": "otc"
+  },
+  {
+   "code": "5289",
+   "name": "宜鼎",
+   "pct": -2.4,
+   "value": 1544700000.0,
+   "market": "otc"
+  },
+  {
+   "code": "2408",
+   "name": "南亞科",
+   "pct": -2.35,
+   "value": 13049370000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6510",
+   "name": "精測",
+   "pct": -2.33,
+   "value": 2391900000.0,
+   "market": "otc"
+  },
+  {
+   "code": "9921",
+   "name": "巨大",
+   "pct": -2.32,
+   "value": 80752500.0,
+   "market": "tse"
+  },
+  {
+   "code": "6150",
+   "name": "撼訊",
+   "pct": -2.25,
+   "value": 181890900.0,
+   "market": "otc"
+  },
+  {
+   "code": "6751",
+   "name": "智聯服務",
+   "pct": -2.25,
+   "value": 324783199.99999994,
+   "market": "otc"
+  },
+  {
+   "code": "4743",
+   "name": "合一",
+   "pct": -2.19,
+   "value": 129350200.0,
+   "market": "otc"
+  },
+  {
+   "code": "3704",
+   "name": "合勤控",
+   "pct": -2.15,
+   "value": 2151241600.0,
+   "market": "tse"
+  },
+  {
+   "code": "7547",
+   "name": "碩網",
+   "pct": -2.14,
+   "value": 426831000.0,
+   "market": "otc"
+  },
+  {
+   "code": "3714",
+   "name": "富采",
+   "pct": -2.1,
+   "value": 92903800.0,
+   "market": "tse"
+  },
+  {
+   "code": "6467",
+   "name": "泰合",
+   "pct": -2.0,
+   "value": 54022500.0,
+   "market": "tse"
+  },
+  {
+   "code": "3147",
+   "name": "大綜",
+   "pct": -1.99,
+   "value": 693073000.0,
+   "market": "otc"
+  },
+  {
+   "code": "6163",
+   "name": "華電網",
+   "pct": -1.94,
+   "value": 234191400.0,
+   "market": "otc"
   },
   {
    "code": "1815",
    "name": "富喬",
-   "pct": -2.26,
-   "value": 4241668000.0,
+   "pct": -1.92,
+   "value": 4715454700.0,
    "market": "otc"
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "pct": -1.9,
+   "value": 4942376100.0,
+   "market": "tse"
+  },
+  {
+   "code": "4916",
+   "name": "事欣科",
+   "pct": -1.88,
+   "value": 1241878000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3701",
+   "name": "大眾控",
+   "pct": -1.87,
+   "value": 135035700.0,
+   "market": "tse"
+  },
+  {
+   "code": "7799",
+   "name": "禾榮科",
+   "pct": -1.87,
+   "value": 231268500.0,
+   "market": "tse"
+  },
+  {
+   "code": "2458",
+   "name": "義隆",
+   "pct": -1.86,
+   "value": 257525500.0,
+   "market": "tse"
+  },
+  {
+   "code": "5258",
+   "name": "虹堡",
+   "pct": -1.85,
+   "value": 139969200.0,
+   "market": "tse"
+  },
+  {
+   "code": "6902",
+   "name": "GOGOLOOK",
+   "pct": -1.84,
+   "value": 124956000.0,
+   "market": "tse"
+  },
+  {
+   "code": "8033",
+   "name": "雷虎",
+   "pct": -1.83,
+   "value": 638778000.0,
+   "market": "tse"
+  },
+  {
+   "code": "5269",
+   "name": "祥碩",
+   "pct": -1.82,
+   "value": 1780780000.0,
+   "market": "tse"
+  },
+  {
+   "code": "8454",
+   "name": "富邦媒",
+   "pct": -1.8,
+   "value": 105317000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3234",
+   "name": "光環",
+   "pct": -1.79,
+   "value": 225241500.0,
+   "market": "otc"
+  },
+  {
+   "code": "3661",
+   "name": "世芯-KY",
+   "pct": -1.79,
+   "value": 14342625000.0,
+   "market": "tse"
+  },
+  {
+   "code": "3023",
+   "name": "信邦",
+   "pct": -1.75,
+   "value": 1831002000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6719",
+   "name": "力智",
+   "pct": -1.69,
+   "value": 66833500.0,
+   "market": "tse"
+  },
+  {
+   "code": "6414",
+   "name": "樺漢",
+   "pct": -1.62,
+   "value": 466012500.0,
+   "market": "tse"
+  },
+  {
+   "code": "6451",
+   "name": "訊芯-KY",
+   "pct": -1.62,
+   "value": 163436000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2419",
+   "name": "仲琦",
+   "pct": -1.6,
+   "value": 68748849.99999999,
+   "market": "tse"
+  },
+  {
+   "code": "7750",
+   "name": "新代",
+   "pct": -1.55,
+   "value": 1950930000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6670",
+   "name": "復盛應用",
+   "pct": -1.53,
+   "value": 66410000.0,
+   "market": "tse"
+  },
+  {
+   "code": "2352",
+   "name": "佳世達",
+   "pct": -1.45,
+   "value": 71640250.0,
+   "market": "tse"
+  },
+  {
+   "code": "2634",
+   "name": "漢翔",
+   "pct": -1.41,
+   "value": 470566800.0,
+   "market": "tse"
   },
   {
    "code": "2409",
    "name": "友達",
-   "pct": -2.09,
-   "value": 1388079100.0,
+   "pct": -1.4,
+   "value": 1654638800.0,
    "market": "tse"
   },
   {
-   "code": "6811",
-   "name": "宏碁資訊",
-   "pct": -1.96,
-   "value": 571783500.0,
+   "code": "6231",
+   "name": "系微",
+   "pct": -1.4,
+   "value": 881216000.0,
    "market": "otc"
   },
   {
-   "code": "6214",
-   "name": "精誠",
-   "pct": -1.28,
-   "value": 1663904000.0,
+   "code": "2465",
+   "name": "麗臺",
+   "pct": -1.27,
+   "value": 493619000.00000006,
    "market": "tse"
   },
   {
-   "code": "2395",
-   "name": "研華",
-   "pct": -0.98,
-   "value": 2498720000.0,
+   "code": "6770",
+   "name": "力積電",
+   "pct": -1.27,
+   "value": 2048868000.0,
    "market": "tse"
   },
   {
-   "code": "3596",
-   "name": "智易",
-   "pct": -0.96,
-   "value": 2986382000.0,
+   "code": "6285",
+   "name": "啟碁",
+   "pct": -1.24,
+   "value": 12008363000.0,
    "market": "tse"
   },
   {
-   "code": "6841",
-   "name": "長佳智能",
-   "pct": -0.75,
-   "value": 82945000.0,
+   "code": "6898",
+   "name": "程曦資訊",
+   "pct": -1.23,
+   "value": 72560000.0,
    "market": "otc"
+  },
+  {
+   "code": "6271",
+   "name": "同欣電",
+   "pct": -1.22,
+   "value": 624786000.0,
+   "market": "tse"
+  },
+  {
+   "code": "6206",
+   "name": "飛捷",
+   "pct": -1.2,
+   "value": 73308000.0,
+   "market": "tse"
   }
  ]
 }
