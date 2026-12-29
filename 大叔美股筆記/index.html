@@ -560,7 +560,7 @@ body {
   <div class="drawer-title">目錄</div>
   <a class="drawer-item" href="#section-buy" onclick="closeDrawer()">
     個股建議
-    <span class="drawer-badge">47 檔</span>
+    <span class="drawer-badge">45 檔</span>
   </a>
   <a class="drawer-item" href="#section-research" onclick="closeDrawer()">
     產業研究
@@ -587,7 +587,7 @@ body {
     </svg>
     <input id="stock-search" class="search-input" type="text" placeholder="搜尋 ABBV / 設備 / HBM">
   </div>
-  <span class="updated-chip mono">2026-05-28 – 2026-12-27 · 更新 2026-12-28 16:00</span>
+  <span class="updated-chip mono">2026-05-28 – 2026-12-29 · 更新 2026-12-29 16:02</span>
   <a href="../" class="back-link">← 回總覽</a>
 </header>
 
@@ -595,16 +595,36 @@ body {
 
 <section class="section">
     <div class="section-title">板塊訊號</div>
-    <div class="signals-row"><div class="sig-chip sig-neutral">
+    <div class="signals-row"><div class="sig-chip sig-bear">
+        <div class="sig-etf mono">SOXX</div>
+        <div class="sig-name">費城半導體 ETF</div>
+        <div class="sig-dir">↓ 弱勢</div>
+        <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">MU</span></div>
+      </div><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">ITA</div>
+        <div class="sig-name">美國航太國防 ETF</div>
+        <div class="sig-dir">↑ 強勢</div>
+        
+      </div><div class="sig-chip sig-neutral">
+        <div class="sig-etf mono">USO</div>
+        <div class="sig-name">原油 ETF</div>
+        <div class="sig-dir">→ 中性</div>
+        
+      </div><div class="sig-chip sig-neutral">
+        <div class="sig-etf mono">GLD</div>
+        <div class="sig-name">黃金 ETF</div>
+        <div class="sig-dir">→ 中性</div>
+        
+      </div><div class="sig-chip sig-bull">
+        <div class="sig-etf mono">SMH</div>
+        <div class="sig-name">半導體 ETF</div>
+        <div class="sig-dir">↑ 強勢</div>
+        <div class="sig-related"><span class="rel-tick mono">MU</span><span class="rel-tick mono">TSM</span><span class="rel-tick mono">AMAT</span></div>
+      </div><div class="sig-chip sig-neutral">
         <div class="sig-etf mono">SPYM</div>
         <div class="sig-name">標普500指數ETF（川普帳戶指定標的）</div>
         <div class="sig-dir">→ 中性</div>
         
-      </div><div class="sig-chip sig-bear">
-        <div class="sig-etf mono">SOXX</div>
-        <div class="sig-name">費城半導體ETF</div>
-        <div class="sig-dir">↓ 弱勢</div>
-        <div class="sig-related"><span class="rel-tick mono">NVDA</span><span class="rel-tick mono">AMD</span><span class="rel-tick mono">AVGO</span><span class="rel-tick mono">MU</span></div>
       </div><div class="sig-chip sig-neutral">
         <div class="sig-etf mono">QQQ</div>
         <div class="sig-name">Nasdaq 100 ETF</div>
@@ -665,11 +685,6 @@ body {
         <div class="sig-name">科技</div>
         <div class="sig-dir">↓ 弱勢</div>
         <div class="sig-related"><span class="rel-tick mono">MSFT</span><span class="rel-tick mono">AAPL</span></div>
-      </div><div class="sig-chip sig-bear">
-        <div class="sig-etf mono">GLD</div>
-        <div class="sig-name">黃金</div>
-        <div class="sig-dir">↓ 弱勢</div>
-        
       </div><div class="sig-chip sig-bull">
         <div class="sig-etf mono">VTV</div>
         <div class="sig-name">價值股</div>
@@ -680,11 +695,6 @@ body {
         <div class="sig-name">成長股</div>
         <div class="sig-dir">→ 中性</div>
         
-      </div><div class="sig-chip sig-bear">
-        <div class="sig-etf mono">SMH</div>
-        <div class="sig-name">半導體設備ETF</div>
-        <div class="sig-dir">↓ 弱勢</div>
-        <div class="sig-related"><span class="rel-tick mono">AMAT</span><span class="rel-tick mono">LRCX</span><span class="rel-tick mono">KLAC</span><span class="rel-tick mono">ENTG</span></div>
       </div><div class="sig-chip sig-bull">
         <div class="sig-etf mono">MU</div>
         <div class="sig-name">記憶體板塊（以美光為代表）</div>
@@ -790,11 +800,6 @@ body {
         <div class="sig-name">道瓊ETF</div>
         <div class="sig-dir">↑ 強勢</div>
         
-      </div><div class="sig-chip sig-bull">
-        <div class="sig-etf mono">ITA</div>
-        <div class="sig-name">美國國防航太ETF</div>
-        <div class="sig-dir">↑ 強勢</div>
-        <div class="sig-related"><span class="rel-tick mono">ONDS</span></div>
       </div><div class="sig-chip sig-neutral">
         <div class="sig-etf mono">ROBO</div>
         <div class="sig-name">全球機器人與自動化ETF</div>
@@ -865,11 +870,6 @@ body {
         <div class="sig-name">白銀 ETF</div>
         <div class="sig-dir">↑ 強勢</div>
         
-      </div><div class="sig-chip sig-neutral">
-        <div class="sig-etf mono">USO</div>
-        <div class="sig-name">原油 ETF</div>
-        <div class="sig-dir">→ 中性</div>
-        
       </div><div class="sig-chip sig-bull">
         <div class="sig-etf mono">SHY</div>
         <div class="sig-name">短期美債 ETF</div>
@@ -913,379 +913,8 @@ body {
       </div></div>
   </section>
 <section class="section" id="section-buy">
-    <div class="section-title">建議買入（47 檔）</div>
-    <details class="stock-group" data-label="標普守200日線關鍵週＋晶片管制法案催化" data-themes="標普500能否連守200日線確認底部 晶片管制法案1/1簽署細則與中國反制範圍 Fed 12月會議紀要升息路徑表態 SB Energy暫停IPO對AI融資環境的連鎖影響 高收益債利差3.55%是否守穩於4%警戒線之下 12/31選擇權到期放大半導體與成長股波動 2027年AI現金流轉換能力成選股分水嶺">
-      <summary class="group-header">
-        <div class="group-summary-left">
-          <span class="group-label">標普守200日線關鍵週＋晶片管制法案催化</span>
-          <div class="group-tickers"><span class="grp-tick mono">MU</span></div>
-        </div>
-        <div class="group-meta">
-          <span class="group-date mono">2026-12-27</span>
-          <span class="group-count">1 檔</span>
-        </div>
-      </summary>
-      <div class="group-body"><div class="card buy" data-ticker="MU" data-name="美光科技">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">MU</span>
-          <span class="stock-name">美光科技</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-12-27</span>
-          <span class="badge badge-green">買入</span>
-        </div>
-      </div>
-      
-      <p class="stock-logic">大叔目前持有，12/24收760.19美元，落在財報分析設定760至1,020美元分批區最下緣。記憶體循環終點已被三大外資標注時間點，需特別注意獲利調整時機。</p>
-      <div class="price-row"><span class="price-chip"><span class="chip-label">進場</span>760至1,020美元分批區，現處最下緣</span></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（MU）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:MU","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（47 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-27</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261227" target="_blank" class="art-link">週報導讀：20261227下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔目前持有，12/24收760.19美元，落在財報分析設定760至1,020美元分批區最下緣。記憶體循環終點已被三大外資標注時間點，需特別注意獲利調整時機。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">760至1,020美元分批區，現處最下緣</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">三大外資已為記憶體循環終點標上時間點，何時獲利調整需特別留意</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-23</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20-ea9" target="_blank" class="art-link">《美國貿易管制 2.0》的續篇：當美國開始限制設備維修與零組件，中國手中的晶圓廠還能運轉多久？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">若長鑫存儲因設備維修與零組件限制被迫延後擴產，2027-2028年DRAM新增供給壓力可能低於預期，對美光構成潛在利多。但需同時考量中國是否重新加強對美光的反制措施。需待實際擴產延後數據確認。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-23</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20-d51" target="_blank" class="art-link">【精簡版】《美國貿易管制 2.0》的續篇：當美國開始限制設備維修與零組件，中國手中的晶圓廠還能運轉多 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">若長鑫與長江存儲因管制延後擴產，2027–2028 年供給低於預期，美光潛在受惠。但需關注中國是否再度發動反制，以及全球需求能否維持成長。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-21</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/2027-e64" target="_blank" class="art-link">美股大反攻：熊市反彈，還是新一輪多頭的起點？聖誕節前，我們該如何布局 2027 年？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">FY2027Q1營收636億年增366%，Q2指引665–695億均超預期，但週五股價跌6.2%。市場擔憂營收季增率由17%放緩至7%，加上出口許可與客戶融資不確定性。需觀察記憶體週期是否觸及高峰。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">財報強勁但股價反跌</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-19</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/mu-fy2027" target="_blank" class="art-link">美光科技 $MU FY2027 第一季財報分析 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">反向DCF顯示市場已定價長期獲利回落至高峰四成，加權期望價值約1091美元較現價高約38%。2027年HBM價量已定、約80%出貨有合約承諾、520億美元回購授權提供支撐。高峰獲利若比市場預期多維持一至兩年，即為主要上檔來源。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">760美元以下為積極布局區；760至1020美元分批布局，現價791.80美元在分批布局區下緣</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">若回到620美元附近而合約與回購仍在執行，是比現價更佳進場點。減速才剛出現在指引，建議分批而非一次到位。毛利率連續兩季下滑＋DRAM合約價轉跌＋任何一份策略客戶協議重新議價，三者出現兩項則部位降至一半以下。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-13</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261211-e1a" target="_blank" class="art-link">週報導讀：20261211本週資金板塊 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">有庫藏股與財報在後，本週漲4.08%，被市場視為有財報支撐的AI受益股而買回。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章提及庫藏股與財報為近期催化劑</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-11</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-12-fomc" target="_blank" class="art-link">2026 年 12 月 FOMC 判讀 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">利率決議當天上漲約11%，帶動半導體類股反彈，但隔日費城半導體指數重挫4.6%，漲幅恐受壓縮。需觀察AI記憶體需求能否持續兌現，以及融資環境收緊對客戶資本支出的影響。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-06</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">產品線完整，大叔保持倉位持續持有。12/17財報驗證2027年HBM價格與2028年供需，是記憶體族群的關鍵驗證點。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔把本週記憶體大漲視為跌深後反彈，與先前減碼方向一致，MU為例外持續持有。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-04</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/116" target="_blank" class="art-link">高盛升級美光，卻調降目標價 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">高盛族群排序第二，升評至買進。本益比約3.7倍（三年均值約13倍），估值錯殺明顯。2027年逾75%產出已被客戶承諾，HBM以更高價格鎖單。高盛認為當前價位被錯誤定價。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">主要風險為產能時間點錯配：新無塵室2027下半年至2028年陸續開出，恰逢高盛預估DRAM價格下跌約20%的年份。12月17日財報為近期最重要驗證點，重點觀察HBM 2027年價格確認、資本支出指引、管理層對2028年供需說法。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM需求2027年仍吃緊，產品線齊全（HBM/DRAM/NAND），為記憶體核心持股，優於純NAND的SNDK。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">劉德音防線價位附近考慮加倉</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">2027下半年通用DRAM與NAND獲利高峰需注意，不開槓桿，設好停損。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-28</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2027" target="_blank" class="art-link">2027 年的機櫃訂滿了，但買單的人換了 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">記憶體為當前伺服器供應鏈最大瓶頸，擁有強大定價權。DDR5合約價一年漲5.5倍，TrendForce預估伺服器DRAM合約價將漲至2027年下半年。作者列為「相對有利」。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">作者明確表示「對記憶體股的部位不再加碼」，等合約價漲幅放緩訊號更明確；漲幅放緩但未轉跌，股價波動將加大，需注意重複下單風險</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-24</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">追蹤本益比9.6倍、毛利率86.8%，Samsung Securities估計記憶體股價已隱含價格下跌36-46%。NAND供需充足率2027年轉正，2H27有降價壓力；一般DRAM新產能2H27開始出貨，2028年大量貢獻。利多大致反映，宜觀察等待調節後再評估。11/23單日+19.05%。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-24</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">記憶體利多已大致反映，NAND晶圓現貨自10/05起跌14.2%，DRAM合約季漲幅從80%降至約20%，DDR4現貨走弱，2027年供需轉鬆訊號出現最早。建議逐步調節。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">HBM在2027年仍緊，可保留HBM相關部位，但一般DRAM與NAND曝險宜降低。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-22</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261121-b84" target="_blank" class="art-link">週報導讀：20261121本週資金板塊 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">NAND報價轉弱全週跌23.62%，但MU除NAND外還有DRAM與HBM業務，AI所需高頻寬記憶體仍提供另一股需求，與SNDK純NAND曝險不同，影響程度有別。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-18</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-nvda-fy2027-q3" target="_blank" class="art-link">NVIDIA $NVDA FY2027 Q3 財報研究 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">NVIDIA 以 3,900 億美元多年期供應承諾直接為記憶體需求背書，HBM 緊缺，記憶體廠議價地位強，NVIDIA 毛利率從 75% 降至 71%–72% 有相當部分轉移至記憶體廠損益表。財報驗證力最強的供應鏈環節。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">需研究合約價格鎖定方式、HBM 緊缺是否傳導至一般 DRAM 與企業級 SSD，以及長約到期分布。若 FY2028 NVIDIA 需求不如預期，長約將轉為存貨風險。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">週反彈12.80%，週五跌2.52%。HBM需求涵蓋GPU與ASIC，客戶組合較分散。大叔關注採購是否延後或轉移，哪些公司能承接仍在整理中。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-12</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">輝達上季供應承諾 2,790 億美元主要用於採購記憶體，已簽承諾不消失，但新管理層是否延續提前鎖量策略需觀察。屬第二線間接受影響標的，論點受衝擊相對較小。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-09</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai2027" target="_blank" class="art-link">AI需求沒見頂，拆解2027年的恐慌與定價 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">11月5日跌幅達17.5%，記憶體板塊為AI供應鏈中最敏感環節。標準DRAM/NAND有現貨市場與通路庫存，ASP共識分歧（TechInsights vs Gartner差逾5,000億美元）。作者認為記憶體是下行情境中最早反映的環節，2027週期高峰EPS估值需謹慎，不宜看到低P/E就認為便宜。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體目標價</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-08</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">候補名單。需求仍強，但85%以上毛利率代表獲利接近高峰價格，趨勢延續不等於獲利延續，列入候補觀察。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體進場價</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-11" target="_blank" class="art-link"> ✨個股快速掃描 2026-11 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM記憶體龍頭，儲存板塊若只挑一檔首選MU，成本低者繼續持有，作者在850美元已買進，認為上有封頂下有支撐，等待下一爆發。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">820–880美元布局，850美元以下更好</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">成本高（900-1000）者建議部分獲利；週期性仍在，需長約驗證</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-21</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/q4-61-ai" target="_blank" class="art-link">Q4 要季增 61%：野村說 AI 沒有放緩，但數字會先嚇你一跳 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">野村指出記憶體供給吃緊延續至2028年，Agent推論需大量KV cache與高頻寬記憶體，美光為AI記憶體直接受惠者之一。文中明確提及美光為觀察名單中的半導體公司。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">美光參與Anthropic H輪融資，與AI生態系深度綁定</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-08</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai-220" target="_blank" class="art-link">十二比零：聯準會把 AI 寫進通膨帳本 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">作者在美光財報中反覆提及記憶體漲價已從企業端蔓延到消費端，聯準會紀要親自確認這條傳導鏈。核心商品通膨偏高部分歸因AI效應增加、記憶體伺服器零件電子產品漲價。財報季重點觀察毛利率有無被記憶體成本擠壓。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-03</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261003" target="_blank" class="art-link">週報導讀：20261003本週市場結論 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報營收542.3億美元、下季指引中位數615億美元，但MU全週仍跌0.68%。需求與獲利已財報確認，但前兩週記憶體股已先行上漲，好財報不等於估值可無限提高。2027至2028年產能陸續開出後仍看好，但不宜過度重倉。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/mu-fy2026" target="_blank" class="art-link">美光科技 $MU FY2026 第四季財報分析 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">FY2027 營收逐季創高，每週營收動能持續加速；策略客戶協議擴大至 26 份、客戶承諾 320 億美元延伸至 2031 年；HBM 2027 年合約大幅調漲將於 FQ2 起反映 CMBU 毛利率補漲；資料中心 SSD 季營收近百億美元；12 月 9 日後大規模回購為額外催化劑；淨現金（扣押金後）554 億美元，資產負債表為歷史最強階段。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">$820–$880 積極加碼；$880–$980 分批布局</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">持有區 $980–$1,250，讓基本面跑；$1,300 以上逐步減碼。5 億美元專利授權費性質未揭露、HBM 價值鏈轉移、2029 年新產能供給壓力為主要風險需持續追蹤。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-01</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://unclestocknotes.substack.com/p/mu-fy2026" target="_blank" class="art-link">美光科技 $MU FY2026 第四季財報分析 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">股價達 $1,300 以上時接近牛市情境估值 85%，市場需要 2028 供需持續極緊、HBM 高定價維持、2029 產能不造成壓力等多重條件同步成立，若基本面未同步上修則建議分批降低持股。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">此為條件式減碼，非立即操作建議；減碼後可將曝險轉向資料中心 SSD 及半導體設備供應鏈以保留 AI 記憶體基礎建設週期曝險。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-30</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/stock-watchlist-snapshot-october" target="_blank" class="art-link">✨Stock Watchlist Snapshot— October 2026 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM龍頭之一，記憶體供給持續吃緊，大叔持有中並強調無需動搖。Netlist專利訴訟為短期干擾，長期基本面不變。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">$850–$900</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔已獲利了結部分，現於$850–900分批建倉。訴訟過程漫長，需有耐心。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/netlist-mu-itc" target="_blank" class="art-link">Netlist 把 $MU 告進 ITC ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">面對 Netlist DDR5 與 HBM 雙件 ITC 案、加州與德拉瓦地院訴訟及 4.45 億美元上訴判決，累積訴訟成本與管理層精力持續消耗。財務影響小（和解金額約為年營收 0.3–0.4%），但 ITC 禁令尾部風險是股價標題風險。關注 9/30 財報管理層回應及是否提列或有負債。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察 ITC HBM 案立案投票（10–11 月）、聯邦巡迴對 &#x27;912/&#x27;417 有效性裁決、及任何和解消息</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-10" target="_blank" class="art-link">✨個股快速掃描 2026-10 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM龍頭，三家寡占格局，記憶體持續短缺，大叔已獲利並重新布局</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">850-900美元</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔同時持有MU與SNDK，不需三心二意</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-24</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/652" target="_blank" class="art-link">長江存儲在慕尼黑拿下第一回合 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">YMTC德國禁令目前不改變Micron近期財務與HBM主線邏輯，但需持續追蹤：慕尼黑高院是否裁定暫緩執行、YMTC是否實際執行禁令、UPC杜塞道夫戰線進展、未來10-Q風險揭露是否升級認列或有損失。歐洲車用/工業客戶若啟動second source，訂單可能流向Samsung/SK hynix而非YMTC。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-21</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/62c" target="_blank" class="art-link">投資心態提醒：好標的在落難時請保持信心，等待最終驗證 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">內部人（劉德音）在336附近買進，平均成本靠近300，為重要防線。記憶體長線成長趨勢明確，安全區間在800至850以下，長線持有驗證成功。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">安全風控區間MU在800至850以下；已驗證長線持有策略正確</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">增強長線信心，堅定持有中</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-05</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20260905-12c" target="_blank" class="art-link">週報導讀：20260905本週資金板塊 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週上漲約9%，與SNDK同為記憶體走強代表，AI硬體供應鏈輪動中受益，訂單與資本支出能見度支撐買盤。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">NVIDIA財報COGS反映memory cost pressure，證明HBM/DRAM供需仍緊，記憶體定價權獲最大客戶損益表背書，屬NVIDIA財報read-through受惠標的。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢回小加，未給具體進場價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">與台積電先進製程/封裝同屬文章點名的「收費站型贏家」篩選邏輯受惠方向。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-27</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/nvidia-corporation-nvda-2027" target="_blank" class="art-link">NVIDIA Corporation $NVDA 2027財年第二季財報分析  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">NVIDIA法說會明確指出HBM/DRAM供應緊張已進入其COGS，驗證HBM供需仍緊俏。NVIDIA與SK hynix建立多年期技術合作，記憶體供應商定價能力受NVIDIA財報旁證支持。需觀察Rubin Ultra HBM content下修是否真正影響需求thesis。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-26</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Memory/Storage為未來重點追蹤方向之一，AI算力擴張帶動記憶體需求。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-24</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f-c4d" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">本季最強新資金共識之一，機構增加 Memory exposure 背後邏輯值得深究，AI 對 HBM 及高速記憶體需求為核心驅動力。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-16</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20260815-a85" target="_blank" class="art-link">週報導讀：20260815本週資金板塊 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI記憶體重估主題受益股，與SNDK同列AI推論需求升溫代表公司，後續觀察需求能否持續轉化為毛利率改善。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Tepper 列為第二大持股，Coatue 單季加碼超 1700%，Altimeter 新建，Situational Awareness 超級核心配置。HBM 記憶體為 AI Server 不可或缺環節，被視為第二階段 AI Trade 核心工具。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-11</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/hbm-asic-micron" target="_blank" class="art-link">HBM 正在「ASIC 化」？Micron 想改變的，是記憶體的商業模式 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM4E 與 Custom HBM 推動競爭模式從 $/bit 轉向 Design Win 與 Co-design，若 Differentiated Memory 占營收比例持續提升，Through-cycle Gross Margin 與 FCF 底線有望高於歷史週期，支撐估值中樞上移。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">仍是記憶體公司，Fab 折舊、庫存週期、CapEx 風險不變；Custom 良率、TSMC 依賴、三強競爭侵蝕均為主要風險；需持續追蹤 HBM4E Custom 深度與 Differentiated Memory 占比。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-10</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">HBM需求驗證的關鍵節點，需交叉對比NVIDIA GPU需求、ASML DRAM資本支出與設備廠訂單，單看Micron自述不夠，需多方交叉驗證。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-10</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai-1a4" target="_blank" class="art-link">記憶體還是週期股，但這一輪週期，可能被 AI 拉長了 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">擁有最多具體 LTA 長約數據（16 份、220 億美元），HBM 與企業 DRAM 為主要需求驅動，但需持續觀察 AI CapEx 是否下修、庫存是否快速上升、現貨與合約價是否長期背離，以及供應商是否重回搶市占舊劇本。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-04</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ec2" target="_blank" class="art-link">🌟重要🌟 散戶作戰手冊「下一波主線：不再追故事，改追瓶頸」 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">美光SCA五年長約鎖定千億美元承諾，長線基本面改善，但去槓桿尚未完成，需等右側趨勢確認、關鍵價位收復與籌碼改善後嚴格條件下參與。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-03</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/rubin-ultra" target="_blank" class="art-link">Rubin Ultra 真的「減肥」了嗎? ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">HBM4 需求方向偏多，NVL576 單套需求約 110.6TB，為前代五倍以上；但成長模式從「每顆更多」轉為「更多 die 與系統規模」，需重新評估線性成長假設。Micron 為 HBM 主要供應商之一。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/3c4" target="_blank" class="art-link">散戶作戰手冊「左側交易與右側交易」再論右側 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">基本面仍持續上修、財報與指引沒被破壞的核心公司，願意提前布局，但採用小金字塔部位保守試單，保留資金給趨勢確認後投入。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-20</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">SCA五年期Take-or-Pay合約累計約千億美元，提前鎖定兩成DRAM與三分之一NAND產能至2030，替記憶體建立降低循環振幅的新框架，長線更樂觀。但記憶體去槓桿未完成、部分市場仍以循環股定價。屬核心公司可提前小額左側布局，主部位需右側確認。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">右側嚴格條件：趨勢重建、關鍵價收復、籌碼改善</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">長線故事更好但需右側確認參與</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-25</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/mu-2026-12f" target="_blank" class="art-link">美光科技 #MU 2026 財年第三季分享 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報幾乎無可挑剔，資料中心年化破千億、HBM4領先放量、淨現金244億。但84.9%毛利率靠漲價非成本改善，管理層自承漲價趨緩、邊際貢獻遞減逼近天花板。SCA僅保護約25%營收，地板年化僅約一成跑速。當前是循環高點暴利，估值雖低（8-9倍）但好消息恐已price in。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">8x/10x/12x = $992/$1,240/$1,488，合理區間抓在 $1,240～$1,488</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">當下品質極高、谷底被部分墊高，但現價反映循環高點暴利；管理層已踩煞車，保持冷靜緊盯領先指標</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-16</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/mu-1600" target="_blank" class="art-link">#MU $1,600 目標價的蜜糖與未爆彈 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Aletheia 給 Buy、目標價 $1,600（上行約 61%），核心為 SocAMM 實體落地與 KV Cache 結構性需求屬真需求，能見度高；但 $1,600 隱含 EPS 須從約 $48–49 拉到 CY27E 約 $160，是把循環高點盈餘當永續盈餘定價，存在 trade ratio、綠地新廠、低階替代與下游 CapEx Cliff 等破綻。大叔提醒風險思維，未明確建議買入。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">$1,600（Aletheia 券商目標價）</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">看好真需求但警惕估值雙殺風險</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-08</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20260606-0607-substack" target="_blank" class="art-link">每日重點 20260606-0607 Substack  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">美光什麼產品都有，DDR5、LPDDR5、HBM輪流排擠也通吃，是最強。海力士上市短期擠壓但會把群組拉上來。川普AI入股推理標的，會關注期權池。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔一直拿著</td></tr></table>
-        </div></div>
-      </details>
-    </div></div>
-    </details><details class="stock-group" data-label="資金由半導體轉向通訊、能源、金融" data-themes="出口管制與中國反制推動板塊分化 資金由半導體轉向通訊、能源、金融 資安需求持續強勢，Palo Alto創新高 稀土族群受中國礦物管制預期大漲 醫療板塊中期排名第一，防禦資金偏好 10年期殖利率站上5%壓制黃金與長債 量子族群技術路線未">
+    <div class="section-title">建議買入（45 檔）</div>
+    <details class="stock-group" data-label="資金由半導體轉向通訊、能源、金融" data-themes="出口管制與中國反制推動板塊分化 資金由半導體轉向通訊、能源、金融 資安需求持續強勢，Palo Alto創新高 稀土族群受中國礦物管制預期大漲 醫療板塊中期排名第一，防禦資金偏好 10年期殖利率站上5%壓制黃金與長債 量子族群技術路線未">
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">資金由半導體轉向通訊、能源、金融</span>
@@ -2100,268 +1729,14 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">2027美股換引擎：AI降速、輪動擴散選時機</span>
-          <div class="group-tickers"><span class="grp-tick mono">TSM</span><span class="grp-tick mono">ASX</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">ASX</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-12-08</span>
-          <span class="group-count">2 檔</span>
+          <span class="group-count">1 檔</span>
         </div>
       </summary>
-      <div class="group-body"><div class="card buy" data-ticker="TSM" data-name="台積電">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">TSM</span>
-          <span class="stock-name">台積電</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-12-08</span>
-          <span class="badge badge-green">買入</span>
-        </div>
-      </div>
-      
-      <p class="stock-logic">大叔明確表示核心部位繼續持有。作為AI硬體供應鏈核心，2027上半年獲利仍亮眼，hyperscaler資本支出絕對金額仍在增加。</p>
-      <div class="price-row"></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（TSM）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NYSE:TSM","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（32 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-08</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2027-outlook-4" target="_blank" class="art-link">2027 Outlook 系列｜第 4 篇｜股市換引擎 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔明確表示核心部位繼續持有。作為AI硬體供應鏈核心，2027上半年獲利仍亮眼，hyperscaler資本支出絕對金額仍在增加。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">不在高點加碼；以1-2月hyperscaler 2027年資本支出指引為第一個調整檢查點，若資本支出成長率放緩則優先反應。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-06</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">台積電訂單沒有變化、定價權仍在。NVIDIA事件若只停在估值修正，台灣供應鏈跌深是分批買進的機會。大叔已持有並列為現有半導體部位核心之一。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">不一次投入，分批操作；NVIDIA 10-Q送出後才重新評估加碼時機。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，2027上半年需求無虞，東南亞出口限制衝擊最小，大叔本波已買進並持續DCA。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大跌買龍頭，慢慢分批，不知底部何時出現。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-29</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261128-564" target="_blank" class="art-link">週報導讀：20261128本週資金板塊 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週漲10.87%，同屬晶圓與封裝供應鏈，先進封裝族群為首要關注，台積電為相關核心標的。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-28</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2027" target="_blank" class="art-link">2027 年的機櫃訂滿了，但買單的人換了 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">幾乎所有自研Arm CPU與AI晶片均在台積電生產；晶片規格持續升級帶動先進製程需求，是AI供應鏈最具確定性的核心受益者。作者明確列為「相對有利」且「繼續持有瓶頸環節」。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">按晶片內容價值計費，2028年機櫃台數放緩對其影響相對小於ODM等按台數計費廠商</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-24</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">反向DCF顯示以11/23價格僅要求未來5年EPS年複合成長約8%，與輝達並列要求最低；是AI供應鏈核心，CoWoS產能2027年翻倍，先進封裝評分第一，財務品質高。11/23 ADR單日+14.08%。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">台積電在台股加權指數權重約42%、MSCI台灣指數54.29%，需注意重複持倉。11/24盤中2,230元隱含約10%成長要求，需謹慎追價。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-16</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai-2cb" target="_blank" class="art-link">後黃仁勳時代的 AI 權力重組 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">輝達占 2027 年營收估約 30%，但先進封裝產能長期供不應求，輝達若調整拉貨，博通/AMD/Google 訂單補位；同時供應多平台，屬「綁得淺、靠執行」最安全象限。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">多平台執行力強，受衝擊最小</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">10月營收年增59.7%，前十月年增43.3%，同日董事會核准各最多5億美元投資Anthropic與OpenAI。大叔認為服務不同客戶有緩衝，採購轉向其他晶片方案影響相對可控。週漲6.20%，週五跌1.67%。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-12</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">晶圓代工龍頭，訂單若從輝達轉到 AMD、博通或雲端大廠自研，多半仍在台積電生產。分析師列為「不用擔心」的公司，屬第二線偏中性標的，本益比修正風險需關注。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-09</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20261108" target="_blank" class="art-link">週報導讀：20261108 下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">列為分批觀察，月營收數據接續呈現晶片需求；封裝擴產先消耗現金，需追蹤資本支出與現金回收節奏。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-08</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">所有AI晶片的過路費，問題只剩做得夠不夠快。Q3營收467.2億美元、年增41.2%；毛利率66.4%；HPC佔營收68%；2nm剛量產佔晶圓營收8%。Q4指引523–543億美元。趨勢確定性最高，但價格（375.44美元）尚未回到研究區（約340美元以下，本益比22倍以下）。歸類為第二級分批觀察，等11/10月營收數據驗證。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">約340美元以下（本益比22倍以下）進入研究區</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-11-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-11" target="_blank" class="art-link"> ✨個股快速掃描 2026-11 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，作者認為跌到半年線（MA120）是中長期絕佳買點，美國建廠毛利率稀釋控制在2-4%之內，管理保守穩健，跌下去就買。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">打到MA120（半年線）時打三份</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">台積電是作者最信任的保守型龍頭，落難即買入</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-24</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/tsmc-tsm-2026" target="_blank" class="art-link">台積電 TSMC $TSM 2026 年第三季財報分析 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Q3財報全面超預期，Q4指引中位數533億美元大幅超市場預期，全年營收成長率上修至44%。AI需求能見度延伸至2028年，單片晶圓美元營收年增近29%，供給方議價能力轉強。現價約412美元對應2027年基準EPS約19.6倍P/E，估值已從高點修正約10%，安全邊際回到財報後低點水準。作者採分批布局策略，第一批410美元、第二批400美元、第三批385美元。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">380–410美元分批承接；第一批約410美元，第二批約400美元，第三批約385美元</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">若2027年1月法說會公布營收成長≥25%且CapEx≥70億美元，基準估值有條件往500美元以上移動。ADR520美元以上為減碼區。停損條件：股價跌破345美元且同時出現Q4毛利率跌破65%、客戶下修需求、AI加速器預測被砍、CapEx主動下修等基本面惡化訊號。台股估值比ADR便宜約一成，可直接投資台股的投資人台股相對划算。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-10-24</span>
-            <span class="badge badge-red">警示</span>
-            <a href="https://unclestocknotes.substack.com/p/tsmc-tsm-2026" target="_blank" class="art-link">台積電 TSMC $TSM 2026 年第三季財報分析 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">ADR上漲至520美元以上時，估值將重新接近P/E基準情境上緣，市場已大量計入AI需求、2奈米、定價與產能擴張等利多。若基本面未同步再上修，風險報酬轉差，作者將考慮逐步獲利了結。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">減碼區為520美元以上，屬條件式操作建議，非當前建議。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-30</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/stock-watchlist-snapshot-october" target="_blank" class="art-link">✨Stock Watchlist Snapshot— October 2026 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，大叔認為回測120日均線是長期投資的好時機。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">120日均線（MA120）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔以技術面120日線作為進場參考。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/2026-10" target="_blank" class="art-link">✨個股快速掃描 2026-10 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，中長期佳進場點</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">MA120（半年線）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">打到半年線才考慮買進</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-28</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/emib" target="_blank" class="art-link">EMIB 拆的是綁售，不是晶圓 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">前段晶圓製造受 EMIB 直接衝擊有限（理論上限影響總營收約 0.8%–1.3%）。真正影響是封裝稀缺帶來的綁售議價力開始分散。2027 CoWoS 擴產至 27 萬片/月仍是主力。關注 Q3 法說會對 2027 CoWoS capacity 與 OSAT 分流比例的最新說法。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">Q3 法說會 CoWoS capacity 指引、交期是否開始縮短</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-21</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/62c" target="_blank" class="art-link">投資心態提醒：好標的在落難時請保持信心，等待最終驗證 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">台積電打到半年線（MA120）時，為中長期投資很好的位置。七月、八月回測半年線時長線買點再現。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">半年線（MA120）附近</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">半年線位置正是近期最低點，再度驗證買點有效性</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">半年線位置為近期最低點，得到驗證</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-01</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/tsm" target="_blank" class="art-link">台積電 $TSM 先進封裝與異質整合策略研究 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">TSMC 透過 3D Fabric 將自身定位為 AI 系統整合平台，先進封裝營收占比持續提升，CoWoS 良率超 98%、2026 產能幾乎完售，HBM4 logic base die 吃進記憶體廠價值，護城河深且財務已有實質貢獻，CapEx 上修至 $60–64B 顯示長期投資信心。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">已量產技術為事實，roadmap 為預期，競爭者追趕為風險，不宜把每條 roadmap 全塞入 Bull Case。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/20260830" target="_blank" class="art-link">週報導讀：20260830 下週前瞻 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">NVIDIA財報帶出台積電先進製程與封裝成為短線焦點，供需增量已由成本與採購承諾驗證，屬收費站型公司代表。文章未給明確進場價或買入指令，列為觀察。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-29</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">台積電先進製程與封裝基本面增量為真，NVIDIA CapEx擴張確認需求，屬文章點名戰術層逢回小加的「收費站型贏家」方向。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢回小加，未給具體進場價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章以「台積電先進製程/封裝」並列記憶體作為NVIDIA財報read-through受惠標的。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-26</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI產業鏈Foundry核心，機構共識AI半導體板塊重要成分。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-24</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f-c4d" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">不需猜測 AI 誰勝出，只要有先進製程需求台積電就受益，機構持倉共識第三名，為 AI 基礎設施不可或缺的製造核心。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-15</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">8 家機構持有，投資邏輯為不需押注 AI 晶片贏家，只要先進製程需求持續，台積電即為受益者。AI Accelerator 無論 NVIDIA、AMD 或自研 ASIC 誰勝，台積電均是不可繞過的製造環節。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-10</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章以台積電為例說明擁有定價權的優質生意，並在AI產業鏈中扮演先進封裝關鍵角色，屬於產業鏈研究必追蹤標的。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-08-04</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ec2" target="_blank" class="art-link">🌟重要🌟 散戶作戰手冊「下一波主線：不再追故事，改追瓶頸」 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">先進製程持續擴產，先進封裝產能吃緊，為AI供應鏈最核心環節之一，屬第一順位先進封裝與Foundry觀察標的。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-30</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/3c4" target="_blank" class="art-link">散戶作戰手冊「左側交易與右側交易」再論右側 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">屬於基本面持續上修、財報與指引未被破壞的核心公司，願意提前左側布局，但方式非常保守，用很小的金字塔部位慢慢試單，把更多資金留待確認趨勢後投入。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-23</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/4f0" target="_blank" class="art-link">散戶作戰手冊「套牢部位的應對之策」 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大型龍頭類，套牢處理原則同NVDA，先把超標部位降回公式上限。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-20</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">史上第五個創紀錄季度，營收年增33.7%、毛利率67.7%、淨利年增77%，全年營收指引上修至40%以上，資本支出上修至600-640億美元。先進製程與先進封裝需求最可驗證、地位難替代，屬核心龍頭。基本面持續上修可提前小額左側布局。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">右側需站回7/14與7/16高點壓力區約416-431美元；左側可用小金字塔部位試單</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">財報好但ADR收跌逾2%，市場在調整願支付倍數；分三段建倉，等市場重新接受更高估值</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">生意品質改善但估值收縮，右側優先左側從嚴</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-07-18</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/tsm2026" target="_blank" class="art-link">台積電 $TSM2026 財年第二季財報分析  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">2Q26接近滿分財報，毛利率67.7%、營業利益率60.3%突破財測高標，全年營收成長上修至略高於40%，資本預算上修至600-640億美元。2奈米首度貢獻3%開始起跑，Agentic AI打開CPU成長曲線尚未計入官方AI指引。作者FY26 ADR EPS預估16.78美元高於市場共識15.91美元。但估值開始要求完美，合理估值區間366-486美元，跌到地板附近敢買、漲到天花板附近願賣。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">合理估值區間366-486美元</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">基本面接近滿分，估值要求完美，價格合理才進場</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-28</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/2a3" target="_blank" class="art-link">人工智慧晶片微縮極限與次世代半導體分工架構 ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">封裝護城河從電晶體延伸到封裝，SoIC相對CoWoS有56倍互連密度、5倍能效，是AI時代最被低估卻最難繞過的壁壘。A16導入SPR背面供電，但量產延後至2027。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-06-08</span>
-            <span class="badge badge-green">買入</span>
-            <a href="https://unclestocknotes.substack.com/p/20260606-0607-substack" target="_blank" class="art-link">每日重點 20260606-0607 Substack  ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">第一大倉，先進封裝大家都要，台積電都做不完。長期真心覺得還會再上去，TSM、ASX都很穩。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">擔心跌不夠深因太多人要買，可參考打八折好價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">主倉還有LRCX</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="card buy" data-ticker="ASX" data-name="日月光投控">
+      <div class="group-body"><div class="card buy" data-ticker="ASX" data-name="日月光投控">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">ASX</span>
@@ -4474,32 +3849,32 @@ body {
     </div></div>
     </details>
   </section><section class="section" id="section-watch">
-    <div class="section-title">觀察名單（157 檔）</div>
-    <details class="stock-group" data-label="反彈品質改善但升息破5%估值雙壓" data-themes="反彈品質改善但未達底部確認標準，評分由-3升至-1 10年期殖利率破5%，核心PCE創三年新高，估值緩衝雙端受壓 晶片出口管制法案通過，AI半導體產業政策不確定性上升 資金從美股成長型轉向國際股票與等權重，擴大投資戰場獲驗證 半導體技術性熊市，SOXX距高點跌幅逾三成，資金持續流出 CCC級高收益債利差仍在第96百分位，信用修復不均衡 聖誕行情歷史分組分歧，季節性無法取代當前環境判斷 1月27日FOMC與中國鎵鍺銻禁令到期同天，政策風險集中">
+    <div class="section-title">觀察名單（160 檔）</div>
+    <details class="stock-group" data-label="唐羅主義擴張與晶片法上路衝擊半導體" data-themes="唐羅主義：美國重劃西半球勢力範圍 S.6088 晶片出口管制法案上路，美中科技戰升溫 古巴是事件風險，伊朗才是通膨風險 油價已高，黃金避險失靈，美元走強 地緣政治風險從偶發轉為投資常態 美中休戰 2027 年 7 月到期，北京是最大中長期變數 國防、能源安全、供應鏈在地化獲長期結構性支撐">
       <summary class="group-header">
         <div class="group-summary-left">
-          <span class="group-label">反彈品質改善但升息破5%估值雙壓</span>
-          <div class="group-tickers"><span class="grp-tick mono">NVDA</span><span class="grp-tick mono">AVGO</span></div>
+          <span class="group-label">唐羅主義擴張與晶片法上路衝擊半導體</span>
+          <div class="group-tickers"><span class="grp-tick mono">NVDA</span><span class="grp-tick mono">MU</span></div>
         </div>
         <div class="group-meta">
-          <span class="group-date mono">2026-12-27</span>
+          <span class="group-date mono">2026-12-29</span>
           <span class="group-count">2 檔</span>
         </div>
       </summary>
-      <div class="group-body"><div class="card watch" data-ticker="NVDA" data-name="NVIDIA">
+      <div class="group-body"><div class="card watch" data-ticker="NVDA" data-name="輝達">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">NVDA</span>
-          <span class="stock-name">NVIDIA</span>
+          <span class="stock-name">輝達</span>
           
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-12-27</span>
+          <span class="latest-date mono">2026-12-29</span>
           <span class="badge badge-yellow">觀察</span>
         </div>
       </div>
       
-      <p class="stock-logic">S&amp;P Global將長期信用評等由AA調降至AA-，展望負向，主因潛在出口管制違規及治理缺失。CDS由136降至130個基點，降評未引發信用風險重新定價。但大叔關注其約1,180億美元信用擔保曝險，若評等持續下調可能影響合作夥伴融資成本。晶片出口管制落地後財測影響待Q4財報確認。</p>
+      <p class="stock-logic">S.6088 晶片出口管制法案上路後，BIS 執行細則與北京反制措施是核心觀察點。12 月 28 日領跌，美中科技戰壓力直接衝擊股價，建議等 1 月財報季與執行細則落地後再評估部位。</p>
       <div class="price-row"></div>
       <details class="chart-fold">
         <summary class="chart-toggle">▸ K 線圖（NVDA）</summary>
@@ -4513,8 +3888,22 @@ body {
       </div>
       </details>
       <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（61 篇文章提及）</summary>
+        <summary class="context-toggle">▸ 文章脈絡（63 篇文章提及）</summary>
         <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/2027-e3b" target="_blank" class="art-link">哈瓦那的炸彈，不只是古巴的事：從「唐羅主義」看 2027 年的國際棋局 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">S.6088 晶片出口管制法案上路後，BIS 執行細則與北京反制措施是核心觀察點。12 月 28 日領跌，美中科技戰壓力直接衝擊股價，建議等 1 月財報季與執行細則落地後再評估部位。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/hbm-shbmzhbmvhbmnvhbm" target="_blank" class="art-link">HBM 的四條未來之路：sHBM、zHBM、vHBM、NVHBM，誰會掌握下一代記憶體的設計權？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">NVHBM 將記憶體控制器整合至 HBM 基底晶片，宣稱頻寬提升 30%、功耗降低 15%、晶片面積釋放 25%；透過 NVLink Fusion 生態系向非 GPU AI 晶片延伸技術影響力。亞馬遜 Annapurna Labs 為首個合作夥伴。需追蹤 IP 授權模式、客戶採用廣度與實際量產財報認列。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體目標價</td></tr></table>
+        </div><div class="mention-item">
           <div class="mention-meta">
             <span class="mono date-chip">2026-12-27</span>
             <span class="badge badge-yellow">觀察</span>
@@ -4943,7 +4332,753 @@ body {
           <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">與PsiQuantum、Quantinuum深度合作GPU與量子處理器整合，做即時解碼與校準後盾，量子＋古典＋AI混合架構受惠者，並參與PsiQuantum E輪募資。</td></tr></table>
         </div></div>
       </details>
-    </div><div class="card watch" data-ticker="AVGO" data-name="Broadcom">
+    </div><div class="card watch" data-ticker="MU" data-name="美光科技">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">MU</span>
+          <span class="stock-name">美光科技</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-29</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      
+      <p class="stock-logic">同屬晶片出口管制高風險族群，12 月 28 日與輝達同步重跌。需觀察 S.6088 對記憶體出口的具體限制範圍與北京反制清單動向。</p>
+      <div class="price-row"></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（MU）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:MU","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（49 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/2027-e3b" target="_blank" class="art-link">哈瓦那的炸彈，不只是古巴的事：從「唐羅主義」看 2027 年的國際棋局 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">同屬晶片出口管制高風險族群，12 月 28 日與輝達同步重跌。需觀察 S.6088 對記憶體出口的具體限制範圍與北京反制清單動向。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/hbm-shbmzhbmvhbmnvhbm" target="_blank" class="art-link">HBM 的四條未來之路：sHBM、zHBM、vHBM、NVHBM，誰會掌握下一代記憶體的設計權？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">確認 NVHBM 為業界首款客製化 HBM4E 並與輝達共同開發；2027 年 HBM 供應已售罄且價格敲定；vHBM 納入約 2031 年紐約州產能規劃。短中期聚焦 HBM4E/HBM5 產品組合、良率與 ASP；Trade Ratio 上升是關鍵供需變數。需追蹤量產良率、客戶交付進度與自由現金流轉化能力。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體目標價</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-27</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261227" target="_blank" class="art-link">週報導讀：20261227下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔目前持有，12/24收760.19美元，落在財報分析設定760至1,020美元分批區最下緣。記憶體循環終點已被三大外資標注時間點，需特別注意獲利調整時機。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">760至1,020美元分批區，現處最下緣</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">三大外資已為記憶體循環終點標上時間點，何時獲利調整需特別留意</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-23</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20-ea9" target="_blank" class="art-link">《美國貿易管制 2.0》的續篇：當美國開始限制設備維修與零組件，中國手中的晶圓廠還能運轉多久？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">若長鑫存儲因設備維修與零組件限制被迫延後擴產，2027-2028年DRAM新增供給壓力可能低於預期，對美光構成潛在利多。但需同時考量中國是否重新加強對美光的反制措施。需待實際擴產延後數據確認。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-23</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20-d51" target="_blank" class="art-link">【精簡版】《美國貿易管制 2.0》的續篇：當美國開始限制設備維修與零組件，中國手中的晶圓廠還能運轉多 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">若長鑫與長江存儲因管制延後擴產，2027–2028 年供給低於預期，美光潛在受惠。但需關注中國是否再度發動反制，以及全球需求能否維持成長。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-21</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/2027-e64" target="_blank" class="art-link">美股大反攻：熊市反彈，還是新一輪多頭的起點？聖誕節前，我們該如何布局 2027 年？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">FY2027Q1營收636億年增366%，Q2指引665–695億均超預期，但週五股價跌6.2%。市場擔憂營收季增率由17%放緩至7%，加上出口許可與客戶融資不確定性。需觀察記憶體週期是否觸及高峰。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">財報強勁但股價反跌</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-19</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/mu-fy2027" target="_blank" class="art-link">美光科技 $MU FY2027 第一季財報分析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">反向DCF顯示市場已定價長期獲利回落至高峰四成，加權期望價值約1091美元較現價高約38%。2027年HBM價量已定、約80%出貨有合約承諾、520億美元回購授權提供支撐。高峰獲利若比市場預期多維持一至兩年，即為主要上檔來源。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">760美元以下為積極布局區；760至1020美元分批布局，現價791.80美元在分批布局區下緣</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">若回到620美元附近而合約與回購仍在執行，是比現價更佳進場點。減速才剛出現在指引，建議分批而非一次到位。毛利率連續兩季下滑＋DRAM合約價轉跌＋任何一份策略客戶協議重新議價，三者出現兩項則部位降至一半以下。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-13</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261211-e1a" target="_blank" class="art-link">週報導讀：20261211本週資金板塊 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">有庫藏股與財報在後，本週漲4.08%，被市場視為有財報支撐的AI受益股而買回。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章提及庫藏股與財報為近期催化劑</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-11</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-12-fomc" target="_blank" class="art-link">2026 年 12 月 FOMC 判讀 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">利率決議當天上漲約11%，帶動半導體類股反彈，但隔日費城半導體指數重挫4.6%，漲幅恐受壓縮。需觀察AI記憶體需求能否持續兌現，以及融資環境收緊對客戶資本支出的影響。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-06</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">產品線完整，大叔保持倉位持續持有。12/17財報驗證2027年HBM價格與2028年供需，是記憶體族群的關鍵驗證點。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔把本週記憶體大漲視為跌深後反彈，與先前減碼方向一致，MU為例外持續持有。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-04</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/116" target="_blank" class="art-link">高盛升級美光，卻調降目標價 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">高盛族群排序第二，升評至買進。本益比約3.7倍（三年均值約13倍），估值錯殺明顯。2027年逾75%產出已被客戶承諾，HBM以更高價格鎖單。高盛認為當前價位被錯誤定價。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">主要風險為產能時間點錯配：新無塵室2027下半年至2028年陸續開出，恰逢高盛預估DRAM價格下跌約20%的年份。12月17日財報為近期最重要驗證點，重點觀察HBM 2027年價格確認、資本支出指引、管理層對2028年供需說法。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第二順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM需求2027年仍吃緊，產品線齊全（HBM/DRAM/NAND），為記憶體核心持股，優於純NAND的SNDK。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">劉德音防線價位附近考慮加倉</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">2027下半年通用DRAM與NAND獲利高峰需注意，不開槓桿，設好停損。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-28</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2027" target="_blank" class="art-link">2027 年的機櫃訂滿了，但買單的人換了 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">記憶體為當前伺服器供應鏈最大瓶頸，擁有強大定價權。DDR5合約價一年漲5.5倍，TrendForce預估伺服器DRAM合約價將漲至2027年下半年。作者列為「相對有利」。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">作者明確表示「對記憶體股的部位不再加碼」，等合約價漲幅放緩訊號更明確；漲幅放緩但未轉跌，股價波動將加大，需注意重複下單風險</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-24</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">追蹤本益比9.6倍、毛利率86.8%，Samsung Securities估計記憶體股價已隱含價格下跌36-46%。NAND供需充足率2027年轉正，2H27有降價壓力；一般DRAM新產能2H27開始出貨，2028年大量貢獻。利多大致反映，宜觀察等待調節後再評估。11/23單日+19.05%。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-24</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">記憶體利多已大致反映，NAND晶圓現貨自10/05起跌14.2%，DRAM合約季漲幅從80%降至約20%，DDR4現貨走弱，2027年供需轉鬆訊號出現最早。建議逐步調節。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">HBM在2027年仍緊，可保留HBM相關部位，但一般DRAM與NAND曝險宜降低。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-22</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261121-b84" target="_blank" class="art-link">週報導讀：20261121本週資金板塊 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">NAND報價轉弱全週跌23.62%，但MU除NAND外還有DRAM與HBM業務，AI所需高頻寬記憶體仍提供另一股需求，與SNDK純NAND曝險不同，影響程度有別。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-18</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-nvda-fy2027-q3" target="_blank" class="art-link">NVIDIA $NVDA FY2027 Q3 財報研究 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">NVIDIA 以 3,900 億美元多年期供應承諾直接為記憶體需求背書，HBM 緊缺，記憶體廠議價地位強，NVIDIA 毛利率從 75% 降至 71%–72% 有相當部分轉移至記憶體廠損益表。財報驗證力最強的供應鏈環節。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">需研究合約價格鎖定方式、HBM 緊缺是否傳導至一般 DRAM 與企業級 SSD，以及長約到期分布。若 FY2028 NVIDIA 需求不如預期，長約將轉為存貨風險。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">週反彈12.80%，週五跌2.52%。HBM需求涵蓋GPU與ASIC，客戶組合較分散。大叔關注採購是否延後或轉移，哪些公司能承接仍在整理中。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-12</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">輝達上季供應承諾 2,790 億美元主要用於採購記憶體，已簽承諾不消失，但新管理層是否延續提前鎖量策略需觀察。屬第二線間接受影響標的，論點受衝擊相對較小。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-09</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai2027" target="_blank" class="art-link">AI需求沒見頂，拆解2027年的恐慌與定價 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">11月5日跌幅達17.5%，記憶體板塊為AI供應鏈中最敏感環節。標準DRAM/NAND有現貨市場與通路庫存，ASP共識分歧（TechInsights vs Gartner差逾5,000億美元）。作者認為記憶體是下行情境中最早反映的環節，2027週期高峰EPS估值需謹慎，不宜看到低P/E就認為便宜。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體目標價</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-08</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">候補名單。需求仍強，但85%以上毛利率代表獲利接近高峰價格，趨勢延續不等於獲利延續，列入候補觀察。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體進場價</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-11" target="_blank" class="art-link"> ✨個股快速掃描 2026-11 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM記憶體龍頭，儲存板塊若只挑一檔首選MU，成本低者繼續持有，作者在850美元已買進，認為上有封頂下有支撐，等待下一爆發。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">820–880美元布局，850美元以下更好</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">成本高（900-1000）者建議部分獲利；週期性仍在，需長約驗證</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-21</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/q4-61-ai" target="_blank" class="art-link">Q4 要季增 61%：野村說 AI 沒有放緩，但數字會先嚇你一跳 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">野村指出記憶體供給吃緊延續至2028年，Agent推論需大量KV cache與高頻寬記憶體，美光為AI記憶體直接受惠者之一。文中明確提及美光為觀察名單中的半導體公司。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">美光參與Anthropic H輪融資，與AI生態系深度綁定</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-08</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai-220" target="_blank" class="art-link">十二比零：聯準會把 AI 寫進通膨帳本 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">作者在美光財報中反覆提及記憶體漲價已從企業端蔓延到消費端，聯準會紀要親自確認這條傳導鏈。核心商品通膨偏高部分歸因AI效應增加、記憶體伺服器零件電子產品漲價。財報季重點觀察毛利率有無被記憶體成本擠壓。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-03</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261003" target="_blank" class="art-link">週報導讀：20261003本週市場結論 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報營收542.3億美元、下季指引中位數615億美元，但MU全週仍跌0.68%。需求與獲利已財報確認，但前兩週記憶體股已先行上漲，好財報不等於估值可無限提高。2027至2028年產能陸續開出後仍看好，但不宜過度重倉。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/mu-fy2026" target="_blank" class="art-link">美光科技 $MU FY2026 第四季財報分析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">FY2027 營收逐季創高，每週營收動能持續加速；策略客戶協議擴大至 26 份、客戶承諾 320 億美元延伸至 2031 年；HBM 2027 年合約大幅調漲將於 FQ2 起反映 CMBU 毛利率補漲；資料中心 SSD 季營收近百億美元；12 月 9 日後大規模回購為額外催化劑；淨現金（扣押金後）554 億美元，資產負債表為歷史最強階段。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">$820–$880 積極加碼；$880–$980 分批布局</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">持有區 $980–$1,250，讓基本面跑；$1,300 以上逐步減碼。5 億美元專利授權費性質未揭露、HBM 價值鏈轉移、2029 年新產能供給壓力為主要風險需持續追蹤。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-01</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://unclestocknotes.substack.com/p/mu-fy2026" target="_blank" class="art-link">美光科技 $MU FY2026 第四季財報分析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">股價達 $1,300 以上時接近牛市情境估值 85%，市場需要 2028 供需持續極緊、HBM 高定價維持、2029 產能不造成壓力等多重條件同步成立，若基本面未同步上修則建議分批降低持股。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">此為條件式減碼，非立即操作建議；減碼後可將曝險轉向資料中心 SSD 及半導體設備供應鏈以保留 AI 記憶體基礎建設週期曝險。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-30</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/stock-watchlist-snapshot-october" target="_blank" class="art-link">✨Stock Watchlist Snapshot— October 2026 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM龍頭之一，記憶體供給持續吃緊，大叔持有中並強調無需動搖。Netlist專利訴訟為短期干擾，長期基本面不變。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">$850–$900</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔已獲利了結部分，現於$850–900分批建倉。訴訟過程漫長，需有耐心。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/netlist-mu-itc" target="_blank" class="art-link">Netlist 把 $MU 告進 ITC ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">面對 Netlist DDR5 與 HBM 雙件 ITC 案、加州與德拉瓦地院訴訟及 4.45 億美元上訴判決，累積訴訟成本與管理層精力持續消耗。財務影響小（和解金額約為年營收 0.3–0.4%），但 ITC 禁令尾部風險是股價標題風險。關注 9/30 財報管理層回應及是否提列或有負債。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">觀察 ITC HBM 案立案投票（10–11 月）、聯邦巡迴對 &#x27;912/&#x27;417 有效性裁決、及任何和解消息</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-10" target="_blank" class="art-link">✨個股快速掃描 2026-10 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM龍頭，三家寡占格局，記憶體持續短缺，大叔已獲利並重新布局</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">850-900美元</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔同時持有MU與SNDK，不需三心二意</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-24</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/652" target="_blank" class="art-link">長江存儲在慕尼黑拿下第一回合 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">YMTC德國禁令目前不改變Micron近期財務與HBM主線邏輯，但需持續追蹤：慕尼黑高院是否裁定暫緩執行、YMTC是否實際執行禁令、UPC杜塞道夫戰線進展、未來10-Q風險揭露是否升級認列或有損失。歐洲車用/工業客戶若啟動second source，訂單可能流向Samsung/SK hynix而非YMTC。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-21</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/62c" target="_blank" class="art-link">投資心態提醒：好標的在落難時請保持信心，等待最終驗證 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">內部人（劉德音）在336附近買進，平均成本靠近300，為重要防線。記憶體長線成長趨勢明確，安全區間在800至850以下，長線持有驗證成功。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">安全風控區間MU在800至850以下；已驗證長線持有策略正確</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">增強長線信心，堅定持有中</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-05</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20260905-12c" target="_blank" class="art-link">週報導讀：20260905本週資金板塊 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週上漲約9%，與SNDK同為記憶體走強代表，AI硬體供應鏈輪動中受益，訂單與資本支出能見度支撐買盤。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">NVIDIA財報COGS反映memory cost pressure，證明HBM/DRAM供需仍緊，記憶體定價權獲最大客戶損益表背書，屬NVIDIA財報read-through受惠標的。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢回小加，未給具體進場價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">與台積電先進製程/封裝同屬文章點名的「收費站型贏家」篩選邏輯受惠方向。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-27</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/nvidia-corporation-nvda-2027" target="_blank" class="art-link">NVIDIA Corporation $NVDA 2027財年第二季財報分析  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">NVIDIA法說會明確指出HBM/DRAM供應緊張已進入其COGS，驗證HBM供需仍緊俏。NVIDIA與SK hynix建立多年期技術合作，記憶體供應商定價能力受NVIDIA財報旁證支持。需觀察Rubin Ultra HBM content下修是否真正影響需求thesis。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-26</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Memory/Storage為未來重點追蹤方向之一，AI算力擴張帶動記憶體需求。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-24</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f-c4d" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">本季最強新資金共識之一，機構增加 Memory exposure 背後邏輯值得深究，AI 對 HBM 及高速記憶體需求為核心驅動力。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-16</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20260815-a85" target="_blank" class="art-link">週報導讀：20260815本週資金板塊 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI記憶體重估主題受益股，與SNDK同列AI推論需求升溫代表公司，後續觀察需求能否持續轉化為毛利率改善。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Tepper 列為第二大持股，Coatue 單季加碼超 1700%，Altimeter 新建，Situational Awareness 超級核心配置。HBM 記憶體為 AI Server 不可或缺環節，被視為第二階段 AI Trade 核心工具。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-11</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/hbm-asic-micron" target="_blank" class="art-link">HBM 正在「ASIC 化」？Micron 想改變的，是記憶體的商業模式 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">HBM4E 與 Custom HBM 推動競爭模式從 $/bit 轉向 Design Win 與 Co-design，若 Differentiated Memory 占營收比例持續提升，Through-cycle Gross Margin 與 FCF 底線有望高於歷史週期，支撐估值中樞上移。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">仍是記憶體公司，Fab 折舊、庫存週期、CapEx 風險不變；Custom 良率、TSMC 依賴、三強競爭侵蝕均為主要風險；需持續追蹤 HBM4E Custom 深度與 Differentiated Memory 占比。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">HBM需求驗證的關鍵節點，需交叉對比NVIDIA GPU需求、ASML DRAM資本支出與設備廠訂單，單看Micron自述不夠，需多方交叉驗證。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai-1a4" target="_blank" class="art-link">記憶體還是週期股，但這一輪週期，可能被 AI 拉長了 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">擁有最多具體 LTA 長約數據（16 份、220 億美元），HBM 與企業 DRAM 為主要需求驅動，但需持續觀察 AI CapEx 是否下修、庫存是否快速上升、現貨與合約價是否長期背離，以及供應商是否重回搶市占舊劇本。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-04</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ec2" target="_blank" class="art-link">🌟重要🌟 散戶作戰手冊「下一波主線：不再追故事，改追瓶頸」 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">美光SCA五年長約鎖定千億美元承諾，長線基本面改善，但去槓桿尚未完成，需等右側趨勢確認、關鍵價位收復與籌碼改善後嚴格條件下參與。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-03</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/rubin-ultra" target="_blank" class="art-link">Rubin Ultra 真的「減肥」了嗎? ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">HBM4 需求方向偏多，NVL576 單套需求約 110.6TB，為前代五倍以上；但成長模式從「每顆更多」轉為「更多 die 與系統規模」，需重新評估線性成長假設。Micron 為 HBM 主要供應商之一。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/3c4" target="_blank" class="art-link">散戶作戰手冊「左側交易與右側交易」再論右側 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">基本面仍持續上修、財報與指引沒被破壞的核心公司，願意提前布局，但採用小金字塔部位保守試單，保留資金給趨勢確認後投入。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-20</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">SCA五年期Take-or-Pay合約累計約千億美元，提前鎖定兩成DRAM與三分之一NAND產能至2030，替記憶體建立降低循環振幅的新框架，長線更樂觀。但記憶體去槓桿未完成、部分市場仍以循環股定價。屬核心公司可提前小額左側布局，主部位需右側確認。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">右側嚴格條件：趨勢重建、關鍵價收復、籌碼改善</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">長線故事更好但需右側確認參與</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-25</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/mu-2026-12f" target="_blank" class="art-link">美光科技 #MU 2026 財年第三季分享 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">財報幾乎無可挑剔，資料中心年化破千億、HBM4領先放量、淨現金244億。但84.9%毛利率靠漲價非成本改善，管理層自承漲價趨緩、邊際貢獻遞減逼近天花板。SCA僅保護約25%營收，地板年化僅約一成跑速。當前是循環高點暴利，估值雖低（8-9倍）但好消息恐已price in。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">8x/10x/12x = $992/$1,240/$1,488，合理區間抓在 $1,240～$1,488</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">當下品質極高、谷底被部分墊高，但現價反映循環高點暴利；管理層已踩煞車，保持冷靜緊盯領先指標</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-16</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/mu-1600" target="_blank" class="art-link">#MU $1,600 目標價的蜜糖與未爆彈 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Aletheia 給 Buy、目標價 $1,600（上行約 61%），核心為 SocAMM 實體落地與 KV Cache 結構性需求屬真需求，能見度高；但 $1,600 隱含 EPS 須從約 $48–49 拉到 CY27E 約 $160，是把循環高點盈餘當永續盈餘定價，存在 trade ratio、綠地新廠、低階替代與下游 CapEx Cliff 等破綻。大叔提醒風險思維，未明確建議買入。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">$1,600（Aletheia 券商目標價）</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">看好真需求但警惕估值雙殺風險</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-08</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20260606-0607-substack" target="_blank" class="art-link">每日重點 20260606-0607 Substack  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">美光什麼產品都有，DDR5、LPDDR5、HBM輪流排擠也通吃，是最強。海力士上市短期擠壓但會把群組拉上來。川普AI入股推理標的，會關注期權池。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔一直拿著</td></tr></table>
+        </div></div>
+      </details>
+    </div></div>
+    </details><details class="stock-group" data-label="HBM四大架構競爭設計主導權與利潤重分配" data-themes="HBM 四大架構並行演進：sHBM / zHBM / vHBM / NVHBM AI 記憶體牆分層問題：容量、頻寬、延遲、能耗各有瓶頸 Trade Ratio 上升重塑 DRAM 供需與晶圓產能分配 NVHBM 將記憶體控制器 IP 主導權從 GPU 延伸至記憶體子系統 台積電評估記憶體代工模式，設計權向邏輯製程集中 混合鍵合商業化時程延後，現有熱壓鍵合生命週期延長 垂直記憶體三大魔王：散熱、良率、成本 AI 資本支出景氣循環仍是最大估值尾部風險 分層記憶體架構（SRAM/3D DRAM/HBM/CXL）可能並存而非單一取代 HBM 市場從標準化走向客製化，議價能力取決於供需週期與 IP 歸屬">
+      <summary class="group-header">
+        <div class="group-summary-left">
+          <span class="group-label">HBM四大架構競爭設計主導權與利潤重分配</span>
+          <div class="group-tickers"><span class="grp-tick mono">TSM</span><span class="grp-tick mono">BESI</span><span class="grp-tick mono">042700.KS</span></div>
+        </div>
+        <div class="group-meta">
+          <span class="group-date mono">2026-12-29</span>
+          <span class="group-count">3 檔</span>
+        </div>
+      </summary>
+      <div class="group-body"><div class="card watch" data-ticker="TSM" data-name="台積電">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">TSM</span>
+          <span class="stock-name">台積電</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-29</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      
+      <p class="stock-logic">SoIC 2027 年月產能預估由 2.8 萬片上修至 4.5 萬片（+60.7%），主要需求來自輝達 Feynman 架構垂直堆疊 SRAM；正評估記憶體代工商業模式（2029 年時點）。CoWoS 與 SoIC 互補而非取代，單一 AI 系統製造價值有望提升。需追蹤記憶體代工評估進展及先進封裝產能利用率。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">目標</span>未給具體目標價</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（TSM）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NYSE:TSM","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（33 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/hbm-shbmzhbmvhbmnvhbm" target="_blank" class="art-link">HBM 的四條未來之路：sHBM、zHBM、vHBM、NVHBM，誰會掌握下一代記憶體的設計權？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">SoIC 2027 年月產能預估由 2.8 萬片上修至 4.5 萬片（+60.7%），主要需求來自輝達 Feynman 架構垂直堆疊 SRAM；正評估記憶體代工商業模式（2029 年時點）。CoWoS 與 SoIC 互補而非取代，單一 AI 系統製造價值有望提升。需追蹤記憶體代工評估進展及先進封裝產能利用率。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體目標價</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-08</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2027-outlook-4" target="_blank" class="art-link">2027 Outlook 系列｜第 4 篇｜股市換引擎 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">大叔明確表示核心部位繼續持有。作為AI硬體供應鏈核心，2027上半年獲利仍亮眼，hyperscaler資本支出絕對金額仍在增加。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">不在高點加碼；以1-2月hyperscaler 2027年資本支出指引為第一個調整檢查點，若資本支出成長率放緩則優先反應。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-06</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20261206" target="_blank" class="art-link">週報導讀：20261206下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">台積電訂單沒有變化、定價權仍在。NVIDIA事件若只停在估值修正，台灣供應鏈跌深是分批買進的機會。大叔已持有並列為現有半導體部位核心之一。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">不一次投入，分批操作；NVIDIA 10-Q送出後才重新評估加碼時機。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-12" target="_blank" class="art-link">✨個股快速掃描 2026-12 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，2027上半年需求無虞，東南亞出口限制衝擊最小，大叔本波已買進並持續DCA。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大跌買龍頭，慢慢分批，不知底部何時出現。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261128-564" target="_blank" class="art-link">週報導讀：20261128本週資金板塊 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">全週漲10.87%，同屬晶圓與封裝供應鏈，先進封裝族群為首要關注，台積電為相關核心標的。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-28</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2027" target="_blank" class="art-link">2027 年的機櫃訂滿了，但買單的人換了 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">幾乎所有自研Arm CPU與AI晶片均在台積電生產；晶片規格持續升級帶動先進製程需求，是AI供應鏈最具確定性的核心受益者。作者明確列為「相對有利」且「繼續持有瓶頸環節」。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">按晶片內容價值計費，2028年機櫃台數放緩對其影響相對小於ODM等按台數計費廠商</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-24</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/29f" target="_blank" class="art-link">黃仁勳回任修好人事溢價，修不好利率與週期 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">反向DCF顯示以11/23價格僅要求未來5年EPS年複合成長約8%，與輝達並列要求最低；是AI供應鏈核心，CoWoS產能2027年翻倍，先進封裝評分第一，財務品質高。11/23 ADR單日+14.08%。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">台積電在台股加權指數權重約42%、MSCI台灣指數54.29%，需注意重複持倉。11/24盤中2,230元隱含約10%成長要求，需謹慎追價。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-16</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai-2cb" target="_blank" class="art-link">後黃仁勳時代的 AI 權力重組 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">輝達占 2027 年營收估約 30%，但先進封裝產能長期供不應求，輝達若調整拉貨，博通/AMD/Google 訂單補位；同時供應多平台，屬「綁得淺、靠執行」最安全象限。</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">多平台執行力強，受衝擊最小</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261114" target="_blank" class="art-link">週報導讀：20261114本週市場結論 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">10月營收年增59.7%，前十月年增43.3%，同日董事會核准各最多5億美元投資Anthropic與OpenAI。大叔認為服務不同客戶有緩衝，採購轉向其他晶片方案影響相對可控。週漲6.20%，週五跌1.67%。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-12</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/edf" target="_blank" class="art-link">黃仁勳辭職之後：輝達最壞情境 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">晶圓代工龍頭，訂單若從輝達轉到 AMD、博通或雲端大廠自研，多半仍在台積電生產。分析師列為「不用擔心」的公司，屬第二線偏中性標的，本益比修正風險需關注。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-09</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20261108" target="_blank" class="art-link">週報導讀：20261108 下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">列為分批觀察，月營收數據接續呈現晶片需求；封裝擴產先消耗現金，需追蹤資本支出與現金回收節奏。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-08</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/695" target="_blank" class="art-link">實戰篇-市場大跌後，用四關法挑出下一波趨勢股(新手教學)-中 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">所有AI晶片的過路費，問題只剩做得夠不夠快。Q3營收467.2億美元、年增41.2%；毛利率66.4%；HPC佔營收68%；2nm剛量產佔晶圓營收8%。Q4指引523–543億美元。趨勢確定性最高，但價格（375.44美元）尚未回到研究區（約340美元以下，本益比22倍以下）。歸類為第二級分批觀察，等11/10月營收數據驗證。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">約340美元以下（本益比22倍以下）進入研究區</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-11-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-11" target="_blank" class="art-link"> ✨個股快速掃描 2026-11 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，作者認為跌到半年線（MA120）是中長期絕佳買點，美國建廠毛利率稀釋控制在2-4%之內，管理保守穩健，跌下去就買。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">打到MA120（半年線）時打三份</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">台積電是作者最信任的保守型龍頭，落難即買入</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-24</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/tsmc-tsm-2026" target="_blank" class="art-link">台積電 TSMC $TSM 2026 年第三季財報分析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">Q3財報全面超預期，Q4指引中位數533億美元大幅超市場預期，全年營收成長率上修至44%。AI需求能見度延伸至2028年，單片晶圓美元營收年增近29%，供給方議價能力轉強。現價約412美元對應2027年基準EPS約19.6倍P/E，估值已從高點修正約10%，安全邊際回到財報後低點水準。作者採分批布局策略，第一批410美元、第二批400美元、第三批385美元。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">380–410美元分批承接；第一批約410美元，第二批約400美元，第三批約385美元</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">若2027年1月法說會公布營收成長≥25%且CapEx≥70億美元，基準估值有條件往500美元以上移動。ADR520美元以上為減碼區。停損條件：股價跌破345美元且同時出現Q4毛利率跌破65%、客戶下修需求、AI加速器預測被砍、CapEx主動下修等基本面惡化訊號。台股估值比ADR便宜約一成，可直接投資台股的投資人台股相對划算。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-10-24</span>
+            <span class="badge badge-red">警示</span>
+            <a href="https://unclestocknotes.substack.com/p/tsmc-tsm-2026" target="_blank" class="art-link">台積電 TSMC $TSM 2026 年第三季財報分析 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">原因</td><td class="ml-val">ADR上漲至520美元以上時，估值將重新接近P/E基準情境上緣，市場已大量計入AI需求、2奈米、定價與產能擴張等利多。若基本面未同步再上修，風險報酬轉差，作者將考慮逐步獲利了結。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">減碼區為520美元以上，屬條件式操作建議，非當前建議。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-30</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/stock-watchlist-snapshot-october" target="_blank" class="art-link">✨Stock Watchlist Snapshot— October 2026 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，大叔認為回測120日均線是長期投資的好時機。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">120日均線（MA120）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">大叔以技術面120日線作為進場參考。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/2026-10" target="_blank" class="art-link">✨個股快速掃描 2026-10 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">先進封裝龍頭，中長期佳進場點</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">MA120（半年線）</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">打到半年線才考慮買進</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-28</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/emib" target="_blank" class="art-link">EMIB 拆的是綁售，不是晶圓 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">前段晶圓製造受 EMIB 直接衝擊有限（理論上限影響總營收約 0.8%–1.3%）。真正影響是封裝稀缺帶來的綁售議價力開始分散。2027 CoWoS 擴產至 27 萬片/月仍是主力。關注 Q3 法說會對 2027 CoWoS capacity 與 OSAT 分流比例的最新說法。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">Q3 法說會 CoWoS capacity 指引、交期是否開始縮短</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-21</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/62c" target="_blank" class="art-link">投資心態提醒：好標的在落難時請保持信心，等待最終驗證 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">台積電打到半年線（MA120）時，為中長期投資很好的位置。七月、八月回測半年線時長線買點再現。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">半年線（MA120）附近</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">半年線位置正是近期最低點，再度驗證買點有效性</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">半年線位置為近期最低點，得到驗證</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-01</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/tsm" target="_blank" class="art-link">台積電 $TSM 先進封裝與異質整合策略研究 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">TSMC 透過 3D Fabric 將自身定位為 AI 系統整合平台，先進封裝營收占比持續提升，CoWoS 良率超 98%、2026 產能幾乎完售，HBM4 logic base die 吃進記憶體廠價值，護城河深且財務已有實質貢獻，CapEx 上修至 $60–64B 顯示長期投資信心。</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">已量產技術為事實，roadmap 為預期，競爭者追趕為風險，不宜把每條 roadmap 全塞入 Bull Case。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/20260830" target="_blank" class="art-link">週報導讀：20260830 下週前瞻 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">NVIDIA財報帶出台積電先進製程與封裝成為短線焦點，供需增量已由成本與採購承諾驗證，屬收費站型公司代表。文章未給明確進場價或買入指令，列為觀察。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-29</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/warsh-nvidia" target="_blank" class="art-link">Warsh 首秀判讀 × NVIDIA 覆盤 × 九大資產更新 —《鷹影下的分層多頭》收官篇 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">邏輯</td><td class="ml-val">台積電先進製程與封裝基本面增量為真，NVIDIA CapEx擴張確認需求，屬文章點名戰術層逢回小加的「收費站型贏家」方向。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">逢回小加，未給具體進場價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">文章以「台積電先進製程/封裝」並列記憶體作為NVIDIA財報read-through受惠標的。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-26</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f-9c9" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 #最終章 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">AI產業鏈Foundry核心，機構共識AI半導體板塊重要成分。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-24</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f-c4d" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">不需猜測 AI 誰勝出，只要有先進製程需求台積電就受益，機構持倉共識第三名，為 AI 基礎設施不可或缺的製造核心。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-15</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/q2-13f" target="_blank" class="art-link">華爾街大咖 Q2 13F 大解密 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">8 家機構持有，投資邏輯為不需押注 AI 晶片贏家，只要先進製程需求持續，台積電即為受益者。AI Accelerator 無論 NVIDIA、AMD 或自研 ASIC 誰勝，台積電均是不可繞過的製造環節。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-10</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/855" target="_blank" class="art-link">你不是缺股票資訊，你是缺一套研究股票的方法 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">文章以台積電為例說明擁有定價權的優質生意，並在AI產業鏈中扮演先進封裝關鍵角色，屬於產業鏈研究必追蹤標的。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-08-04</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ec2" target="_blank" class="art-link">🌟重要🌟 散戶作戰手冊「下一波主線：不再追故事，改追瓶頸」 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">先進製程持續擴產，先進封裝產能吃緊，為AI供應鏈最核心環節之一，屬第一順位先進封裝與Foundry觀察標的。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-30</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/3c4" target="_blank" class="art-link">散戶作戰手冊「左側交易與右側交易」再論右側 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">屬於基本面持續上修、財報與指引未被破壞的核心公司，願意提前左側布局，但方式非常保守，用很小的金字塔部位慢慢試單，把更多資金留待確認趨勢後投入。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-23</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/4f0" target="_blank" class="art-link">散戶作戰手冊「套牢部位的應對之策」 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">大型龍頭類，套牢處理原則同NVDA，先把超標部位降回公式上限。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-20</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/d03" target="_blank" class="art-link">七月半導體重估 × 韓國去槓桿 × 光通訊去泡沫 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">史上第五個創紀錄季度，營收年增33.7%、毛利率67.7%、淨利年增77%，全年營收指引上修至40%以上，資本支出上修至600-640億美元。先進製程與先進封裝需求最可驗證、地位難替代，屬核心龍頭。基本面持續上修可提前小額左側布局。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">右側需站回7/14與7/16高點壓力區約416-431美元；左側可用小金字塔部位試單</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">財報好但ADR收跌逾2%，市場在調整願支付倍數；分三段建倉，等市場重新接受更高估值</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">生意品質改善但估值收縮，右側優先左側從嚴</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-07-18</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/tsm2026" target="_blank" class="art-link">台積電 $TSM2026 財年第二季財報分析  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">2Q26接近滿分財報，毛利率67.7%、營業利益率60.3%突破財測高標，全年營收成長上修至略高於40%，資本預算上修至600-640億美元。2奈米首度貢獻3%開始起跑，Agentic AI打開CPU成長曲線尚未計入官方AI指引。作者FY26 ADR EPS預估16.78美元高於市場共識15.91美元。但估值開始要求完美，合理估值區間366-486美元，跌到地板附近敢買、漲到天花板附近願賣。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">合理估值區間366-486美元</td></tr><tr><td class="ml-key">現況</td><td class="ml-val">基本面接近滿分，估值要求完美，價格合理才進場</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-28</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/2a3" target="_blank" class="art-link">人工智慧晶片微縮極限與次世代半導體分工架構 ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">封裝護城河從電晶體延伸到封裝，SoIC相對CoWoS有56倍互連密度、5倍能效，是AI時代最被低估卻最難繞過的壁壘。A16導入SPR背面供電，但量產延後至2027。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-06-08</span>
+            <span class="badge badge-green">買入</span>
+            <a href="https://unclestocknotes.substack.com/p/20260606-0607-substack" target="_blank" class="art-link">每日重點 20260606-0607 Substack  ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">順位</td><td class="ml-val">第一順位</td></tr><tr><td class="ml-key">邏輯</td><td class="ml-val">第一大倉，先進封裝大家都要，台積電都做不完。長期真心覺得還會再上去，TSM、ASX都很穩。</td></tr><tr><td class="ml-key">進場</td><td class="ml-val">擔心跌不夠深因太多人要買，可參考打八折好價</td></tr><tr><td class="ml-key">備註</td><td class="ml-val">主倉還有LRCX</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card watch" data-ticker="BESI" data-name="BE Semiconductor Industries">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">BESI</span>
+          <span class="stock-name">BE Semiconductor Industries</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-29</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      
+      <p class="stock-logic">2026 年前九個月混合鍵合設備訂單已超過 2025 年全年兩倍；應用材料計劃提高持股至約 20%。混合鍵合需求來源多元（邏輯、DRAM、CPO），但 HBM4E 仍以現有微凸塊/熱壓鍵合為主，混合鍵合導入 HBM 量產時程延後將影響短期訂單節奏。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">目標</span>未給具體目標價</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（BESI）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:BESI","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（3 篇文章提及）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/hbm-shbmzhbmvhbmnvhbm" target="_blank" class="art-link">HBM 的四條未來之路：sHBM、zHBM、vHBM、NVHBM，誰會掌握下一代記憶體的設計權？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">2026 年前九個月混合鍵合設備訂單已超過 2025 年全年兩倍；應用材料計劃提高持股至約 20%。混合鍵合需求來源多元（邏輯、DRAM、CPO），但 HBM4E 仍以現有微凸塊/熱壓鍵合為主，混合鍵合導入 HBM 量產時程延後將影響短期訂單節奏。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體目標價</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-22</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/ai-7cc" target="_blank" class="art-link">【精簡版】美國晶片出口管制法案：從限制晶片到限制AI算力，誰將受到影響？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">混合鍵合及TCB設備受MATCH Act管制涵蓋，列入觀察名單，中國先進封裝市場業務面臨管制風險。</td></tr></table>
+        </div><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-09-07</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/dram" target="_blank" class="art-link">台積電開始教記憶體廠怎麼設計 DRAM ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Hybrid bonding 論點最純，但估值 normalized P/E 約 71.6 倍、P/S 約 20.9 倍，已提前定價 2028 年爆發。中間兩年存在 micro-bump 續命、客戶驗證延後、CapEx 轉弱等風險。等 hybrid bonding 訂單口徑真正轉強再從觀察名單升級持倉。</td></tr></table>
+        </div></div>
+      </details>
+    </div><div class="card watch" data-ticker="042700.KS" data-name="韓美半導體">
+      <div class="card-header">
+        <div class="ticker-row">
+          <span class="ticker mono">042700.KS</span>
+          <span class="stock-name">韓美半導體</span>
+          
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="latest-date mono">2026-12-29</span>
+          <span class="badge badge-yellow">觀察</span>
+        </div>
+      </div>
+      
+      <p class="stock-logic">HBM 熱壓鍵合設備市場營收市占率約 71%（TechInsights 2025Q3）；2026 年 6 月再獲 SK 海力士 442 億韓元訂單。四大風險：客戶集中度高、SK 海力士推動供應商多元化（HBM4 約半數訂單轉向 ASMPT）、韓華 Semitech 專利訴訟、混合鍵合設備預計 2027 年底才推出。短中期追蹤熱壓鍵合訂單，長期追蹤混合鍵合驗證進度。</p>
+      <div class="price-row"><span class="price-chip"><span class="chip-label">目標</span>未給具體目標價</span></div>
+      <details class="chart-fold">
+        <summary class="chart-toggle">▸ K 線圖（042700.KS）</summary>
+        <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+          {"symbol":"NASDAQ:042700.KS","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
+          </script>
+        </div>
+      </div>
+      </details>
+      <details class="context-fold">
+        <summary class="context-toggle">▸ 文章脈絡（1 篇文章）</summary>
+        <div class="context-body"><div class="mention-item">
+          <div class="mention-meta">
+            <span class="mono date-chip">2026-12-29</span>
+            <span class="badge badge-yellow">觀察</span>
+            <a href="https://unclestocknotes.substack.com/p/hbm-shbmzhbmvhbmnvhbm" target="_blank" class="art-link">HBM 的四條未來之路：sHBM、zHBM、vHBM、NVHBM，誰會掌握下一代記憶體的設計權？ ↗</a>
+          </div>
+          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">HBM 熱壓鍵合設備市場營收市占率約 71%（TechInsights 2025Q3）；2026 年 6 月再獲 SK 海力士 442 億韓元訂單。四大風險：客戶集中度高、SK 海力士推動供應商多元化（HBM4 約半數訂單轉向 ASMPT）、韓華 Semitech 專利訴訟、混合鍵合設備預計 2027 年底才推出。短中期追蹤熱壓鍵合訂單，長期追蹤混合鍵合驗證進度。</td></tr><tr><td class="ml-key">目標</td><td class="ml-val">未給具體目標價</td></tr></table>
+        </div></div>
+      </details>
+    </div></div>
+    </details><details class="stock-group" data-label="反彈品質改善但升息破5%估值雙壓" data-themes="反彈品質改善但未達底部確認標準，評分由-3升至-1 10年期殖利率破5%，核心PCE創三年新高，估值緩衝雙端受壓 晶片出口管制法案通過，AI半導體產業政策不確定性上升 資金從美股成長型轉向國際股票與等權重，擴大投資戰場獲驗證 半導體技術性熊市，SOXX距高點跌幅逾三成，資金持續流出 CCC級高收益債利差仍在第96百分位，信用修復不均衡 聖誕行情歷史分組分歧，季節性無法取代當前環境判斷 1月27日FOMC與中國鎵鍺銻禁令到期同天，政策風險集中">
+      <summary class="group-header">
+        <div class="group-summary-left">
+          <span class="group-label">反彈品質改善但升息破5%估值雙壓</span>
+          <div class="group-tickers"><span class="grp-tick mono">AVGO</span></div>
+        </div>
+        <div class="group-meta">
+          <span class="group-date mono">2026-12-27</span>
+          <span class="group-count">1 檔</span>
+        </div>
+      </summary>
+      <div class="group-body"><div class="card watch" data-ticker="AVGO" data-name="Broadcom">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">AVGO</span>
@@ -7690,58 +7825,14 @@ body {
       <summary class="group-header">
         <div class="group-summary-left">
           <span class="group-label">晶片出口管制立法化：NVDA/AMD中國SAM受壓</span>
-          <div class="group-tickers"><span class="grp-tick mono">BESI</span><span class="grp-tick mono">KLIC</span></div>
+          <div class="group-tickers"><span class="grp-tick mono">KLIC</span></div>
         </div>
         <div class="group-meta">
           <span class="group-date mono">2026-12-22</span>
-          <span class="group-count">2 檔</span>
+          <span class="group-count">1 檔</span>
         </div>
       </summary>
-      <div class="group-body"><div class="card watch" data-ticker="BESI" data-name="BE Semiconductor Industries">
-      <div class="card-header">
-        <div class="ticker-row">
-          <span class="ticker mono">BESI</span>
-          <span class="stock-name">BE Semiconductor Industries</span>
-          
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="latest-date mono">2026-12-22</span>
-          <span class="badge badge-yellow">觀察</span>
-        </div>
-      </div>
-      
-      <p class="stock-logic">混合鍵合及TCB設備受MATCH Act管制涵蓋，列入觀察名單，中國先進封裝市場業務面臨管制風險。</p>
-      <div class="price-row"></div>
-      <details class="chart-fold">
-        <summary class="chart-toggle">▸ K 線圖（BESI）</summary>
-        <div class="tv-wrap">
-        <div class="tradingview-widget-container">
-          <div class="tradingview-widget-container__widget"></div>
-          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-          {"symbol":"NASDAQ:BESI","autosize":true,"interval":"D","timezone":"Asia/Taipei","theme":"dark","style":"1","locale":"zh_TW","allow_symbol_change":false,"studies":[{"id":"MASimple@tv-basicstudies","inputs":{"length":10}}],"width":"100%","height":220}
-          </script>
-        </div>
-      </div>
-      </details>
-      <details class="context-fold">
-        <summary class="context-toggle">▸ 文章脈絡（2 篇文章提及）</summary>
-        <div class="context-body"><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-12-22</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/ai-7cc" target="_blank" class="art-link">【精簡版】美國晶片出口管制法案：從限制晶片到限制AI算力，誰將受到影響？ ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">混合鍵合及TCB設備受MATCH Act管制涵蓋，列入觀察名單，中國先進封裝市場業務面臨管制風險。</td></tr></table>
-        </div><div class="mention-item">
-          <div class="mention-meta">
-            <span class="mono date-chip">2026-09-07</span>
-            <span class="badge badge-yellow">觀察</span>
-            <a href="https://unclestocknotes.substack.com/p/dram" target="_blank" class="art-link">台積電開始教記憶體廠怎麼設計 DRAM ↗</a>
-          </div>
-          <table class="mention-table"><tr><td class="ml-key">分析</td><td class="ml-val">Hybrid bonding 論點最純，但估值 normalized P/E 約 71.6 倍、P/S 約 20.9 倍，已提前定價 2028 年爆發。中間兩年存在 micro-bump 續命、客戶驗證延後、CapEx 轉弱等風險。等 hybrid bonding 訂單口徑真正轉強再從觀察名單升級持倉。</td></tr></table>
-        </div></div>
-      </details>
-    </div><div class="card watch" data-ticker="KLIC" data-name="Kulicke &amp; Soffa">
+      <div class="group-body"><div class="card watch" data-ticker="KLIC" data-name="Kulicke &amp; Soffa">
       <div class="card-header">
         <div class="ticker-row">
           <span class="ticker mono">KLIC</span>
